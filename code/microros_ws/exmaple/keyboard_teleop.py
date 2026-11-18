@@ -1,0 +1,244 @@
+#!/usr/bin/env python3
+"""Terminal keyboard teleop for the existing ESP32 /cmd_vel ROS interface."""
+
+import math
+import os
+import select
+import sys
+import termios
+import time
+import tty
+from contextlib import contextmanager
+
+import rclpy
+from rclpy.node import Node
+
+from chassis_interfaces.msg import ChassisStatus
+from geometry_msgs.msg import Twist
+from std_msgs.msg import Bool
+
+
+PUBLISH_PERIOD_S = 0.01  # Target 100 Hz; ESP32 has a separate 500 ms velocity lease.
+KEY_LEASE_S = 0.7  # Terminal input has no key-release event; use repeat characters.
+STATUS_TIMEOUT_S = 1.5
+LINEAR_MIN_CM_S = 2
+LINEAR_MAX_CM_S = 25
+TURN_MIN_DEG_S = 10
+TURN_MAX_DEG_S = 80
+
+
+def make_twist(direction, linear_cm_s, turn_deg_s):
+    command = Twist()
+    linear_m_s = linear_cm_s / 100.0
+    turn_rad_s = math.radians(turn_deg_s)
+    if direction == "w":
+        command.linear.x = linear_m_s
+    elif direction == "s":
+        command.linear.x = -linear_m_s
+    elif direction == "a":
+        command.angular.z = turn_rad_s
+    elif direction == "d":
+        command.angular.z = -turn_rad_s
+    elif direction == "q":
+        command.linear.y = linear_m_s
+    elif direction == "e":
+        command.linear.y = -linear_m_s
+    return command
+
+
+@contextmanager
+def keyboard_input():
+    if not sys.stdin.isatty():
+        raise RuntimeError("需要交互式终端；不要通过管道运行键盘控制")
+    fd = sys.stdin.fileno()
+    original = termios.tcgetattr(fd)
+    try:
+        tty.setcbreak(fd)
+        yield fd
+    finally:
+        termios.tcsetattr(fd, termios.TCSADRAIN, original)
+
+
+def read_keys(fd):
+    keys = []
+    while select.select([fd], [], [], 0)[0]:
+        data = os.read(fd, 64)
+        if not data:
+            raise RuntimeError("键盘终端已关闭")
+        keys.extend(chr(byte) for byte in data)
+    return keys
+
+
+class KeyboardTeleop(Node):
+    def __init__(self):
+        super().__init__("esp32_keyboard_teleop")
+        self.velocity_pub = self.create_publisher(Twist, "/cmd_vel", 10)
+        self.estop_pub = self.create_publisher(Bool, "/chassis/estop", 10)
+        self.create_subscription(ChassisStatus, "/chassis/status", self._on_status, 10)
+        self.status = None
+        self.status_at = 0.0
+        self.direction = None
+        self.direction_at = 0.0
+        self.linear_cm_s = 8
+        self.turn_deg_s = 30
+        self.local_estop = False
+        self.awaiting_clear = False
+        self.estop_sent_at = 0.0
+        self.clear_sent_at = 0.0
+        self.last_block_notice = 0.0
+
+    def _on_status(self, message):
+        self.status = message
+        self.status_at = time.monotonic()
+        if self.estop_sent_at and message.emergency_stopped:
+            self.estop_sent_at = 0.0
+            print("ESP32 已确认软件急停", flush=True)
+        if self.awaiting_clear and not message.emergency_stopped and message.fault == 0:
+            self.awaiting_clear = False
+            self.clear_sent_at = 0.0
+            self.local_estop = False
+            print("急停已确认解除；请重新按方向键", flush=True)
+        if (message.emergency_stopped or message.fault != 0 or
+                message.action_state == ChassisStatus.ACTION_RUNNING):
+            self.direction = None
+
+    def wait_ready(self):
+        deadline = time.monotonic() + 5.0
+        while time.monotonic() < deadline:
+            rclpy.spin_once(self, timeout_sec=0.1)
+            if (self.status is not None and
+                    self.velocity_pub.get_subscription_count() > 0 and
+                    self.estop_pub.get_subscription_count() > 0):
+                return
+        raise RuntimeError("未发现 ESP32 ROS 节点或状态；检查 Agent、串口和固件")
+
+    def motion_blocked(self):
+        status = self.status
+        return (self.local_estop or status is None or status.emergency_stopped or
+                status.fault != 0 or status.action_state == ChassisStatus.ACTION_RUNNING)
+
+    def press(self, key, now):
+        if key in "wasdqe":
+            if self.motion_blocked():
+                if now - self.last_block_notice >= 1.0:
+                    print("当前急停／故障／定距动作中，键盘运动已禁止", flush=True)
+                    self.last_block_notice = now
+                return
+            if key != self.direction:
+                print(f"方向={key}", flush=True)
+            self.direction = key
+            self.direction_at = now
+        elif key == "g":
+            self.linear_cm_s = min(LINEAR_MAX_CM_S, self.linear_cm_s + 1)
+            print(f"平移速度={self.linear_cm_s} cm/s", flush=True)
+        elif key == "h":
+            self.linear_cm_s = max(LINEAR_MIN_CM_S, self.linear_cm_s - 1)
+            print(f"平移速度={self.linear_cm_s} cm/s", flush=True)
+        elif key == "t":
+            self.turn_deg_s = min(TURN_MAX_DEG_S, self.turn_deg_s + 10)
+            print(f"旋转速度={self.turn_deg_s} °/s", flush=True)
+        elif key == "y":
+            self.turn_deg_s = max(TURN_MIN_DEG_S, self.turn_deg_s - 10)
+            print(f"旋转速度={self.turn_deg_s} °/s", flush=True)
+        elif key in ("x", " "):
+            self.direction = None
+            self.velocity_pub.publish(Twist())
+            print("已发送零速度（不清零里程计）", flush=True)
+        elif key == "z":
+            self.direction = None
+            if (self.local_estop and self.status is not None and
+                    self.status.emergency_stopped and not self.awaiting_clear):
+                return
+            self.local_estop = True
+            self.awaiting_clear = False
+            self.clear_sent_at = 0.0
+            if not self.estop_sent_at:
+                self.estop_sent_at = now
+            self.velocity_pub.publish(Twist())
+            self.estop_pub.publish(Bool(data=True))
+            print("已发送软件急停；请核对 /chassis/status", flush=True)
+        elif key == "c":
+            self.direction = None
+            if self.estop_sent_at:
+                print("先等待 ESP32 确认急停", flush=True)
+                return
+            if self.awaiting_clear:
+                return
+            if self.status is not None and self.status.fault != 0:
+                print("控制器故障不可用 c 解除；先检查硬件并重启", flush=True)
+                return
+            self.local_estop = True
+            self.awaiting_clear = True
+            self.clear_sent_at = now
+            self.estop_pub.publish(Bool(data=False))
+            print("已请求解除急停，等待 ESP32 状态确认", flush=True)
+        elif key == "?":
+            print_help()
+
+    def publish_current(self, now):
+        if self.direction is not None and now - self.direction_at >= KEY_LEASE_S:
+            self.direction = None
+            print("方向键超时，发送零速度", flush=True)
+        direction = None if self.motion_blocked() else self.direction
+        self.velocity_pub.publish(make_twist(direction, self.linear_cm_s, self.turn_deg_s))
+
+    def stop(self):
+        self.direction = None
+        if rclpy.ok():
+            for _ in range(3):
+                self.velocity_pub.publish(Twist())
+                rclpy.spin_once(self, timeout_sec=0.02)
+
+
+def print_help():
+    print("w/s 前进/后退，a/d 左/右旋转，q/e 左/右平移；"
+          "g/h 平移加/减速，t/y 旋转加/减速；"
+          "x或空格 停止，z 急停，c 解除手动急停，? 帮助，Ctrl+C 退出", flush=True)
+
+
+def main():
+    if not sys.stdin.isatty():
+        raise SystemExit("键盘控制需要交互式终端")
+    # Let Python raise KeyboardInterrupt so the finally block can publish zero.
+    rclpy.init(signal_handler_options=rclpy.SignalHandlerOptions.NO)
+    node = KeyboardTeleop()
+    failure = None
+    try:
+        node.wait_ready()
+        print_help()
+        print("初始平移 8 cm/s（2～25），旋转 30 °/s（10～80）；请先架空四轮", flush=True)
+        next_publish = time.monotonic()
+        with keyboard_input() as fd:
+            while rclpy.ok():
+                rclpy.spin_once(node, timeout_sec=0)
+                now = time.monotonic()
+                if now - node.status_at > STATUS_TIMEOUT_S:
+                    raise RuntimeError("超过 1.5 秒未收到状态；停止键盘控制并检查 Agent")
+                if node.estop_sent_at and now - node.estop_sent_at > 1.0:
+                    raise RuntimeError("软件急停超过 1 秒未获确认；立即物理断电")
+                if node.awaiting_clear and now - node.clear_sent_at > 1.0:
+                    node.awaiting_clear = False
+                    print("解除急停未获确认，继续禁止运动", flush=True)
+                for key in read_keys(fd):
+                    node.press(key, now)
+                if now >= next_publish:
+                    node.publish_current(now)
+                    next_publish += PUBLISH_PERIOD_S
+                    if next_publish <= now:
+                        next_publish = now + PUBLISH_PERIOD_S
+                select.select([fd], [], [], max(0.0, next_publish - time.monotonic()))
+    except KeyboardInterrupt:
+        print("退出键盘控制", flush=True)
+    except RuntimeError as exc:
+        failure = str(exc)
+    finally:
+        node.stop()
+        node.destroy_node()
+        if rclpy.ok():
+            rclpy.shutdown()
+    if failure is not None:
+        raise SystemExit(f"键盘控制停止：{failure}")
+
+
+if __name__ == "__main__":
+    main()

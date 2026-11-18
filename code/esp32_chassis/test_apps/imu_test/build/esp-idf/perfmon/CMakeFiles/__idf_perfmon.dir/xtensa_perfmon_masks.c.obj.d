@@ -1,0 +1,24 @@
+esp-idf/perfmon/CMakeFiles/__idf_perfmon.dir/xtensa_perfmon_masks.c.obj: \
+ /tmp/codex-esp-idf-v5.5.5/components/perfmon/xtensa_perfmon_masks.c \
+ /tmp/codex-esp-idf-v5.5.5/components/perfmon/include/xtensa_perfmon_masks.h \
+ /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/xtensa-esp-elf/include/inttypes.h \
+ /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/xtensa-esp-elf/include/newlib.h \
+ /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/xtensa-esp-elf/include/_newlib_version.h \
+ /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/xtensa-esp-elf/include/sys/config.h \
+ /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/xtensa-esp-elf/include/machine/ieeefp.h \
+ /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/xtensa-esp-elf/include/sys/features.h \
+ /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/xtensa-esp-elf/include/sys/_intsup.h \
+ /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/xtensa-esp-elf/include/_ansi.h \
+ /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/lib/gcc/xtensa-esp-elf/14.2.0/include/stdint.h \
+ /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/xtensa-esp-elf/include/stdint.h \
+ /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/xtensa-esp-elf/include/machine/_default_types.h \
+ /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/xtensa-esp-elf/include/sys/_stdint.h \
+ /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/lib/gcc/xtensa-esp-elf/14.2.0/include/stddef.h \
+ /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/xtensa-esp-elf/include/sys/_locale.h \
+ /tmp/codex-esp-idf-v5.5.5/components/xtensa/include/xtensa/xt_perf_consts.h \
+ /tmp/codex-esp-idf-v5.5.5/components/xtensa/esp32s3/include/xtensa/config/core.h \
+ /tmp/codex-esp-idf-v5.5.5/components/xtensa/include/xtensa/hal.h \
+ /tmp/codex-esp-idf-v5.5.5/components/xtensa/include/xtensa/xtensa-versions.h \
+ /tmp/codex-esp-idf-v5.5.5/components/xtensa/esp32s3/include/xtensa/config/core-isa.h \
+ /tmp/codex-esp-idf-v5.5.5/components/xtensa/esp32s3/include/xtensa/config/core-matmap.h \
+ /tmp/codex-esp-idf-v5.5.5/components/xtensa/esp32s3/include/xtensa/config/tie.h

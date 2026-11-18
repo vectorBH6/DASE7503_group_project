@@ -1,0 +1,325 @@
+1 Introduction
+This group project aims to provide students with hands-on experience in designing and fabricating a smart AI wheeled logistics robot that integrates robotic
+systems with a Vision AI system, employing 3D printing and laser material processing. Each group's smart robot should be equipped with an electric lifter,
+which allows it to carry and relocate a rack from one position to another. Each group will be provided with the following components:
+
+
+
+ Item    Description                                                  QTY        Remark
+
+         Micro-ROS Controller Board for Raspberry Pi 5
+
+
+
+
+                                                                                 - Running micro-ROS firmware.
+
+                                                                                 - Controlling sensors and actuators.
+
+                                                                                 - Providing power to the Raspberry Pi 5.
+
+ 1                                                                    1          - https://www.yahboom.net/study/MicroROS-Board
+
+
+
+
+                                                                             1
+Item   Description                                          QTY       Remark
+
+               USB Type A to Type C cable (for Pi 5 data)
+
+
+
+
+                                                                      - Connect the micro-ROS controller board with the Raspberry Pi 5.
+
+2                                                           1         - For USB-Serial communication
+
+       USB Type C to Type C cable (for Pi 5 power)
+
+
+
+
+                                                                      - Connect the micro-ROS controller board with the Raspberry Pi 5.
+
+3                                                           1         - For powering the Raspberry Pi 5 with a battery.
+
+
+
+
+                                                                  2
+Item   Description                                      QTY       Remark
+
+       Raspberry Pi 5 8GB Board with heatsink and fan
+
+
+
+
+                                                                  - Running Linux and ROS2.
+
+                                                                  - Controlling the camera and Lidar.
+
+                                                                  - Wi-Fi networking.
+
+                                                                  - https://www.raspberrypi.com/documentation/computers/getting-
+4                                                       1         started.html
+
+       32GB Memory Card (for Raspberry Pi 5)
+
+
+
+
+                                                                  - Installed on the Raspberry Pi 5.
+
+5                                                       1         - Storage for operating systems and user data.
+
+6      USB Card Reader                                  1         - Read and write a memory card on a computer.
+
+
+
+
+                                                              3
+Item   Description                               QTY       Remark
+
+       Raspberry Pi Camera Module 3 with cable
+
+
+
+
+                                                           - Connect to the Raspberry Pi 5.
+
+7                                                1         - https://www.raspberrypi.com/documentation/accessories/camera.html
+
+       Raspberry Pi 5 Power Supply
+
+
+
+
+                                                           - Powering the Raspberry Pi temporarily during the development stages.
+
+8                                                1         - The smart AI wheeled logistics robot must be battery-powered.
+
+
+
+
+                                                       4
+Item   Description                                QTY       Remark
+
+       Raspberry Pi 5 Display Cable
+
+
+
+
+                                                            - Connect an external display (LCD) temporarily during the development
+9                                                 1         stages.
+
+       MS200 Lidar with cable and adapter board
+
+
+
+
+                                                            - Connect to Raspberry Pi 5 for map creation and autonomous navigation.
+
+10                                                1         - https://www.yahboom.net/study/MS200
+
+
+
+
+                                                        5
+Item   Description                                   QTY       Remark
+
+       USB Type A to Type C cable (for Lidar data)
+
+
+
+
+11                                                   1         - Connect the MS200 Lidar to the Raspberry Pi 5.
+
+       Mecanum wheels (Left) 65mm
+
+
+
+
+12                                                   2
+
+
+
+
+                                                           6
+Item   Description                                        QTY       Remark
+
+       Mecanum wheels (Right) 65mm
+
+
+
+
+13                                                        2
+
+       Mecanum wheels adapter for 310 motor with screws
+
+
+
+
+14                                                        4         - Connect a 65mm Mecanum wheel with a 310 DC Encoder Motor.
+
+       310 DC Encoder Motor with cable
+                                                                    - The white colour connector plugs into the micro-ROS controller board.
+
+                                                                    - The black colour connector plugs into the 310 motor.
+
+                                                                    - Make sure the connection is correct before powering on the system.
+
+                                                                    - PPR: 13. Gear ratio: 1:20.
+
+15                                                        4         - An incorrect connection will burn the controller board.
+
+
+
+
+                                                                7
+Item   Description                                 QTY       Remark
+
+       7.4v Lithium battery 9900mAh with charger
+
+
+
+
+                                                             - Do not short the power leads.
+
+                                                             - Do not overcharge the battery.
+
+16                                                 1         - Do not charge the battery unattended.
+
+       Battery Charger
+
+
+
+
+17                                                 1
+
+       CN to HK power plug adapter
+
+
+
+
+18                                                 1
+
+
+
+
+                                                         8
+Item   Description                QTY       Remark
+
+       MG996 Servo (180 degree)
+
+
+
+
+                                            - For moving a platform up and down.
+
+19                                1         - Wire: Black (GND), RED (+5V), Yellow (PWM).
+
+       USB Wi-Fi Dongle
+
+
+
+
+20                                1         - For creating a Hotspot on the Raspberry Pi 5
+
+
+
+
+                                        9
+  2 A simplified block diagram showing the possible building blocks of a robot
+  This block diagram is an example only. Each group should have their own unique robot design.
+                                                                                                     1.1 Driven by Servo and controlled by ESP32
+
+
+
+
+                                                                           Lifter Actuator
+
+
+
+                                                                 Lidar                                                      4.1 A ROS2 device
+
+     2.1 Lidar will be connected with Raspberry Pi 5                                                                        4.2 Wi-Fi Hotspot
+                                                                Camera              Raspberry Pi 5                          4.3 Controlling Lidar
+
+                                                                                                                            4.3 Controlling Camera
+
+                                                                                                                            4.4 Control Micros-ROS device
+                                                             ROS2 Robotic Base
+                                                             (ESP32 Micro-ROS)
+3.1 Raspberry Pi 5's Camera Module V3
+
+
+                                                                                                                     5.1 A Micro-ROS device
+
+                                                                                                                     5.2 USB connected with Raspberry Pi 5
+
+                                                                                                                     5.3 Controlling sensors and actuators
+
+
+
+                                                                             10
+       3 A connection diagram of the Micro-ROS Controller Board with 310 Encoder Motors.
+       Before powering up the system, double-check that all motor cables are installed in the correct order by verifying the connector colour. The motor cable has
+       two connectors. The white colour connector is connected to the Micro-ROS controller board. The black colour connector is connected to the motor. Incorrect
+       installation of motor cables may cause damage to the Micro-ROS controller board.
+
+
+                                   White Colour Connector                                              White Colour Connector
+
+
+
+
+ Black Colour Connector                                                                                                                      Black Colour Connector
+
+
+
+
+                                                                                                                                          Black Colour Connector
+
+Black Colour Connector
+
+
+
+
+                                                                                   11
+4 Hardware Resources of the Micro-ROS Controller Board
+The vendor’s GitHub website (https://github.com/YahboomTechnology/MicroROS-Board) provides details about the hardware of the controller board. The
+location is “01. microROS control board development environment/1. Introduction to microROS control board”.
+
+
+
+
+                                                                        12
+For example, there is a diagram that describes the available hardware resources.
+
+
+
+
+                                                                            13
+The document also provides a pin assignment table.
+
+
+
+
+                                                     14
+5 ROS2 Node for the Raspberry Pi Camera Modules
+The ROS2 package "camera_ros" supports Raspberry Pi Camera Modules, including Camera Module 3. More information is available on the Github page
+https://github.com/christianrauch/camera_ros. Both "libcamera" and "camera_ros" packages should be built from source code.
+
+
+
+6 Acknowledgement
+1. Vendor’s GitHub website for the Micro-ROS Controller Board.
+
+URL: https://github.com/YahboomTechnology/MicroROS-Board
+
+
+
+
+                                                                      15
+

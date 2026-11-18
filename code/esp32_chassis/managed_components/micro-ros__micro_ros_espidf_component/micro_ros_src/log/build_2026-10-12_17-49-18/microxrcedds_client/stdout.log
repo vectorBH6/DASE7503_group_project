@@ -1,0 +1,123 @@
+Not searching for unused variables given on the command line.
+-- The C compiler identification is GNU 14.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/xtensa-esp32s3-elf-gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring done (0.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microxrcedds_client
+gmake[1]: Entering directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microxrcedds_client'
+gmake[2]: Entering directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microxrcedds_client'
+gmake[3]: Entering directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microxrcedds_client'
+gmake[3]: Leaving directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microxrcedds_client'
+gmake[3]: Entering directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microxrcedds_client'
+[  6%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/input_reliable_stream.c.obj
+[  6%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/input_best_effort_stream.c.obj
+[ 10%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/output_best_effort_stream.c.obj
+[ 13%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/stream_storage.c.obj
+[ 16%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/output_reliable_stream.c.obj
+[ 20%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/seq_num.c.obj
+[ 23%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/stream_id.c.obj
+[ 26%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/session_info.c.obj
+[ 30%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/session.c.obj
+[ 33%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/object_id.c.obj
+[ 36%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/submessage.c.obj
+[ 43%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/serialization/xrce_header.c.obj
+[ 40%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/serialization/xrce_types.c.obj
+[ 46%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/serialization/xrce_subheader.c.obj
+[ 50%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/util/ping.c.obj
+[ 53%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/common_create_entities.c.obj
+[ 56%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/read_access.c.obj
+[ 60%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/util/time.c.obj
+[ 63%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/create_entities_ref.c.obj
+[ 66%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/create_entities_xml.c.obj
+[ 70%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/create_entities_bin.c.obj
+[ 73%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/write_access.c.obj
+[ 76%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/stream_framing/stream_framing_protocol.c.obj
+[ 80%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/ip/udp/udp_transport.c.obj
+[ 83%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/ip/udp/udp_transport_posix_nopoll.c.obj
+[ 86%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/ip/ip_posix.c.obj
+[ 90%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/profile/discovery/transport/udp_transport_datagram_posix_nopoll.c.obj
+[ 93%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/custom/custom_transport.c.obj
+[ 96%] Building C object CMakeFiles/microxrcedds_client.dir/src/c/profile/discovery/discovery.c.obj
+[100%] Linking C static library libmicroxrcedds_client.a
+gmake[3]: Leaving directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microxrcedds_client'
+[100%] Built target microxrcedds_client
+gmake[2]: Leaving directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microxrcedds_client'
+gmake[1]: Leaving directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microxrcedds_client'
+-- Install configuration: "Release"
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/lib/libmicroxrcedds_client.a
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/multithread
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/multithread/multithread.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport/serial
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport/serial/serial_transport.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport/serial/serial_transport_posix.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport/serial/serial_transport_platform.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport/serial/serial_transport_rtems_bsd_net.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport/ip
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport/ip/udp
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport/ip/udp/udp_transport_posix_nopoll.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport/ip/udp/udp_transport_posix.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport/ip/udp/udp_transport.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport/ip/udp/udp_transport_windows.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport/ip/udp/udp_transport_freertos_plus_tcp.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport/ip/udp/udp_transport_rtems_bsd_net.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport/ip/tcp
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport/ip/tcp/tcp_transport_windows.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport/ip/tcp/tcp_transport_posix_nopoll.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport/ip/tcp/tcp_transport_rtems_bsd_net.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport/ip/tcp/tcp_transport_freertos_plus_tcp.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport/ip/tcp/tcp_transport_posix.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport/ip/tcp/tcp_transport.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport/ip/ip.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport/stream_framing
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport/stream_framing/stream_framing_protocol.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport/custom
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport/custom/custom_transport.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport/can
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport/can/can_transport.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/transport/can/can_transport_posix.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/discovery
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/profile/discovery/discovery.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/util
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/util/ping.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/util/time.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/core
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/core/type
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/core/type/xrce_types.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/core/session
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/core/session/time_sync.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/core/session/stream
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/core/session/stream/output_best_effort_stream.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/core/session/stream/seq_num.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/core/session/stream/input_best_effort_stream.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/core/session/stream/reliable_stream.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/core/session/stream/stream_id.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/core/session/stream/output_reliable_stream.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/core/session/stream/input_reliable_stream.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/core/session/stream/stream_storage.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/core/session/session.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/core/session/object_id.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/core/session/session_info.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/core/session/read_access.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/core/session/create_entities_ref.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/core/session/create_entities_xml.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/core/session/common_create_entities.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/core/session/create_entities_bin.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/core/session/write_access.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/core/communication
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/core/communication/communication.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/transport.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/client.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/defines.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/visibility.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/uxr/client/config.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/microxrcedds_client/cmake/microxrcedds_clientTargets.cmake
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/microxrcedds_client/cmake/microxrcedds_clientTargets-release.cmake
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/microxrcedds_client/cmake/microxrcedds_clientConfig.cmake
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/microxrcedds_client/cmake/microxrcedds_clientConfigVersion.cmake

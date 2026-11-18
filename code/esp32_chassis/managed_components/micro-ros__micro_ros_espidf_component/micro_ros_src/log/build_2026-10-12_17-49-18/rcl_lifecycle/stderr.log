@@ -1,0 +1,15 @@
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcl/rcl_lifecycle/src/transition_map.c:20:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcl/rcl_lifecycle/src/rcl_lifecycle.c: In function 'rcl_lifecycle_state_machine_fini':
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcl/rcl_lifecycle/src/rcl_lifecycle.c:265:24: warning: unused variable 'error_string' [-Wunused-variable]
+  265 |     rcl_error_string_t error_string = rcl_get_error_string();
+      |                        ^~~~~~~~~~~~
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcl/rcl_lifecycle/src/rcl_lifecycle.c:275:24: warning: unused variable 'error_string' [-Wunused-variable]
+  275 |     rcl_error_string_t error_string = rcl_get_error_string();
+      |                        ^~~~~~~~~~~~
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcl/rcl_lifecycle/src/rcl_lifecycle.c: In function '_trigger_transition':
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcl/rcl_lifecycle/src/rcl_lifecycle.c:366:26: warning: unused variable 'error_string' [-Wunused-variable]
+  366 |       rcl_error_string_t error_string = rcl_get_error_string();
+      |                          ^~~~~~~~~~~~

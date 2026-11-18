@@ -1,0 +1,33 @@
+{
+  "package_name": "action_msgs",
+  "output_dir": "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/action_msgs/rosidl_typesupport_c/action_msgs",
+  "template_dir": "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_typesupport_c/resource",
+  "idl_tuples": [
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/action_msgs/rosidl_adapter/action_msgs:msg/GoalInfo.idl",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/action_msgs/rosidl_adapter/action_msgs:msg/GoalStatus.idl",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/action_msgs/rosidl_adapter/action_msgs:msg/GoalStatusArray.idl",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/action_msgs/rosidl_adapter/action_msgs:srv/CancelGoal.idl"
+  ],
+  "ros_interface_dependencies": [
+    "builtin_interfaces:/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/builtin_interfaces/msg/Duration.idl",
+    "builtin_interfaces:/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/builtin_interfaces/msg/Time.idl",
+    "unique_identifier_msgs:/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/unique_identifier_msgs/msg/UUID.idl",
+    "service_msgs:/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/service_msgs/msg/ServiceEventInfo.idl"
+  ],
+  "target_dependencies": [
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/lib/rosidl_typesupport_c/rosidl_typesupport_c",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/lib/python3.12/site-packages/rosidl_typesupport_c/__init__.py",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_typesupport_c/resource/action__type_support.c.em",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_typesupport_c/resource/idl__type_support.cpp.em",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_typesupport_c/resource/msg__type_support.cpp.em",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_typesupport_c/resource/srv__type_support.cpp.em",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/action_msgs/rosidl_adapter/action_msgs/msg/GoalInfo.idl",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/action_msgs/rosidl_adapter/action_msgs/msg/GoalStatus.idl",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/action_msgs/rosidl_adapter/action_msgs/msg/GoalStatusArray.idl",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/action_msgs/rosidl_adapter/action_msgs/srv/CancelGoal.idl",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/builtin_interfaces/msg/Duration.idl",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/builtin_interfaces/msg/Time.idl",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/unique_identifier_msgs/msg/UUID.idl",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/service_msgs/msg/ServiceEventInfo.idl"
+  ]
+}

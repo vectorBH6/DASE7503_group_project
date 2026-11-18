@@ -1,0 +1,134 @@
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/lib/python3.12/site-packages/rosidl_cmake/__init__.py:19: UserWarning: The 'rosidl_cmake' Python module is deprecated. Use 'rosidl_pycommon' instead.
+  warnings.warn(
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/empty__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/byte_multi_array__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/byte__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/bool__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/action/detail/microxrcedds/fibonacci__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/float32__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/char__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/float32_multi_array__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/float64__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/int16__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/int16_multi_array__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/float64_multi_array__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/u_int32__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/u_int64__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/int32__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/int64__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/int64_multi_array__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/multi_array_dimension__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/u_int8_multi_array__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/int8_multi_array__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/w_string__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/string__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/int8__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/int32_multi_array__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/u_int32_multi_array__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/u_int16__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/multi_array_layout__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/u_int64_multi_array__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/u_int16_multi_array__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/msg/detail/microxrcedds/u_int8__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/srv/detail/microxrcedds/set_bool__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/srv/detail/microxrcedds/trigger__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/example_interfaces/rosidl_typesupport_microxrcedds_c/example_interfaces/srv/detail/microxrcedds/add_two_ints__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~

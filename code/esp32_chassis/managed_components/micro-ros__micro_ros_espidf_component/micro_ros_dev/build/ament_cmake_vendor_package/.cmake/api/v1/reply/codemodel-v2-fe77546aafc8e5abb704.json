@@ -1,0 +1,70 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-5c53703eed22f96ee720.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "ament_cmake_vendor_package",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_vendor_package_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_vendor_package_uninstall-fdcd2b704f9056c8f4f2.json",
+					"name" : "ament_cmake_vendor_package_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-e43248542038554294e3.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_vendor_package",
+		"source" : "/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/src/ament_cmake/ament_cmake_vendor_package"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

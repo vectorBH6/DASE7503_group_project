@@ -1,0 +1,10 @@
+prefix=/home/pi/QR_scan_picture/DASE7503_QR_Camera/.build/libcamera/build
+includedir=${prefix}/include
+libdir=${prefix}/lib
+srcdir=/home/pi/QR_scan_picture/DASE7503_QR_Camera/.build/libcamera
+
+Name: libcamera-base
+Description: Camera support base utility library
+Version: 0.5.2
+Libs: -L${prefix}/src/libcamera/base -lcamera-base
+Cflags: -I${prefix}/include -I${srcdir}/include -I${prefix}/src/libcamera/base -I${srcdir}/src/libcamera/base

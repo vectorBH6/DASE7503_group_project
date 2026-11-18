@@ -1,0 +1,9 @@
+__pycache__/
+DASE7503_QR_Camera/.build/
+DASE7503_QR_Camera/.native/
+DASE7503_QR_Camera/.cache/
+DASE7503_QR_Camera/.venv/
+camera_ws/build/
+camera_ws/install/
+camera_ws/log/
+DASE7503_QR_Vision_single/results/

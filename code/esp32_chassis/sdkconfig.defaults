@@ -1,0 +1,23 @@
+# Shared ESP-IDF defaults belong in this file. Developers' generated sdkconfig
+# files are intentionally ignored.
+#
+# Select the target once after cloning:
+#   idf.py set-target esp32s3
+#
+# Measured with esptool on the team's YB-ECT01-V2.0:
+# ESP32-S3 revision 0.2, 4 MB Quad flash, embedded 2 MB Quad PSRAM at 3.3 V.
+# The PSRAM mode follows Espressif's ESP32-S3R2 configuration guidance.
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+CONFIG_ESPTOOLPY_FLASHSIZE="4MB"
+CONFIG_ESPTOOLPY_FLASHMODE_QIO=y
+
+CONFIG_SPIRAM=y
+CONFIG_SPIRAM_MODE_QUAD=y
+CONFIG_SPIRAM_TYPE_AUTO=y
+CONFIG_SPIRAM_SPEED_80M=y
+CONFIG_SPIRAM_USE_MALLOC=y
+CONFIG_SPIRAM_BOOT_INIT=y
+
+CONFIG_FREERTOS_HZ=1000
+CONFIG_ESP_TASK_WDT_EN=y
+

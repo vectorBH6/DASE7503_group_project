@@ -1,0 +1,13 @@
+file(REMOVE_RECURSE
+  "config/sdkconfig.h"
+  "config/sdkconfig.cmake"
+  "bootloader/bootloader.elf"
+  "bootloader/bootloader.bin"
+  "bootloader/bootloader.map"
+  "esp32_chassis.bin"
+  "flash_project_args"
+  "esp32_chassis.map"
+  "project_elf_src_esp32s3.c"
+  "ldgen_libraries.in"
+  "ldgen_libraries"
+)

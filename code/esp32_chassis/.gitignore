@@ -1,0 +1,12 @@
+# ESP-IDF generated files
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+
+# Local editor and operating-system files
+.cache/
+.vscode/
+*.swp
+.DS_Store
+

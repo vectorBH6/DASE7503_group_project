@@ -1,0 +1,14 @@
+/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/lib/python3.12/site-packages/rosidl_cmake/__init__.py:19: UserWarning: The 'rosidl_cmake' Python module is deprecated. Use 'rosidl_pycommon' instead.
+  warnings.warn(
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/std_srvs/rosidl_typesupport_microxrcedds_c/std_srvs/srv/detail/microxrcedds/empty__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/std_srvs/rosidl_typesupport_microxrcedds_c/std_srvs/srv/detail/microxrcedds/trigger__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/std_srvs/rosidl_typesupport_microxrcedds_c/std_srvs/srv/detail/microxrcedds/set_bool__type_support_c.c:9:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~

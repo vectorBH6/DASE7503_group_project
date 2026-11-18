@@ -1,0 +1,518 @@
+Command: /tmp/codex-espressif-tools/python_env/idf5.5_py3.12_env/bin/python /tmp/codex-esp-idf-v5.5.5/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/chassis_control_test/build/chassis_control_test.elf /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/chassis_control_test/build/bootloader/bootloader.elf -m '/tmp/codex-espressif-tools/python_env/idf5.5_py3.12_env/bin/python' '/tmp/codex-esp-idf-v5.5.5/tools/idf.py' '-p' '/dev/ttyUSB0'
+test
+[0;32mI (408) app_init: App version:      1[0m
+I�ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x29 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1668
+load:0x403c8700,len:0xec0
+load:0x403cb700,len:0x3178
+entry 0x403c894c
+[0;32mI (25) boot: ESP-IDF v5.5.5 2nd stage bootloader[0m
+[0;32mI (25) boot: compile time Oct 12 2026 18:59:16[0m
+[0;32mI (25) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (28) boot: efuse block revision: v1.3[0m
+[0;32mI (31) qio_mode: Enabling default flash chip QIO[0m
+[0;32mI (36) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (40) boot.esp32s3: SPI Mode       : QIO[0m
+[0;32mI (43) boot.esp32s3: SPI Flash Size : 4MB[0m
+[0;32mI (47) boot: Enabling RNG early entropy source...[0m
+[0;32mI (52) boot: Partition Table:[0m
+[0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (60) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (67) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (74) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (80) boot: End of partition table[0m
+[0;32mI (83) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=0ba98h ( 47768) map[0m
+[0;32mI (98) esp_image: segment 1: paddr=0001bac0 vaddr=3fc93000 size=03098h ( 12440) load[0m
+[0;32mI (101) esp_image: segment 2: paddr=0001eb60 vaddr=40374000 size=014b8h (  5304) load[0m
+[0;32mI (107) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=197d8h (104408) map[0m
+[0;32mI (129) esp_image: segment 4: paddr=00039800 vaddr=403754b8 size=0db0ch ( 56076) load[0m
+[0;32mI (141) esp_image: segment 5: paddr=00047314 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (147) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (147) boot: Disabling RNG early entropy source...[0m
+[0;32mI (158) esp_psram: Found 2MB PSRAM device[0m
+[0;32mI (159) esp_psram: Speed: 80MHz[0m
+[0;32mI (159) cpu_start: Multicore app[0m
+[0;32mI (388) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (397) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (397) cpu_start: Pro cpu start user code[0m
+[0;32mI (397) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (399) app_init: Application information:[0m
+[0;32mI (403) app_init: Project name:     chassis_control_test[0m
+[0;32mI (408) app_init: App version:      1[0m
+[0;32mI (411) app_init: Compile time:     Oct 12 2026 18:59:28[0m
+[0;32mI (416) app_init: ELF file SHA256:  a13fa19ae...[0m
+[0;32mI (421) app_init: ESP-IDF:          v5.5.5[0m
+[0;32mI (424) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (428) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (432) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (436) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (442) heap_init: At 3FC96B30 len 00052BE0 (330 KiB): RAM[0m
+[0;32mI (447) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (453) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (458) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (463) esp_psram: Adding pool of 2048K of PSRAM memory to heap allocator[0m
+[0;32mI (470) spi_flash: detected chip: gd[0m
+[0;32mI (473) spi_flash: flash io: qio[0m
+[0;32mI (476) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (482) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (489) main_task: Started on CPU0[0m
+[0;32mI (513) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (513) main_task: Calling app_main()[0m
+[0;32mI (515) chassis_control: Ready: wheel=65.0 mm, wheelbase=164.0x159.0 mm (provisional), CPR=1040[0m
+[0;33mW (522) chassis_teleop: Wheels must be lifted clear of the floor for initial polarity checks.[0m
+[0;33mW (530) chassis_teleop: Wheelbase 164x159 mm and 1040 counts/rev are provisional; verify before judging odometry.[0m
+[0;32mI (540) chassis_teleop: W/S=forward/back, A/D=CCW/CW turn, Q/E=left/right strafe[0m
+[0;32mI (547) chassis_teleop: J/K=linear speed +/-, U/I=turn speed +/-, X=reset odometry[0m
+[0;33mW (554) chassis_teleop: Z=immediate latched stop; press C to clear it. Repeat movement key to keep moving.[0m
+[0;32mI (564) chassis_teleop: Linear speed range 2-25 cm/s; turn speed range 10-80 deg/s.[0m
+[0;32mI (571) chassis_teleop: speed=8 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (1079) chassis_teleop: speed=8 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (1579) chassis_teleop: speed=8 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (2079) chassis_teleop: speed=8 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (2579) chassis_teleop: speed=8 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (3079) chassis_teleop: speed=8 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (3579) chassis_teleop: speed=8 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (4079) chassis_teleop: speed=8 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (4579) chassis_teleop: speed=8 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;33mW (4819) chassis_teleop: Unknown key. Press h for controls.[0m
+[0;33mW (4819) chassis_teleop: Unknown key. Press h for controls.[0m
+[0;33mW (4819) chassis_teleop: Unknown key. Press h for controls.[0m
+[0;32mI (5079) chassis_teleop: speed=8 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (5579) chassis_teleop: speed=8 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (5743) chassis_teleop: Translation speed: 9 cm/s[0m
+[0;32mI (6079) chassis_teleop: speed=9 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (6203) chassis_teleop: Translation speed: 10 cm/s[0m
+[0;32mI (6543) chassis_teleop: Translation speed: 11 cm/s[0m
+[0;32mI (6579) chassis_teleop: speed=11 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (6743) chassis_teleop: Translation speed: 12 cm/s[0m
+[0;32mI (6943) chassis_teleop: Translation speed: 13 cm/s[0m
+[0;32mI (7079) chassis_teleop: speed=13 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (7163) chassis_teleop: Translation speed: 14 cm/s[0m
+[0;32mI (7579) chassis_teleop: speed=14 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (7583) chassis_teleop: Translation speed: 15 cm/s[0m
+[0;32mI (8079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (8579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (9079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (9579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (10079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (10579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (11079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (11579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (12079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (12579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (13079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (13579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (14079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (14579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (15079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (15579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (16079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (16579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[1;31mE (16683) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[0;32mI (17079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=ON odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (17579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=ON odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (18079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=ON odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[1;31mE (18523) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[0;32mI (18579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=ON odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (19079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=ON odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (19579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=ON odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (20079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=ON odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (20579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=ON odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (21079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=ON odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (21579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=ON odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (22079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=ON odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (22579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=ON odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[1;31mE (22583) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[0;32mI (23079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=ON odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[1;31mE (23083) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[1;31mE (23123) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[1;31mE (23143) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[1;31mE (23183) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[1;31mE (23203) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[1;31mE (23223) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[1;31mE (23263) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[1;31mE (23303) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[1;31mE (23323) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[1;31mE (23363) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[1;31mE (23383) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[1;31mE (23423) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[1;31mE (23443) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[1;31mE (23483) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[1;31mE (23503) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[1;31mE (23543) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[1;31mE (23563) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[0;32mI (23579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=ON odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[1;31mE (23603) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[1;31mE (23623) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[1;31mE (23663) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[1;31mE (23683) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[1;31mE (23723) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[1;31mE (23743) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[1;31mE (23783) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[1;31mE (23803) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[1;31mE (23843) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[1;31mE (23863) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[0;32mI (24079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=ON odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (24579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=ON odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (25079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=ON odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;33mW (25423) chassis_teleop: Emergency stop cleared; movement requires a fresh keypress[0m
+[0;32mI (25579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (26079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (26579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (27079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (27579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (28079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (28579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (29079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (29579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (30079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (30579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (31079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (31579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (32079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (32579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (33079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (33579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (34079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (34579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (35079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (35579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (35803) chassis_teleop: W/S=forward/back, A/D=CCW/CW turn, Q/E=left/right strafe[0m
+[0;32mI (35803) chassis_teleop: J/K=linear speed +/-, U/I=turn speed +/-, X=reset odometry[0m
+[0;33mW (35806) chassis_teleop: Z=immediate latched stop; press C to clear it. Repeat movement key to keep moving.[0m
+[0;32mI (35816) chassis_teleop: Linear speed range 2-25 cm/s; turn speed range 10-80 deg/s.[0m
+[0;32mI (36079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (36579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (37079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (37579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (38079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (38579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (39079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (39579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (40079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (40579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (41079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (41503) chassis_teleop: W/S=forward/back, A/D=CCW/CW turn, Q/E=left/right strafe[0m
+[0;32mI (41503) chassis_teleop: J/K=linear speed +/-, U/I=turn speed +/-, X=reset odometry[0m
+[0;33mW (41506) chassis_teleop: Z=immediate latched stop; press C to clear it. Repeat movement key to keep moving.[0m
+[0;32mI (41516) chassis_teleop: Linear speed range 2-25 cm/s; turn speed range 10-80 deg/s.[0m
+[0;32mI (41579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (41683) chassis_teleop: W/S=forward/back, A/D=CCW/CW turn, Q/E=left/right strafe[0m
+[0;32mI (41683) chassis_teleop: J/K=linear speed +/-, U/I=turn speed +/-, X=reset odometry[0m
+[0;33mW (41686) chassis_teleop: Z=immediate latched stop; press C to clear it. Repeat movement key to keep moving.[0m
+[0;32mI (41696) chassis_teleop: Linear speed range 2-25 cm/s; turn speed range 10-80 deg/s.[0m
+[0;32mI (42079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (42579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (43079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (43579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (43723) chassis_teleop: W/S=forward/back, A/D=CCW/CW turn, Q/E=left/right strafe[0m
+[0;32mI (43723) chassis_teleop: J/K=linear speed +/-, U/I=turn speed +/-, X=reset odometry[0m
+[0;33mW (43726) chassis_teleop: Z=immediate latched stop; press C to clear it. Repeat movement key to keep moving.[0m
+[0;32mI (43736) chassis_teleop: Linear speed range 2-25 cm/s; turn speed range 10-80 deg/s.[0m
+[0;32mI (43983) chassis_teleop: W/S=forward/back, A/D=CCW/CW turn, Q/E=left/right strafe[0m
+[0;32mI (43983) chassis_teleop: J/K=linear speed +/-, U/I=turn speed +/-, X=reset odometry[0m
+[0;33mW (43986) chassis_teleop: Z=immediate latched stop; press C to clear it. Repeat movement key to keep moving.[0m
+[0;32mI (43996) chassis_teleop: Linear speed range 2-25 cm/s; turn speed range 10-80 deg/s.[0m
+[0;32mI (44079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (44283) chassis_teleop: W/S=forward/back, A/D=CCW/CW turn, Q/E=left/right strafe[0m
+[0;32mI (44283) chassis_teleop: J/K=linear speed +/-, U/I=turn speed +/-, X=reset odometry[0m
+[0;33mW (44286) chassis_teleop: Z=immediate latched stop; press C to clear it. Repeat movement key to keep moving.[0m
+[0;32mI (44296) chassis_teleop: Linear speed range 2-25 cm/s; turn speed range 10-80 deg/s.[0m
+[0;32mI (44579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (45079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (45283) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (45579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (45643) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (46079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (46123) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (46579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (47079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (47579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (48079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (48183) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (48579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (48683) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (48723) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (48743) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (48783) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (48803) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (48843) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (48863) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (48923) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (48943) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (48963) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (49003) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (49023) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (49063) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (49079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (49083) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (49123) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (49143) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (49183) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (49203) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (49243) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (49263) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (49303) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (49323) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (49363) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (49579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (50079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (50579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (50883) chassis_teleop: W/S=forward/back, A/D=CCW/CW turn, Q/E=left/right strafe[0m
+[0;32mI (50883) chassis_teleop: J/K=linear speed +/-, U/I=turn speed +/-, X=reset odometry[0m
+[0;33mW (50886) chassis_teleop: Z=immediate latched stop; press C to clear it. Repeat movement key to keep moving.[0m
+[0;32mI (50896) chassis_teleop: Linear speed range 2-25 cm/s; turn speed range 10-80 deg/s.[0m
+[0;32mI (51079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (51183) chassis_teleop: W/S=forward/back, A/D=CCW/CW turn, Q/E=left/right strafe[0m
+[0;32mI (51183) chassis_teleop: J/K=linear speed +/-, U/I=turn speed +/-, X=reset odometry[0m
+[0;33mW (51186) chassis_teleop: Z=immediate latched stop; press C to clear it. Repeat movement key to keep moving.[0m
+[0;32mI (51196) chassis_teleop: Linear speed range 2-25 cm/s; turn speed range 10-80 deg/s.[0m
+[0;32mI (51579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (52079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (52579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (53079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (53579) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (54063) chassis_teleop: W/S=forward/back, A/D=CCW/CW turn, Q/E=left/right strafe[0m
+[0;32mI (54063) chassis_teleop: J/K=linear speed +/-, U/I=turn speed +/-, X=reset odometry[0m
+[0;33mW (54066) chassis_teleop: Z=immediate latched stop; press C to clear it. Repeat movement key to keep moving.[0m
+[0;32mI (54076) chassis_teleop: Linear speed range 2-25 cm/s; turn speed range 10-80 deg/s.[0m
+[0;32mI (54079) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (54312) chassis_teleop: W/S=forward/back, A/D=CCW/CW turn, Q/E=left/right strafe[0m
+[0;32mI (54312) chassis_teleop: J/K=linear speed +/-, U/I=turn speed +/-, X=reset odometry[0m
+[0;33mW (54315) chassis_teleop: Z=immediate latched stop; press C to clear it. Repeat movement key to keep moving.[0m
+[0;32mI (54325) chassis_teleop: Linear speed range 2-25 cm/s; turn speed range 10-80 deg/s.[0m
+[0;32mI (54512) chassis_teleop: W/S=forward/back, A/D=CCW/CW turn, Q/E=left/right strafe[0m
+[0;32mI (54512) chassis_teleop: J/K=linear speed +/-, U/I=turn speed +/-, X=reset odometry[0m
+[0;33mW (54515) chassis_teleop: Z=immediate latched stop; press C to clear it. Repeat movement key to keep moving.[0m
+[0;32mI (54525) chassis_teleop: Linear speed range 2-25 cm/s; turn speed range 10-80 deg/s.[0m
+[0;32mI (54591) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (55091) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (55591) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (56091) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;33mW (56212) chassis_teleop: Emergency stop cleared; movement requires a fresh keypress[0m
+[0;33mW (56412) chassis_teleop: Emergency stop cleared; movement requires a fresh keypress[0m
+[0;32mI (56591) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;33mW (56612) chassis_teleop: Emergency stop cleared; movement requires a fresh keypress[0m
+[0;32mI (57091) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (57252) chassis_teleop: Translation speed: 16 cm/s[0m
+[0;32mI (57591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (58091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (58591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (59091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (59591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (59892) chassis_teleop: W/S=forward/back, A/D=CCW/CW turn, Q/E=left/right strafe[0m
+[0;32mI (59892) chassis_teleop: J/K=linear speed +/-, U/I=turn speed +/-, X=reset odometry[0m
+[0;33mW (59895) chassis_teleop: Z=immediate latched stop; press C to clear it. Repeat movement key to keep moving.[0m
+[0;32mI (59905) chassis_teleop: Linear speed range 2-25 cm/s; turn speed range 10-80 deg/s.[0m
+[0;32mI (60091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (60092) chassis_teleop: W/S=forward/back, A/D=CCW/CW turn, Q/E=left/right strafe[0m
+[0;32mI (60095) chassis_teleop: J/K=linear speed +/-, U/I=turn speed +/-, X=reset odometry[0m
+[0;33mW (60102) chassis_teleop: Z=immediate latched stop; press C to clear it. Repeat movement key to keep moving.[0m
+[0;32mI (60112) chassis_teleop: Linear speed range 2-25 cm/s; turn speed range 10-80 deg/s.[0m
+[0;32mI (60591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(2.5, -3.0 cm, -9.8 deg)[0m
+[0;32mI (61091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(6.3, -21.3 cm, -58.2 deg)[0m
+[0;32mI (61591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-5.3, -36.5 cm, -107.6 deg)[0m
+[0;32mI (62091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-24.5, -37.5 cm, -157.3 deg)[0m
+[0;32mI (62591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-37.7, -23.5 cm, -207.2 deg)[0m
+[0;32mI (63091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-35.5, -4.3 cm, -257.1 deg)[0m
+[0;32mI (63591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-19.4, 6.3 cm, -307.0 deg)[0m
+[0;32mI (64091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-0.9, 0.8 cm, -357.0 deg)[0m
+[0;32mI (64591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(6.8, -16.8 cm, -406.9 deg)[0m
+[0;32mI (65091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-1.7, -34.1 cm, -456.8 deg)[0m
+[0;32mI (65591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-20.4, -38.7 cm, -506.7 deg)[0m
+[0;32mI (66091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-36.0, -27.4 cm, -556.5 deg)[0m
+[0;32mI (66591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-37.3, -8.1 cm, -606.5 deg)[0m
+[0;32mI (67091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-23.5, 5.3 cm, -656.4 deg)[0m
+[0;32mI (67591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-4.3, 3.3 cm, -706.4 deg)[0m
+[0;32mI (68091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(6.5, -12.7 cm, -756.5 deg)[0m
+[0;32mI (68591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(1.2, -31.3 cm, -806.6 deg)[0m
+[0;32mI (69091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-16.5, -39.1 cm, -856.7 deg)[0m
+[0;32mI (69591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-33.9, -30.6 cm, -906.8 deg)[0m
+[0;32mI (70091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-38.4, -11.7 cm, -957.0 deg)[0m
+[0;32mI (70591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-26.8, 3.8 cm, -1007.2 deg)[0m
+[0;32mI (71091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-7.5, 4.9 cm, -1057.4 deg)[0m
+[0;32mI (71591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(5.7, -9.3 cm, -1107.7 deg)[0m
+[0;32mI (72091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(3.2, -28.6 cm, -1158.0 deg)[0m
+[0;32mI (72591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-13.1, -38.9 cm, -1208.2 deg)[0m
+[0;32mI (73091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-31.6, -33.0 cm, -1258.4 deg)[0m
+[0;32mI (73591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-38.8, -15.0 cm, -1308.7 deg)[0m
+[0;32mI (74091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-29.6, 2.1 cm, -1359.0 deg)[0m
+[0;32mI (74591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-10.6, 5.9 cm, -1409.2 deg)[0m
+[0;32mI (75091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(4.5, -6.3 cm, -1459.4 deg)[0m
+[0;32mI (75591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(4.8, -25.6 cm, -1509.6 deg)[0m
+[0;32mI (76091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-9.9, -38.3 cm, -1559.9 deg)[0m
+[0;32mI (76400) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (76591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(4.4, -6.0 cm, -18.6 deg)[0m
+[0;32mI (77091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(4.9, -25.4 cm, -69.0 deg)[0m
+[0;32mI (77591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-9.7, -38.2 cm, -119.4 deg)[0m
+[0;32mI (78091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-28.9, -35.2 cm, -169.8 deg)[0m
+[0;32mI (78300) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (78520) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (78591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(1.7, -1.9 cm, -6.5 deg)[0m
+[0;32mI (78760) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (79000) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (79091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(2.2, -2.6 cm, -8.6 deg)[0m
+[0;32mI (79220) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (79540) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (79591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(1.2, -1.3 cm, -4.5 deg)[0m
+[1;31mE (79820) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[0;32mI (80091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=ON odom=(6.8, -17.1 cm, -47.4 deg)[0m
+[0;32mI (80591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=ON odom=(6.5, -19.8 cm, -54.5 deg)[0m
+[0;32mI (81091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=ON odom=(6.5, -19.8 cm, -54.5 deg)[0m
+[0;32mI (81591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=ON odom=(6.5, -19.8 cm, -54.5 deg)[0m
+[0;33mW (81720) chassis_teleop: Emergency stop cleared; movement requires a fresh keypress[0m
+[0;32mI (82091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(6.5, -19.8 cm, -54.5 deg)[0m
+[0;32mI (82591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(6.5, -19.8 cm, -54.5 deg)[0m
+[0;32mI (83091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(6.5, -19.8 cm, -54.5 deg)[0m
+[0;32mI (83591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(6.5, -19.8 cm, -54.5 deg)[0m
+[0;32mI (84091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(6.5, -19.8 cm, -54.5 deg)[0m
+[0;32mI (84591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(6.5, -19.8 cm, -54.5 deg)[0m
+[0;32mI (85091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(6.5, -19.8 cm, -54.5 deg)[0m
+[0;32mI (85591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(6.5, -19.8 cm, -54.5 deg)[0m
+[0;32mI (86091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(6.5, -19.8 cm, -54.5 deg)[0m
+[0;32mI (86591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(6.5, -19.8 cm, -54.5 deg)[0m
+[0;32mI (87091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(6.5, -19.8 cm, -54.5 deg)[0m
+[0;32mI (87591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(6.5, -19.8 cm, -54.5 deg)[0m
+[0;32mI (88091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(6.5, -19.8 cm, -54.5 deg)[0m
+[0;32mI (88591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-2.0, -19.9 cm, -33.0 deg)[0m
+[0;32mI (89091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-17.1, -30.8 cm, 15.1 deg)[0m
+[0;32mI (89591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-19.1, -49.5 cm, 63.8 deg)[0m
+[0;32mI (90091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-6.2, -63.4 cm, 113.0 deg)[0m
+[0;32mI (90591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(12.8, -62.7 cm, 162.2 deg)[0m
+[0;32mI (91091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(24.7, -47.8 cm, 211.6 deg)[0m
+[0;32mI (91591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(21.2, -29.1 cm, 261.0 deg)[0m
+[0;32mI (92091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(4.6, -19.6 cm, 310.4 deg)[0m
+[0;32mI (92591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-13.4, -26.0 cm, 359.8 deg)[0m
+[0;32mI (93091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-20.2, -43.8 cm, 409.2 deg)[0m
+[0;32mI (93591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-11.2, -60.6 cm, 458.6 deg)[0m
+[0;32mI (94091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(7.5, -64.6 cm, 508.0 deg)[0m
+[1;31mE (94320) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[0;32mI (94591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=ON odom=(21.0, -55.8 cm, 549.3 deg)[0m
+[0;32mI (95091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=ON odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (95591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=ON odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (96091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=ON odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (96591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=ON odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (97091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=ON odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;33mW (97100) chassis_teleop: Emergency stop cleared; movement requires a fresh keypress[0m
+[0;32mI (97591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (98091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (98591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (99091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (99591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (100091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (100591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (101091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (101591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (102091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (102591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (103091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (103591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (104091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (104591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (105091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (105591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (106091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (106591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (107091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (107591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (108091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (108591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (109091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (109591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (110091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (110591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (111091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (111591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (112091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (112591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (113091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (113591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (114091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (114591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (115091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (115591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (116091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (116591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (117091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (117120) chassis_teleop: W/S=forward/back, A/D=CCW/CW turn, Q/E=left/right strafe[0m
+[0;32mI (117120) chassis_teleop: J/K=linear speed +/-, U/I=turn speed +/-, X=reset odometry[0m
+[0;33mW (117123) chassis_teleop: Z=immediate latched stop; press C to clear it. Repeat movement key to keep moving.[0m
+[0;32mI (117133) chassis_teleop: Linear speed range 2-25 cm/s; turn speed range 10-80 deg/s.[0m
+[0;32mI (117591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (117981) chassis_teleop: W/S=forward/back, A/D=CCW/CW turn, Q/E=left/right strafe[0m
+[0;32mI (117981) chassis_teleop: J/K=linear speed +/-, U/I=turn speed +/-, X=reset odometry[0m
+[0;33mW (117984) chassis_teleop: Z=immediate latched stop; press C to clear it. Repeat movement key to keep moving.[0m
+[0;32mI (117994) chassis_teleop: Linear speed range 2-25 cm/s; turn speed range 10-80 deg/s.[0m
+[0;32mI (118091) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (118242) chassis_teleop: W/S=forward/back, A/D=CCW/CW turn, Q/E=left/right strafe[0m
+[0;32mI (118242) chassis_teleop: J/K=linear speed +/-, U/I=turn speed +/-, X=reset odometry[0m
+[0;33mW (118245) chassis_teleop: Z=immediate latched stop; press C to clear it. Repeat movement key to keep moving.[0m
+[0;32mI (118255) chassis_teleop: Linear speed range 2-25 cm/s; turn speed range 10-80 deg/s.[0m
+[0;32mI (118563) chassis_teleop: W/S=forward/back, A/D=CCW/CW turn, Q/E=left/right strafe[0m
+[0;32mI (118563) chassis_teleop: J/K=linear speed +/-, U/I=turn speed +/-, X=reset odometry[0m
+[0;33mW (118566) chassis_teleop: Z=immediate latched stop; press C to clear it. Repeat movement key to keep moving.[0m
+[0;32mI (118576) chassis_teleop: Linear speed range 2-25 cm/s; turn speed range 10-80 deg/s.[0m
+[0;32mI (118591) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (119092) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (119592) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (120092) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[1;31mE (120404) chassis_teleop: EMERGENCY STOP LATCHED; press c to clear[0m
+[0;32mI (120592) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=ON odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (121092) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=ON odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;33mW (121464) chassis_teleop: Emergency stop cleared; movement requires a fresh keypress[0m
+[0;32mI (121592) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;33mW (121684) chassis_teleop: Emergency stop cleared; movement requires a fresh keypress[0m
+[0;33mW (121884) chassis_teleop: Emergency stop cleared; movement requires a fresh keypress[0m
+[0;33mW (122064) chassis_teleop: Emergency stop cleared; movement requires a fresh keypress[0m
+[0;32mI (122092) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (122592) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (123092) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (123592) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(22.2, -53.9 cm, 554.9 deg)[0m
+[0;32mI (123704) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (123944) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (124092) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (124184) chassis_teleop: Odometry reset to (0, 0, 0)[0m
+[0;32mI (124592) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (125092) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (125592) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (126092) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (126592) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (127092) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (127592) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (128092) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-0.0, -0.0 cm, 0.0 deg)[0m
+[0;32mI (128592) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-0.0, -0.0 cm, 0.0 deg)[0m
+[0;32mI (129092) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-0.0, 0.0 cm, -0.0 deg)[0m
+[0;32mI (129592) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-0.0, -0.0 cm, 0.0 deg)[0m
+[0;32mI (130092) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-0.0, -0.0 cm, 0.0 deg)[0m
+[0;32mI (130592) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-0.0, -0.0 cm, 0.0 deg)[0m
+[0;32mI (131092) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-0.0, -0.0 cm, 0.0 deg)[0m
+[0;33mW (131244) chassis_teleop: Emergency stop cleared; movement requires a fresh keypress[0m
+[0;33mW (131464) chassis_teleop: Emergency stop cleared; movement requires a fresh keypress[0m
+[0;32mI (131592) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-0.0, -0.0 cm, 0.0 deg)[0m
+[0;32mI (132092) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-0.0, -0.0 cm, 0.0 deg)[0m
+[0;32mI (132592) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-0.0, -0.0 cm, 0.0 deg)[0m
+[0;32mI (133092) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-0.0, -0.0 cm, 0.0 deg)[0m
+[0;32mI (133592) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-0.0, -0.0 cm, 0.0 deg)[0m
+[0;32mI (134092) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-0.0, -0.0 cm, 0.0 deg)[0m
+[0;32mI (134592) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-0.0, -0.0 cm, 0.0 deg)[0m
+[0;32mI (135092) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-0.0, -0.0 cm, 0.0 deg)[0m
+[0;32mI (135592) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-0.0, -0.0 cm, 0.0 deg)[0m
+[0;32mI (136092) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-0.0, -0.0 cm, 0.0 deg)[0m
+[0;32mI (136592) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-0.0, -0.0 cm, 0.0 deg)[0m
+[0;32mI (137092) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-0.0, -0.0 cm, 0.0 deg)[0m
+[0;32mI (137592) chassis_teleop: speed=16 cm/s turn=30 deg/s estop=off odom=(-0.0, -0.0 cm, 0.0 deg)[0m
+[0;32mI (137944) chassis_teleop: Translation speed: 17 cm/s[0m
+[0;32mI (138092) chassis_teleop: speed=17 cm/s turn=30 deg/s estop=off odom=(-0.0, -0.0 cm, 0.0 deg)[0m
+[0;32mI (138592) chassis_teleop: speed=17 cm/s turn=30 deg/s estop=off odom=(-0.0, -0.0 cm, 0.0 deg)[0m
+[0;32mI (138784) chassis_teleop: Translation speed: 16 cm/s[0m
+[0;32mI (139044) chassis_teleop: Translation speed: 15 cm/s[0m
+[0;32mI (139092) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(-0.0, -0.0 cm, 0.0 deg)[0m
+[0;32mI (139592) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(-0.0, -0.0 cm, 0.0 deg)[0m
+[0;32mI (140092) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(-0.0, -0.0 cm, 0.0 deg)[0m
+[0;32mI (140592) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(-0.0, -0.0 cm, 0.0 deg)[0m
+[0;32mI (141092) chassis_teleop: speed=15 cm/s turn=30 deg/s estop=off odom=(-0.0, -0.0 cm, 0.0 deg)[0m

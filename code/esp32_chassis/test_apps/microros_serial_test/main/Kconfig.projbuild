@@ -1,0 +1,11 @@
+menu "micro-ROS serial test settings"
+
+config MICROROS_TEST_TASK_STACK
+    int "micro-ROS task stack size (bytes)"
+    default 16000
+
+config MICROROS_TEST_TASK_PRIORITY
+    int "micro-ROS task priority"
+    default 5
+
+endmenu

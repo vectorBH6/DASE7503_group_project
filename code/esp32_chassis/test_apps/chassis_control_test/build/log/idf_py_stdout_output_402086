@@ -1,0 +1,1057 @@
+Command: /tmp/codex-espressif-tools/python_env/idf5.5_py3.12_env/bin/python /tmp/codex-esp-idf-v5.5.5/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/chassis_control_test/build/chassis_control_test.elf /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/chassis_control_test/build/bootloader/bootloader.elf -m '/tmp/codex-espressif-tools/python_env/idf5.5_py3.12_env/bin/python' '/tmp/codex-esp-idf-v5.5.5/tools/idf.py' '-p' '/dev/ttyUSB0'
+u freq: 160000000 Hz
+[0;32mI (399) app_init: Applicati�ESP-ROM:esp32s3-20210327[0m
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x29 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1668
+load:0x403c8700,len:0xec0
+load:0x403cb700,len:0x3178
+entry 0x403c894c
+[0;32mI (25) boot: ESP-IDF v5.5.5 2nd stage bootloader[0m
+[0;32mI (25) boot: compile time Oct 12 2026 18:59:16[0m
+[0;32mI (25) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (28) boot: efuse block revision: v1.3[0m
+[0;32mI (31) qio_mode: Enabling default flash chip QIO[0m
+[0;32mI (36) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (40) boot.esp32s3: SPI Mode       : QIO[0m
+[0;32mI (43) boot.esp32s3: SPI Flash Size : 4MB[0m
+[0;32mI (47) boot: Enabling RNG early entropy source...[0m
+[0;32mI (52) boot: Partition Table:[0m
+[0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (60) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (67) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (74) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (80) boot: End of partition table[0m
+[0;32mI (83) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=0bcb8h ( 48312) map[0m
+[0;32mI (98) esp_image: segment 1: paddr=0001bce0 vaddr=3fc93000 size=03098h ( 12440) load[0m
+[0;32mI (101) esp_image: segment 2: paddr=0001ed80 vaddr=40374000 size=01298h (  4760) load[0m
+[0;32mI (107) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=19c38h (105528) map[0m
+[0;32mI (130) esp_image: segment 4: paddr=00039c60 vaddr=40375298 size=0dd2ch ( 56620) load[0m
+[0;32mI (141) esp_image: segment 5: paddr=00047994 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (147) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (148) boot: Disabling RNG early entropy source...[0m
+[0;32mI (159) esp_psram: Found 2MB PSRAM device[0m
+[0;32mI (159) esp_psram: Speed: 80MHz[0m
+[0;32mI (159) cpu_start: Multicore app[0m
+[0;32mI (389) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (397) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (397) cpu_start: Pro cpu start user code[0m
+[0;32mI (398) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (399) app_init: Application information:[0m
+[0;32mI (403) app_init: Project name:     chassis_control_test[0m
+[0;32mI (408) app_init: App version:      1[0m
+[0;32mI (412) app_init: Compile time:     Oct 12 2026 18:59:28[0m
+[0;32mI (417) app_init: ELF file SHA256:  2ae629744...[0m
+[0;32mI (421) app_init: ESP-IDF:          v5.5.5[0m
+[0;32mI (425) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (429) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (433) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (436) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (443) heap_init: At 3FC96B80 len 00052B90 (330 KiB): RAM[0m
+[0;32mI (448) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (453) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (458) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (464) esp_psram: Adding pool of 2048K of PSRAM memory to heap allocator[0m
+[0;32mI (471) spi_flash: detected chip: gd[0m
+[0;32mI (473) spi_flash: flash io: qio[0m
+[0;32mI (476) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (483) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (489) main_task: Started on CPU0[0m
+[0;32mI (513) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (513) main_task: Calling app_main()[0m
+[0;32mI (515) chassis_control: Ready: wheel=65.0 mm, wheelbase=164.0x159.0 mm (provisional), CPR=1040, breakaway=60%[0m
+[0;33mW (523) chassis_teleop: Wheels must be lifted clear of the floor for initial polarity checks.[0m
+[0;33mW (531) chassis_teleop: Wheelbase 164x159 mm and 1040 counts/rev are provisional; verify before judging odometry.[0m
+[0;32mI (541) chassis_teleop: W/S=forward/back, A/D=CCW/CW turn, Q/E=left/right strafe[0m
+[0;32mI (548) chassis_teleop: J/K=linear speed +/-, U/I=turn speed +/-, X=reset odometry[0m
+[0;33mW (556) chassis_teleop: Z=immediate latched stop; C=clear. Movement key expires after 700 ms without repeat.[0m
+[0;32mI (565) chassis_teleop: Linear speed range 2-25 cm/s; turn speed range 10-80 deg/s.[0m
+[0;32mI (573) chassis_teleop: key=idle age=109 ms speed=8 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (582) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=0 delta=0[0m
+[0;32mI (589) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=0 delta=0[0m
+[0;32mI (597) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=0 delta=0[0m
+[0;32mI (604) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=0 delta=0[0m
+[0;32mI (1112) chassis_teleop: key=idle age=648 ms speed=8 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (1112) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=0 delta=0[0m
+[0;32mI (1118) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=0 delta=0[0m
+[0;32mI (1125) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=0 delta=0[0m
+[0;32mI (1133) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=0 delta=0[0m
+[0;32mI (1640) chassis_teleop: key=idle age=1176 ms speed=8 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (1640) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=0 delta=0[0m
+[0;32mI (1646) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=0 delta=0[0m
+[0;32mI (1653) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=0 delta=0[0m
+[0;32mI (1661) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=0 delta=0[0m
+[0;32mI (2168) chassis_teleop: key=idle age=1704 ms speed=8 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (2168) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=0 delta=0[0m
+[0;32mI (2174) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=0 delta=0[0m
+[0;32mI (2181) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=0 delta=0[0m
+[0;32mI (2189) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=0 delta=0[0m
+[0;32mI (2696) chassis_teleop: key=idle age=2232 ms speed=8 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (2696) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=0 delta=0[0m
+[0;32mI (2702) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=0 delta=0[0m
+[0;32mI (2709) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=0 delta=0[0m
+[0;32mI (2717) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=0 delta=0[0m
+[0;32mI (2844) chassis_teleop: W/S=forward/back, A/D=CCW/CW turn, Q/E=left/right strafe[0m
+[0;32mI (2844) chassis_teleop: J/K=linear speed +/-, U/I=turn speed +/-, X=reset odometry[0m
+[0;33mW (2847) chassis_teleop: Z=immediate latched stop; C=clear. Movement key expires after 700 ms without repeat.[0m
+[0;32mI (2857) chassis_teleop: Linear speed range 2-25 cm/s; turn speed range 10-80 deg/s.[0m
+[0;32mI (3224) chassis_teleop: key=idle age=2760 ms speed=8 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (3224) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=0 delta=0[0m
+[0;32mI (3230) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=0 delta=0[0m
+[0;32mI (3237) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=0 delta=0[0m
+[0;32mI (3245) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=0 delta=0[0m
+[0;32mI (3752) chassis_teleop: key=idle age=3288 ms speed=8 cm/s turn=30 deg/s estop=off odom=(0.0, 0.0 cm, 0.0 deg)[0m
+[0;32mI (3752) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=0 delta=0[0m
+[0;32mI (3758) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=0 delta=0[0m
+[0;32mI (3765) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=0 delta=0[0m
+[0;32mI (3773) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=0 delta=0[0m
+[0;32mI (3800) chassis_teleop: RX w forward[0m
+[0;32mI (4280) chassis_teleop: key=w forward age=479 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-41.9, -1.7 cm, 3.1 deg)[0m
+[0;32mI (4280) chassis_teleop: M1 target=+8.0 measured=-111.9 cm/s pwm=+85% encoder=-2177 delta=-57[0m
+[0;32mI (4287) chassis_teleop: M2 target=+8.0 measured=-110.0 cm/s pwm=+85% encoder=-2184 delta=-56[0m
+[0;32mI (4296) chassis_teleop: M3 target=+8.0 measured=-111.9 cm/s pwm=+85% encoder=-2116 delta=-57[0m
+[0;32mI (4304) chassis_teleop: M4 target=+8.0 measured=-104.1 cm/s pwm=+85% encoder=-2066 delta=-53[0m
+[0;33mW (4513) chassis_teleop: Movement key expired after 700 ms; stopping[0m
+[0;32mI (4812) chassis_teleop: key=idle age=1011 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-99.2, -6.7 cm, 6.2 deg)[0m
+[0;32mI (4812) chassis_teleop: M1 target=+0.0 measured=-96.2 cm/s pwm=+0% encoder=-5172 delta=-49[0m
+[0;32mI (4819) chassis_teleop: M2 target=+0.0 measured=-92.3 cm/s pwm=+0% encoder=-5142 delta=-47[0m
+[0;32mI (4827) chassis_teleop: M3 target=+0.0 measured=-92.3 cm/s pwm=+0% encoder=-5073 delta=-47[0m
+[0;32mI (4835) chassis_teleop: M4 target=+0.0 measured=-86.4 cm/s pwm=+0% encoder=-4886 delta=-44[0m
+[0;32mI (5343) chassis_teleop: key=idle age=1542 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-117.7, -9.0 cm, 13.6 deg)[0m
+[0;32mI (5343) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-6298 delta=0[0m
+[0;32mI (5350) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-6116 delta=0[0m
+[0;32mI (5358) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-5947 delta=0[0m
+[0;32mI (5365) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-5685 delta=0[0m
+[0;32mI (5873) chassis_teleop: key=idle age=2072 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-117.7, -8.9 cm, 13.6 deg)[0m
+[0;32mI (5873) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-6299 delta=0[0m
+[0;32mI (5880) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-6116 delta=0[0m
+[0;32mI (5888) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-5947 delta=0[0m
+[0;32mI (5895) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-5685 delta=0[0m
+[0;32mI (6023) chassis_teleop: RX w forward[0m
+[0;32mI (6403) chassis_teleop: key=w forward age=379 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-148.7, -17.2 cm, 15.2 deg)[0m
+[0;32mI (6403) chassis_teleop: M1 target=+8.0 measured=-113.9 cm/s pwm=+85% encoder=-7954 delta=-58[0m
+[0;32mI (6411) chassis_teleop: M2 target=+8.0 measured=-111.9 cm/s pwm=+85% encoder=-7772 delta=-57[0m
+[0;32mI (6419) chassis_teleop: M3 target=+8.0 measured=-110.0 cm/s pwm=+85% encoder=-7579 delta=-56[0m
+[0;32mI (6427) chassis_teleop: M4 target=+8.0 measured=-106.0 cm/s pwm=+85% encoder=-7276 delta=-54[0m
+[0;33mW (6733) chassis_teleop: Movement key expired after 700 ms; stopping[0m
+[0;32mI (6935) chassis_teleop: key=idle age=912 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-205.7, -34.7 cm, 18.2 deg)[0m
+[0;32mI (6935) chassis_teleop: M1 target=+0.6 measured=-111.9 cm/s pwm=+85% encoder=-11051 delta=-57[0m
+[0;32mI (6942) chassis_teleop: M2 target=+0.6 measured=-111.9 cm/s pwm=+85% encoder=-10838 delta=-57[0m
+[0;32mI (6951) chassis_teleop: M3 target=+0.6 measured=-109.9 cm/s pwm=+85% encoder=-10640 delta=-56[0m
+[0;32mI (6959) chassis_teleop: M4 target=+0.6 measured=-108.0 cm/s pwm=+85% encoder=-10206 delta=-55[0m
+[0;32mI (7467) chassis_teleop: key=idle age=1443 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-232.3, -44.0 cm, 26.2 deg)[0m
+[0;32mI (7467) chassis_teleop: M1 target=+0.0 measured=-13.7 cm/s pwm=+0% encoder=-12677 delta=-7[0m
+[0;32mI (7474) chassis_teleop: M2 target=+0.0 measured=-7.9 cm/s pwm=+0% encoder=-12314 delta=-4[0m
+[0;32mI (7482) chassis_teleop: M3 target=+0.0 measured=+2.0 cm/s pwm=+0% encoder=-12003 delta=1[0m
+[0;32mI (7490) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-11486 delta=0[0m
+[0;32mI (7898) chassis_teleop: RX s backward[0m
+[0;32mI (7998) chassis_teleop: key=s backward age=99 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-230.0, -42.6 cm, 26.7 deg)[0m
+[0;32mI (7998) chassis_teleop: M1 target=-3.2 measured=+74.6 cm/s pwm=-85% encoder=-12564 delta=38[0m
+[0;32mI (8005) chassis_teleop: M2 target=-3.2 measured=+78.5 cm/s pwm=-85% encoder=-12166 delta=40[0m
+[0;32mI (8014) chassis_teleop: M3 target=-3.2 measured=+76.6 cm/s pwm=-85% encoder=-11859 delta=39[0m
+[0;32mI (8022) chassis_teleop: M4 target=-3.2 measured=+76.6 cm/s pwm=-85% encoder=-11338 delta=39[0m
+[0;32mI (8530) chassis_teleop: key=s backward age=631 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-179.0, -17.7 cm, 24.7 deg)[0m
+[0;32mI (8530) chassis_teleop: M1 target=-8.0 measured=+111.9 cm/s pwm=-85% encoder=-9626 delta=57[0m
+[0;32mI (8538) chassis_teleop: M2 target=-8.0 measured=+110.0 cm/s pwm=-85% encoder=-9268 delta=56[0m
+[0;32mI (8546) chassis_teleop: M3 target=-8.0 measured=+111.9 cm/s pwm=-85% encoder=-8955 delta=57[0m
+[0;32mI (8554) chassis_teleop: M4 target=-8.0 measured=+108.0 cm/s pwm=-85% encoder=-8518 delta=55[0m
+[0;33mW (8613) chassis_teleop: Movement key expired after 700 ms; stopping[0m
+[0;32mI (9062) chassis_teleop: key=idle age=1163 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-131.4, 3.1 cm, 21.7 deg)[0m
+[0;32mI (9062) chassis_teleop: M1 target=+0.0 measured=+60.9 cm/s pwm=+0% encoder=-6891 delta=31[0m
+[0;32mI (9069) chassis_teleop: M2 target=+0.0 measured=+53.0 cm/s pwm=+0% encoder=-6617 delta=27[0m
+[0;32mI (9077) chassis_teleop: M3 target=+0.0 measured=+53.0 cm/s pwm=+0% encoder=-6305 delta=27[0m
+[0;32mI (9085) chassis_teleop: M4 target=+0.0 measured=+51.1 cm/s pwm=+0% encoder=-5957 delta=26[0m
+[0;32mI (9593) chassis_teleop: key=idle age=1694 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-124.1, 5.2 cm, 17.5 deg)[0m
+[0;32mI (9593) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-6394 delta=0[0m
+[0;32mI (9600) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-6222 delta=0[0m
+[0;32mI (9607) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-5988 delta=0[0m
+[0;32mI (9615) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-5625 delta=0[0m
+[0;32mI (9743) chassis_teleop: RX s backward[0m
+[0;32mI (10123) chassis_teleop: key=s backward age=379 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-93.4, 14.9 cm, 16.8 deg)[0m
+[0;32mI (10123) chassis_teleop: M1 target=-8.0 measured=+113.9 cm/s pwm=-85% encoder=-4758 delta=58[0m
+[0;32mI (10131) chassis_teleop: M2 target=-8.0 measured=+110.0 cm/s pwm=-85% encoder=-4564 delta=56[0m
+[0;32mI (10139) chassis_teleop: M3 target=-8.0 measured=+110.0 cm/s pwm=-85% encoder=-4353 delta=56[0m
+[0;32mI (10147) chassis_teleop: M4 target=-8.0 measured=+108.0 cm/s pwm=-85% encoder=-4007 delta=55[0m
+[0;33mW (10453) chassis_teleop: Movement key expired after 700 ms; stopping[0m
+[0;32mI (10655) chassis_teleop: key=idle age=912 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-36.0, 31.3 cm, 14.7 deg)[0m
+[0;32mI (10655) chassis_teleop: M1 target=-0.6 measured=+111.9 cm/s pwm=-85% encoder=-1657 delta=57[0m
+[0;32mI (10662) chassis_teleop: M2 target=-0.6 measured=+111.9 cm/s pwm=-85% encoder=-1518 delta=57[0m
+[0;32mI (10670) chassis_teleop: M3 target=-0.6 measured=+111.9 cm/s pwm=-85% encoder=-1297 delta=57[0m
+[0;32mI (10679) chassis_teleop: M4 target=-0.6 measured=+108.0 cm/s pwm=-85% encoder=-1035 delta=55[0m
+[0;32mI (11187) chassis_teleop: key=idle age=1443 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-9.0, 37.1 cm, 9.3 deg)[0m
+[0;32mI (11187) chassis_teleop: M1 target=+0.0 measured=+9.8 cm/s pwm=+0% encoder=-97 delta=5[0m
+[0;32mI (11193) chassis_teleop: M2 target=+0.0 measured=+2.0 cm/s pwm=+0% encoder=-116 delta=1[0m
+[0;32mI (11201) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=44 delta=0[0m
+[0;32mI (11209) chassis_teleop: M4 target=+0.0 measured=-2.0 cm/s pwm=+0% encoder=279 delta=-1[0m
+[0;32mI (11717) chassis_teleop: key=idle age=1973 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-9.0, 37.1 cm, 9.0 deg)[0m
+[0;32mI (11717) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-86 delta=0[0m
+[0;32mI (11723) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-111 delta=0[0m
+[0;32mI (11731) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=44 delta=0[0m
+[0;32mI (11739) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=277 delta=0[0m
+[0;32mI (11907) chassis_teleop: RX a turn-left[0m
+[0;32mI (12247) chassis_teleop: key=a turn-left age=339 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-9.0, 36.8 cm, -89.7 deg)[0m
+[0;32mI (12247) chassis_teleop: M1 target=-8.2 measured=+110.0 cm/s pwm=-85% encoder=1354 delta=56[0m
+[0;32mI (12255) chassis_teleop: M2 target=-8.2 measured=+110.0 cm/s pwm=-85% encoder=1310 delta=56[0m
+[0;32mI (12263) chassis_teleop: M3 target=+8.2 measured=-110.0 cm/s pwm=+85% encoder=-1375 delta=-56[0m
+[0;32mI (12271) chassis_teleop: M4 target=+8.2 measured=-108.0 cm/s pwm=+85% encoder=-1110 delta=-55[0m
+[0;33mW (12613) chassis_teleop: Movement key expired after 700 ms; stopping[0m
+[0;32mI (12779) chassis_teleop: key=idle age=871 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-9.2, 37.3 cm, -297.6 deg)[0m
+[0;32mI (12779) chassis_teleop: M1 target=-4.3 measured=+113.9 cm/s pwm=-85% encoder=4400 delta=58[0m
+[0;32mI (12786) chassis_teleop: M2 target=-4.3 measured=+110.0 cm/s pwm=-85% encoder=4299 delta=56[0m
+[0;32mI (12794) chassis_teleop: M3 target=+4.3 measured=-110.0 cm/s pwm=+85% encoder=-4385 delta=-56[0m
+[0;32mI (12803) chassis_teleop: M4 target=+4.3 measured=-108.0 cm/s pwm=+85% encoder=-4002 delta=-55[0m
+[0;32mI (13311) chassis_teleop: key=idle age=1403 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-9.2, 36.1 cm, -447.4 deg)[0m
+[0;32mI (13311) chassis_teleop: M1 target=+0.0 measured=+35.3 cm/s pwm=+0% encoder=6668 delta=18[0m
+[0;32mI (13318) chassis_teleop: M2 target=+0.0 measured=+25.5 cm/s pwm=+0% encoder=6441 delta=13[0m
+[0;32mI (13326) chassis_teleop: M3 target=+0.0 measured=-25.5 cm/s pwm=+0% encoder=-6537 delta=-13[0m
+[0;32mI (13334) chassis_teleop: M4 target=+0.0 measured=-23.6 cm/s pwm=+0% encoder=-6043 delta=-12[0m
+[0;32mI (13842) chassis_teleop: key=idle age=1934 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-9.5, 35.5 cm, -454.8 deg)[0m
+[0;32mI (13842) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=6839 delta=0[0m
+[0;32mI (13849) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=6544 delta=0[0m
+[0;32mI (13857) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-6608 delta=0[0m
+[0;32mI (13865) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-6127 delta=0[0m
+[0;32mI (14072) chassis_teleop: RX w forward[0m
+[0;32mI (14372) chassis_teleop: key=w forward age=299 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-7.5, 59.9 cm, -454.9 deg)[0m
+[0;32mI (14372) chassis_teleop: M1 target=+8.0 measured=-110.0 cm/s pwm=+85% encoder=5592 delta=-56[0m
+[0;32mI (14380) chassis_teleop: M2 target=+8.0 measured=-110.0 cm/s pwm=+85% encoder=5299 delta=-56[0m
+[0;32mI (14388) chassis_teleop: M3 target=+8.0 measured=-110.0 cm/s pwm=+85% encoder=-7876 delta=-56[0m
+[0;32mI (14396) chassis_teleop: M4 target=+8.0 measured=-106.0 cm/s pwm=+85% encoder=-7353 delta=-54[0m
+[0;33mW (14773) chassis_teleop: Movement key expired after 700 ms; stopping[0m
+[0;32mI (14904) chassis_teleop: key=idle age=831 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-4.0, 118.4 cm, -452.8 deg)[0m
+[0;32mI (14904) chassis_teleop: M1 target=+3.5 measured=-111.9 cm/s pwm=+85% encoder=2563 delta=-57[0m
+[0;32mI (14911) chassis_teleop: M2 target=+3.5 measured=-110.0 cm/s pwm=+85% encoder=2294 delta=-56[0m
+[0;32mI (14919) chassis_teleop: M3 target=+3.5 measured=-111.9 cm/s pwm=+85% encoder=-10894 delta=-57[0m
+[0;32mI (14928) chassis_teleop: M4 target=+3.5 measured=-108.0 cm/s pwm=+85% encoder=-10249 delta=-55[0m
+[0;32mI (15436) chassis_teleop: key=idle age=1363 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-3.1, 155.0 cm, -447.0 deg)[0m
+[0;32mI (15436) chassis_teleop: M1 target=+0.0 measured=-23.6 cm/s pwm=+0% encoder=570 delta=-12[0m
+[0;32mI (15443) chassis_teleop: M2 target=+0.0 measured=-19.6 cm/s pwm=+0% encoder=394 delta=-10[0m
+[0;32mI (15451) chassis_teleop: M3 target=+0.0 measured=-7.9 cm/s pwm=+0% encoder=-12721 delta=-4[0m
+[0;32mI (15459) chassis_teleop: M4 target=+0.0 measured=-11.8 cm/s pwm=+0% encoder=-11984 delta=-6[0m
+[0;32mI (15927) chassis_teleop: RX w forward[0m
+[0;32mI (15967) chassis_teleop: key=w forward age=39 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-3.0, 156.0 cm, -445.2 deg)[0m
+[0;32mI (15967) chassis_teleop: M1 target=+1.4 measured=-11.8 cm/s pwm=+73% encoder=485 delta=-6[0m
+[0;32mI (15974) chassis_teleop: M2 target=+1.4 measured=-13.7 cm/s pwm=+75% encoder=326 delta=-7[0m
+[0;32mI (15982) chassis_teleop: M3 target=+1.4 measured=-11.8 cm/s pwm=+73% encoder=-12741 delta=-6[0m
+[0;32mI (15991) chassis_teleop: M4 target=+1.4 measured=-13.7 cm/s pwm=+75% encoder=-12015 delta=-7[0m
+[0;32mI (16499) chassis_teleop: key=w forward age=571 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-8.5, 209.9 cm, -443.6 deg)[0m
+[0;32mI (16499) chassis_teleop: M1 target=+8.0 measured=-113.9 cm/s pwm=+85% encoder=-2302 delta=-58[0m
+[0;32mI (16507) chassis_teleop: M2 target=+8.0 measured=-110.0 cm/s pwm=+85% encoder=-2456 delta=-56[0m
+[0;32mI (16515) chassis_teleop: M3 target=+8.0 measured=-111.9 cm/s pwm=+85% encoder=-15520 delta=-57[0m
+[0;32mI (16524) chassis_teleop: M4 target=+8.0 measured=-108.0 cm/s pwm=+85% encoder=-14708 delta=-55[0m
+[0;33mW (16633) chassis_teleop: Movement key expired after 700 ms; stopping[0m
+[0;32mI (17032) chassis_teleop: key=idle age=1104 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-16.2, 264.4 cm, -440.4 deg)[0m
+[0;32mI (17032) chassis_teleop: M1 target=+0.0 measured=-74.6 cm/s pwm=+0% encoder=-5166 delta=-38[0m
+[0;32mI (17039) chassis_teleop: M2 target=+0.0 measured=-70.7 cm/s pwm=+0% encoder=-5288 delta=-36[0m
+[0;32mI (17047) chassis_teleop: M3 target=+0.0 measured=-66.8 cm/s pwm=+0% encoder=-18333 delta=-34[0m
+[0;32mI (17056) chassis_teleop: M4 target=+0.0 measured=-62.8 cm/s pwm=+0% encoder=-17407 delta=-32[0m
+[0;32mI (17564) chassis_teleop: key=idle age=1636 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-18.1, 275.7 cm, -434.1 deg)[0m
+[0;32mI (17564) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-5883 delta=0[0m
+[0;32mI (17571) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-5920 delta=0[0m
+[0;32mI (17579) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-18832 delta=0[0m
+[0;32mI (17587) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-17896 delta=0[0m
+[0;32mI (18095) chassis_teleop: key=idle age=2168 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-18.1, 275.7 cm, -434.1 deg)[0m
+[0;32mI (18095) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-5883 delta=0[0m
+[0;32mI (18102) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-5920 delta=0[0m
+[0;32mI (18110) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-18832 delta=0[0m
+[0;32mI (18118) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-17896 delta=0[0m
+[0;32mI (18286) chassis_teleop: RX w forward[0m
+[0;32mI (18626) chassis_teleop: key=w forward age=339 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-26.4, 303.6 cm, -433.3 deg)[0m
+[0;32mI (18626) chassis_teleop: M1 target=+8.0 measured=-113.9 cm/s pwm=+85% encoder=-7370 delta=-58[0m
+[0;32mI (18634) chassis_teleop: M2 target=+8.0 measured=-111.9 cm/s pwm=+85% encoder=-7413 delta=-57[0m
+[0;32mI (18642) chassis_teleop: M3 target=+8.0 measured=-111.9 cm/s pwm=+85% encoder=-20312 delta=-57[0m
+[0;32mI (18651) chassis_teleop: M4 target=+8.0 measured=-108.0 cm/s pwm=+85% encoder=-19353 delta=-55[0m
+[0;33mW (18993) chassis_teleop: Movement key expired after 700 ms; stopping[0m
+[0;32mI (19159) chassis_teleop: key=idle age=872 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-44.8, 359.6 cm, -431.1 deg)[0m
+[0;32mI (19159) chassis_teleop: M1 target=+2.1 measured=-111.9 cm/s pwm=+85% encoder=-10414 delta=-57[0m
+[0;32mI (19166) chassis_teleop: M2 target=+2.1 measured=-111.9 cm/s pwm=+85% encoder=-10433 delta=-57[0m
+[0;32mI (19175) chassis_teleop: M3 target=+2.1 measured=-111.9 cm/s pwm=+85% encoder=-23333 delta=-57[0m
+[0;32mI (19183) chassis_teleop: M4 target=+2.1 measured=-108.0 cm/s pwm=+85% encoder=-22269 delta=-55[0m
+[0;32mI (19692) chassis_teleop: key=idle age=1405 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-55.8, 390.5 cm, -425.2 deg)[0m
+[0;32mI (19692) chassis_teleop: M1 target=+0.0 measured=-19.6 cm/s pwm=+0% encoder=-12228 delta=-10[0m
+[0;32mI (19699) chassis_teleop: M2 target=+0.0 measured=-13.7 cm/s pwm=+0% encoder=-12136 delta=-7[0m
+[0;32mI (19708) chassis_teleop: M3 target=+0.0 measured=-5.9 cm/s pwm=+0% encoder=-24944 delta=-3[0m
+[0;32mI (19716) chassis_teleop: M4 target=+0.0 measured=-7.9 cm/s pwm=+0% encoder=-23838 delta=-4[0m
+[0;32mI (20124) chassis_teleop: RX w forward[0m
+[0;32mI (20224) chassis_teleop: key=w forward age=99 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-57.1, 393.6 cm, -424.0 deg)[0m
+[0;32mI (20224) chassis_teleop: M1 target=+3.2 measured=-76.6 cm/s pwm=+85% encoder=-12426 delta=-39[0m
+[0;32mI (20232) chassis_teleop: M2 target=+3.2 measured=-78.5 cm/s pwm=+85% encoder=-12320 delta=-40[0m
+[0;32mI (20240) chassis_teleop: M3 target=+3.2 measured=-76.6 cm/s pwm=+85% encoder=-25090 delta=-39[0m
+[0;32mI (20248) chassis_teleop: M4 target=+3.2 measured=-76.6 cm/s pwm=+85% encoder=-24001 delta=-39[0m
+[0;32mI (20757) chassis_teleop: key=w forward age=632 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-83.8, 445.5 cm, -422.2 deg)[0m
+[0;32mI (20757) chassis_teleop: M1 target=+8.0 measured=-113.9 cm/s pwm=+85% encoder=-15430 delta=-58[0m
+[0;32mI (20765) chassis_teleop: M2 target=+8.0 measured=-113.9 cm/s pwm=+85% encoder=-15308 delta=-58[0m
+[0;32mI (20773) chassis_teleop: M3 target=+8.0 measured=-113.9 cm/s pwm=+85% encoder=-28081 delta=-58[0m
+[0;32mI (20782) chassis_teleop: M4 target=+8.0 measured=-108.0 cm/s pwm=+85% encoder=-26900 delta=-55[0m
+[0;33mW (20833) chassis_teleop: Movement key expired after 700 ms; stopping[0m
+[0;32mI (21290) chassis_teleop: key=idle age=1165 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-109.2, 491.1 cm, -418.9 deg)[0m
+[0;32mI (21290) chassis_teleop: M1 target=+0.0 measured=-60.9 cm/s pwm=+0% encoder=-18158 delta=-31[0m
+[0;32mI (21297) chassis_teleop: M2 target=+0.0 measured=-55.0 cm/s pwm=+0% encoder=-17984 delta=-28[0m
+[0;32mI (21306) chassis_teleop: M3 target=+0.0 measured=-53.0 cm/s pwm=+0% encoder=-30739 delta=-27[0m
+[0;32mI (21314) chassis_teleop: M4 target=+0.0 measured=-51.1 cm/s pwm=+0% encoder=-29460 delta=-26[0m
+[0;32mI (21822) chassis_teleop: key=idle age=1697 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-113.1, 498.2 cm, -414.0 deg)[0m
+[0;32mI (21822) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-18680 delta=0[0m
+[0;32mI (21829) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-18426 delta=0[0m
+[0;32mI (21837) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-31066 delta=0[0m
+[0;32mI (21845) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-29813 delta=0[0m
+[0;32mI (21993) chassis_teleop: RX w forward[0m
+[0;32mI (22353) chassis_teleop: key=w forward age=359 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-130.4, 521.6 cm, -413.2 deg)[0m
+[0;32mI (22353) chassis_teleop: M1 target=+8.0 measured=-111.9 cm/s pwm=+85% encoder=-20194 delta=-57[0m
+[0;32mI (22361) chassis_teleop: M2 target=+8.0 measured=-110.0 cm/s pwm=+85% encoder=-19908 delta=-56[0m
+[0;32mI (22369) chassis_teleop: M3 target=+8.0 measured=-111.9 cm/s pwm=+85% encoder=-32565 delta=-57[0m
+[0;32mI (22378) chassis_teleop: M4 target=+8.0 measured=-108.0 cm/s pwm=+85% encoder=-31266 delta=-55[0m
+[0;33mW (22713) chassis_teleop: Movement key expired after 700 ms; stopping[0m
+[0;32mI (22886) chassis_teleop: key=idle age=892 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-167.6, 568.8 cm, -411.1 deg)[0m
+[0;32mI (22886) chassis_teleop: M1 target=+1.7 measured=-113.9 cm/s pwm=+85% encoder=-23294 delta=-58[0m
+[0;32mI (22894) chassis_teleop: M2 target=+1.7 measured=-111.9 cm/s pwm=+85% encoder=-22987 delta=-57[0m
+[0;32mI (22902) chassis_teleop: M3 target=+1.7 measured=-111.9 cm/s pwm=+85% encoder=-35646 delta=-57[0m
+[0;32mI (22910) chassis_teleop: M4 target=+1.7 measured=-108.0 cm/s pwm=+85% encoder=-34239 delta=-55[0m
+[0;32mI (23419) chassis_teleop: key=idle age=1425 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-188.0, 593.3 cm, -405.0 deg)[0m
+[0;32mI (23419) chassis_teleop: M1 target=+0.0 measured=-17.7 cm/s pwm=+0% encoder=-25050 delta=-9[0m
+[0;32mI (23426) chassis_teleop: M2 target=+0.0 measured=-11.8 cm/s pwm=+0% encoder=-24654 delta=-6[0m
+[0;32mI (23435) chassis_teleop: M3 target=+0.0 measured=-3.9 cm/s pwm=+0% encoder=-37197 delta=-2[0m
+[0;32mI (23443) chassis_teleop: M4 target=+0.0 measured=-7.9 cm/s pwm=+0% encoder=-35762 delta=-4[0m
+[0;32mI (23951) chassis_teleop: key=idle age=1957 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-188.2, 593.7 cm, -403.9 deg)[0m
+[0;32mI (23951) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-25089 delta=0[0m
+[0;32mI (23958) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-24681 delta=0[0m
+[0;32mI (23966) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-37197 delta=0[0m
+[0;32mI (23974) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-35767 delta=0[0m
+[0;32mI (24482) chassis_teleop: key=idle age=2488 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-188.2, 593.7 cm, -403.9 deg)[0m
+[0;32mI (24482) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-25089 delta=0[0m
+[0;32mI (24489) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-24681 delta=0[0m
+[0;32mI (24497) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-37197 delta=0[0m
+[0;32mI (24505) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-35767 delta=0[0m
+[0;32mI (25013) chassis_teleop: key=idle age=3019 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-188.2, 593.7 cm, -403.9 deg)[0m
+[0;32mI (25013) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-25089 delta=0[0m
+[0;32mI (25020) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-24681 delta=0[0m
+[0;32mI (25028) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-37197 delta=0[0m
+[0;32mI (25036) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-35767 delta=0[0m
+[0;32mI (25544) chassis_teleop: key=idle age=3550 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-188.2, 593.7 cm, -403.9 deg)[0m
+[0;32mI (25544) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-25089 delta=0[0m
+[0;32mI (25551) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-24681 delta=0[0m
+[0;32mI (25559) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-37197 delta=0[0m
+[0;32mI (25567) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-35767 delta=0[0m
+[0;32mI (26075) chassis_teleop: key=idle age=4082 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-188.2, 593.7 cm, -403.9 deg)[0m
+[0;32mI (26075) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-25089 delta=0[0m
+[0;32mI (26082) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-24681 delta=0[0m
+[0;32mI (26090) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-37197 delta=0[0m
+[0;32mI (26098) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-35767 delta=0[0m
+[0;32mI (26606) chassis_teleop: key=idle age=4612 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-188.2, 593.7 cm, -403.9 deg)[0m
+[0;32mI (26606) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-25089 delta=0[0m
+[0;32mI (26613) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-24681 delta=0[0m
+[0;32mI (26621) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-37197 delta=0[0m
+[0;32mI (26629) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-35767 delta=0[0m
+[0;32mI (27137) chassis_teleop: key=idle age=5143 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-188.2, 593.7 cm, -403.9 deg)[0m
+[0;32mI (27137) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-25089 delta=0[0m
+[0;32mI (27144) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-24681 delta=0[0m
+[0;32mI (27152) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-37197 delta=0[0m
+[0;32mI (27160) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-35767 delta=0[0m
+[0;32mI (27668) chassis_teleop: key=idle age=5674 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-188.2, 593.7 cm, -403.9 deg)[0m
+[0;32mI (27668) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-25089 delta=0[0m
+[0;32mI (27675) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-24681 delta=0[0m
+[0;32mI (27683) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-37197 delta=0[0m
+[0;32mI (27691) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-35767 delta=0[0m
+[0;32mI (28199) chassis_teleop: key=idle age=6205 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-188.2, 593.7 cm, -403.9 deg)[0m
+[0;32mI (28199) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-25089 delta=0[0m
+[0;32mI (28206) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-24681 delta=0[0m
+[0;32mI (28214) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-37197 delta=0[0m
+[0;32mI (28222) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-35767 delta=0[0m
+[0;32mI (28270) chassis_teleop: RX w forward[0m
+[0;32mI (28730) chassis_teleop: key=w forward age=459 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-219.1, 622.4 cm, -402.5 deg)[0m
+[0;32mI (28730) chassis_teleop: M1 target=+8.0 measured=-113.9 cm/s pwm=+85% encoder=-27260 delta=-58[0m
+[0;32mI (28738) chassis_teleop: M2 target=+8.0 measured=-110.0 cm/s pwm=+85% encoder=-26854 delta=-56[0m
+[0;32mI (28746) chassis_teleop: M3 target=+8.0 measured=-111.9 cm/s pwm=+85% encoder=-39357 delta=-57[0m
+[0;32mI (28755) chassis_teleop: M4 target=+8.0 measured=-108.0 cm/s pwm=+85% encoder=-37871 delta=-55[0m
+[0;33mW (28973) chassis_teleop: Movement key expired after 700 ms; stopping[0m
+[0;32mI (29263) chassis_teleop: key=idle age=992 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-263.4, 660.6 cm, -399.9 deg)[0m
+[0;32mI (29263) chassis_teleop: M1 target=+0.0 measured=-98.2 cm/s pwm=+0% encoder=-30290 delta=-50[0m
+[0;32mI (29270) chassis_teleop: M2 target=+0.0 measured=-96.2 cm/s pwm=+0% encoder=-29855 delta=-49[0m
+[0;32mI (29279) chassis_teleop: M3 target=+0.0 measured=-98.2 cm/s pwm=+0% encoder=-42359 delta=-50[0m
+[0;32mI (29287) chassis_teleop: M4 target=+0.0 measured=-92.3 cm/s pwm=+0% encoder=-40750 delta=-47[0m
+[0;32mI (29795) chassis_teleop: key=idle age=1525 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-279.3, 673.6 cm, -392.3 deg)[0m
+[0;32mI (29795) chassis_teleop: M1 target=+0.0 measured=+2.0 cm/s pwm=+0% encoder=-31503 delta=1[0m
+[0;32mI (29802) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-30956 delta=0[0m
+[0;32mI (29810) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-43315 delta=0[0m
+[0;32mI (29818) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-41669 delta=0[0m
+[0;32mI (30326) chassis_teleop: key=idle age=2055 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-279.3, 673.6 cm, -392.3 deg)[0m
+[0;32mI (30326) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-31502 delta=0[0m
+[0;32mI (30333) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-30956 delta=0[0m
+[0;32mI (30341) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-43315 delta=0[0m
+[0;32mI (30349) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-41669 delta=0[0m
+[0;32mI (30857) chassis_teleop: key=idle age=2586 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-279.3, 673.6 cm, -392.3 deg)[0m
+[0;32mI (30857) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-31502 delta=0[0m
+[0;32mI (30864) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-30956 delta=0[0m
+[0;32mI (30872) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-43315 delta=0[0m
+[0;32mI (30880) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-41669 delta=0[0m
+[0;32mI (31388) chassis_teleop: key=idle age=3117 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-279.3, 673.6 cm, -392.3 deg)[0m
+[0;32mI (31388) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-31502 delta=0[0m
+[0;32mI (31395) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-30956 delta=0[0m
+[0;32mI (31403) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-43315 delta=0[0m
+[0;32mI (31411) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-41669 delta=0[0m
+[0;32mI (31919) chassis_teleop: key=idle age=3648 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-279.3, 673.6 cm, -392.3 deg)[0m
+[0;32mI (31919) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-31502 delta=0[0m
+[0;32mI (31926) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-30956 delta=0[0m
+[0;32mI (31934) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-43315 delta=0[0m
+[0;32mI (31942) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-41669 delta=0[0m
+[0;32mI (32450) chassis_teleop: key=idle age=4179 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-279.3, 673.6 cm, -392.3 deg)[0m
+[0;32mI (32450) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-31502 delta=0[0m
+[0;32mI (32457) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-30956 delta=0[0m
+[0;32mI (32465) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-43315 delta=0[0m
+[0;32mI (32473) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-41669 delta=0[0m
+[0;32mI (32981) chassis_teleop: key=idle age=4710 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-279.3, 673.6 cm, -392.3 deg)[0m
+[0;32mI (32981) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-31502 delta=0[0m
+[0;32mI (32988) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-30956 delta=0[0m
+[0;32mI (32996) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-43315 delta=0[0m
+[0;32mI (33004) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-41669 delta=0[0m
+[0;32mI (33512) chassis_teleop: key=idle age=5241 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-279.3, 673.6 cm, -392.3 deg)[0m
+[0;32mI (33512) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-31502 delta=0[0m
+[0;32mI (33519) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-30956 delta=0[0m
+[0;32mI (33527) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-43315 delta=0[0m
+[0;32mI (33535) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-41669 delta=0[0m
+[0;32mI (34043) chassis_teleop: key=idle age=5772 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-279.3, 673.6 cm, -392.3 deg)[0m
+[0;32mI (34043) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-31502 delta=0[0m
+[0;32mI (34050) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-30956 delta=0[0m
+[0;32mI (34058) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-43315 delta=0[0m
+[0;32mI (34066) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-41669 delta=0[0m
+[0;32mI (34554) chassis_teleop: RX w forward[0m
+[0;32mI (34574) chassis_teleop: key=w forward age=19 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-279.3, 673.6 cm, -392.3 deg)[0m
+[0;32mI (34574) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-31502 delta=0[0m
+[0;32mI (34581) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-30956 delta=0[0m
+[0;32mI (34589) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-43315 delta=0[0m
+[0;32mI (34597) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-41669 delta=0[0m
+[0;32mI (35105) chassis_teleop: key=w forward age=551 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-323.2, 700.2 cm, -390.6 deg)[0m
+[0;32mI (35105) chassis_teleop: M1 target=+8.0 measured=-113.9 cm/s pwm=+85% encoder=-34146 delta=-58[0m
+[0;32mI (35113) chassis_teleop: M2 target=+8.0 measured=-111.9 cm/s pwm=+85% encoder=-33583 delta=-57[0m
+[0;32mI (35122) chassis_teleop: M3 target=+8.0 measured=-111.9 cm/s pwm=+85% encoder=-45942 delta=-57[0m
+[0;32mI (35130) chassis_teleop: M4 target=+8.0 measured=-108.0 cm/s pwm=+85% encoder=-44214 delta=-55[0m
+[0;33mW (35273) chassis_teleop: Movement key expired after 700 ms; stopping[0m
+[0;32mI (35638) chassis_teleop: key=idle age=1083 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-372.5, 727.5 cm, -387.4 deg)[0m
+[0;32mI (35638) chassis_teleop: M1 target=+0.0 measured=-80.5 cm/s pwm=+0% encoder=-37089 delta=-41[0m
+[0;32mI (35645) chassis_teleop: M2 target=+0.0 measured=-78.5 cm/s pwm=+0% encoder=-36480 delta=-40[0m
+[0;32mI (35654) chassis_teleop: M3 target=+0.0 measured=-76.6 cm/s pwm=+0% encoder=-48828 delta=-39[0m
+[0;32mI (35662) chassis_teleop: M4 target=+0.0 measured=-70.7 cm/s pwm=+0% encoder=-46985 delta=-36[0m
+[0;32mI (36170) chassis_teleop: key=idle age=1615 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-385.0, 734.1 cm, -380.2 deg)[0m
+[0;32mI (36170) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-37967 delta=0[0m
+[0;32mI (36177) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-37239 delta=0[0m
+[0;32mI (36185) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-49443 delta=0[0m
+[0;32mI (36193) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-47597 delta=0[0m
+[0;32mI (36521) chassis_teleop: RX a turn-left[0m
+[0;32mI (36701) chassis_teleop: key=a turn-left age=179 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-385.0, 734.1 cm, -413.9 deg)[0m
+[0;32mI (36701) chassis_teleop: M1 target=-4.1 measured=+104.1 cm/s pwm=-85% encoder=-37484 delta=53[0m
+[0;32mI (36709) chassis_teleop: M2 target=-4.1 measured=+102.1 cm/s pwm=-85% encoder=-36750 delta=52[0m
+[0;32mI (36717) chassis_teleop: M3 target=+4.1 measured=-102.1 cm/s pwm=+85% encoder=-49923 delta=-52[0m
+[0;32mI (36726) chassis_teleop: M4 target=+4.1 measured=-98.2 cm/s pwm=+85% encoder=-48079 delta=-50[0m
+[0;33mW (37233) chassis_teleop: Movement key expired after 700 ms; stopping[0m
+[0;32mI (37234) chassis_teleop: key=idle age=712 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-385.4, 734.4 cm, -620.8 deg)[0m
+[0;32mI (37238) chassis_teleop: M1 target=-8.5 measured=+113.9 cm/s pwm=-85% encoder=-34466 delta=58[0m
+[0;32mI (37246) chassis_teleop: M2 target=-8.5 measured=+111.9 cm/s pwm=-85% encoder=-33771 delta=57[0m
+[0;32mI (37255) chassis_teleop: M3 target=+8.5 measured=-113.9 cm/s pwm=+85% encoder=-52919 delta=-58[0m
+[0;32mI (37263) chassis_teleop: M4 target=+8.5 measured=-106.0 cm/s pwm=+85% encoder=-50964 delta=-54[0m
+[0;32mI (37772) chassis_teleop: key=idle age=1250 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-385.1, 733.8 cm, -814.4 deg)[0m
+[0;32mI (37772) chassis_teleop: M1 target=+0.0 measured=+64.8 cm/s pwm=+0% encoder=-31614 delta=33[0m
+[0;32mI (37779) chassis_teleop: M2 target=+0.0 measured=+60.9 cm/s pwm=+0% encoder=-30983 delta=31[0m
+[0;32mI (37788) chassis_teleop: M3 target=+0.0 measured=-58.9 cm/s pwm=+0% encoder=-55713 delta=-30[0m
+[0;32mI (37796) chassis_teleop: M4 target=+0.0 measured=-56.9 cm/s pwm=+0% encoder=-53649 delta=-29[0m
+[0;32mI (38304) chassis_teleop: key=idle age=1782 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-386.0, 733.0 cm, -846.7 deg)[0m
+[0;32mI (38304) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-31049 delta=0[0m
+[0;32mI (38311) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-30514 delta=0[0m
+[0;32mI (38319) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-56117 delta=0[0m
+[0;32mI (38327) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-54063 delta=0[0m
+[0;32mI (38755) chassis_teleop: RX d turn-right[0m
+[0;32mI (38835) chassis_teleop: key=d turn-right age=79 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-386.0, 733.1 cm, -843.2 deg)[0m
+[0;32mI (38835) chassis_teleop: M1 target=+1.7 measured=-47.1 cm/s pwm=+85% encoder=-31103 delta=-24[0m
+[0;32mI (38843) chassis_teleop: M2 target=+1.7 measured=-45.2 cm/s pwm=+85% encoder=-30566 delta=-23[0m
+[0;32mI (38852) chassis_teleop: M3 target=-1.7 measured=+39.3 cm/s pwm=-85% encoder=-56074 delta=20[0m
+[0;32mI (38860) chassis_teleop: M4 target=-1.7 measured=+41.2 cm/s pwm=-85% encoder=-54015 delta=21[0m
+[0;32mI (39368) chassis_teleop: key=d turn-right age=612 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-386.2, 733.4 cm, -644.8 deg)[0m
+[0;32mI (39368) chassis_teleop: M1 target=+8.5 measured=-113.9 cm/s pwm=+85% encoder=-33978 delta=-58[0m
+[0;32mI (39376) chassis_teleop: M2 target=+8.5 measured=-110.0 cm/s pwm=+85% encoder=-33432 delta=-56[0m
+[0;32mI (39385) chassis_teleop: M3 target=-8.5 measured=+111.9 cm/s pwm=-85% encoder=-53216 delta=57[0m
+[0;32mI (39393) chassis_teleop: M4 target=-8.5 measured=+108.0 cm/s pwm=-85% encoder=-51220 delta=55[0m
+[0;33mW (39473) chassis_teleop: Movement key expired after 700 ms; stopping[0m
+[0;32mI (39901) chassis_teleop: key=idle age=1145 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-385.8, 733.3 cm, -439.3 deg)[0m
+[0;32mI (39901) chassis_teleop: M1 target=+0.0 measured=-92.3 cm/s pwm=+0% encoder=-36962 delta=-47[0m
+[0;32mI (39908) chassis_teleop: M2 target=+0.0 measured=-88.4 cm/s pwm=+0% encoder=-36405 delta=-45[0m
+[0;32mI (39917) chassis_teleop: M3 target=+0.0 measured=+88.4 cm/s pwm=+0% encoder=-50263 delta=45[0m
+[0;32mI (39925) chassis_teleop: M4 target=+0.0 measured=+84.4 cm/s pwm=+0% encoder=-48331 delta=43[0m
+[0;32mI (40313) chassis_teleop: RX a turn-left[0m
+[0;32mI (40433) chassis_teleop: key=a turn-left age=119 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-387.7, 734.4 cm, -384.8 deg)[0m
+[0;32mI (40433) chassis_teleop: M1 target=-2.4 measured=+64.8 cm/s pwm=-85% encoder=-37892 delta=33[0m
+[0;32mI (40441) chassis_teleop: M2 target=-2.4 measured=+62.8 cm/s pwm=-85% encoder=-37276 delta=32[0m
+[0;32mI (40449) chassis_teleop: M3 target=+2.4 measured=-76.6 cm/s pwm=+85% encoder=-49612 delta=-39[0m
+[0;32mI (40458) chassis_teleop: M4 target=+2.4 measured=-80.5 cm/s pwm=+85% encoder=-47652 delta=-41[0m
+[0;32mI (40966) chassis_teleop: key=a turn-left age=652 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-388.3, 734.7 cm, -590.5 deg)[0m
+[0;32mI (40966) chassis_teleop: M1 target=-8.5 measured=+111.9 cm/s pwm=-85% encoder=-34914 delta=57[0m
+[0;32mI (40974) chassis_teleop: M2 target=-8.5 measured=+111.9 cm/s pwm=-85% encoder=-34328 delta=57[0m
+[0;32mI (40982) chassis_teleop: M3 target=+8.5 measured=-111.9 cm/s pwm=+85% encoder=-52595 delta=-57[0m
+[0;32mI (40991) chassis_teleop: M4 target=+8.5 measured=-108.0 cm/s pwm=+85% encoder=-50557 delta=-55[0m
+[0;33mW (41033) chassis_teleop: Movement key expired after 700 ms; stopping[0m
+[0;32mI (41499) chassis_teleop: key=idle age=1185 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-387.8, 734.4 cm, -791.0 deg)[0m
+[0;32mI (41499) chassis_teleop: M1 target=+0.0 measured=+80.5 cm/s pwm=+0% encoder=-31979 delta=41[0m
+[0;32mI (41506) chassis_teleop: M2 target=+0.0 measured=+76.6 cm/s pwm=+0% encoder=-31448 delta=39[0m
+[0;32mI (41515) chassis_teleop: M3 target=+0.0 measured=-76.6 cm/s pwm=+0% encoder=-55488 delta=-39[0m
+[0;32mI (41523) chassis_teleop: M4 target=+0.0 measured=-74.6 cm/s pwm=+0% encoder=-53361 delta=-38[0m
+[0;32mI (41871) chassis_teleop: RX s backward[0m
+[0;32mI (42031) chassis_teleop: key=s backward age=159 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-394.0, 724.5 cm, -842.5 deg)[0m
+[0;32mI (42031) chassis_teleop: M1 target=-5.6 measured=+104.1 cm/s pwm=-85% encoder=-30608 delta=53[0m
+[0;32mI (42039) chassis_teleop: M2 target=-5.6 measured=+104.1 cm/s pwm=-85% encoder=-30156 delta=53[0m
+[0;32mI (42047) chassis_teleop: M3 target=-5.6 measured=+104.1 cm/s pwm=-85% encoder=-55631 delta=53[0m
+[0;32mI (42056) chassis_teleop: M4 target=-5.6 measured=+102.1 cm/s pwm=-85% encoder=-53513 delta=52[0m
+[0;32mI (42564) chassis_teleop: key=s backward age=692 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-426.1, 675.5 cm, -844.1 deg)[0m
+[0;32mI (42564) chassis_teleop: M1 target=-8.0 measured=+111.9 cm/s pwm=-85% encoder=-27587 delta=57[0m
+[0;32mI (42572) chassis_teleop: M2 target=-8.0 measured=+111.9 cm/s pwm=-85% encoder=-27170 delta=57[0m
+[0;33mW (42573) chassis_teleop: Movement key expired after 700 ms; stopping[0m
+[0;32mI (42587) chassis_teleop: M3 target=-8.0 measured=+111.9 cm/s pwm=-85% encoder=-52641 delta=57[0m
+[0;32mI (42595) chassis_teleop: M4 target=-8.0 measured=+110.0 cm/s pwm=-85% encoder=-50585 delta=56[0m
+[0;32mI (43103) chassis_teleop: key=idle age=1231 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-454.8, 634.5 cm, -846.0 deg)[0m
+[0;32mI (43103) chassis_teleop: M1 target=+0.0 measured=+47.1 cm/s pwm=+0% encoder=-24972 delta=24[0m
+[0;32mI (43110) chassis_teleop: M2 target=+0.0 measured=+43.2 cm/s pwm=+0% encoder=-24628 delta=22[0m
+[0;32mI (43119) chassis_teleop: M3 target=+0.0 measured=+41.2 cm/s pwm=+0% encoder=-50104 delta=21[0m
+[0;32mI (43127) chassis_teleop: M4 target=+0.0 measured=+45.2 cm/s pwm=+0% encoder=-48078 delta=23[0m
+[0;32mI (43435) chassis_teleop: RX w forward[0m
+[0;32mI (43635) chassis_teleop: key=w forward age=199 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-450.6, 640.8 cm, -848.1 deg)[0m
+[0;32mI (43635) chassis_teleop: M1 target=+6.7 measured=-104.0 cm/s pwm=+85% encoder=-25299 delta=-53[0m
+[0;32mI (43643) chassis_teleop: M2 target=+6.7 measured=-106.0 cm/s pwm=+85% encoder=-25012 delta=-54[0m
+[0;32mI (43652) chassis_teleop: M3 target=+6.7 measured=-106.0 cm/s pwm=+85% encoder=-50562 delta=-54[0m
+[0;32mI (43660) chassis_teleop: M4 target=+6.7 measured=-104.0 cm/s pwm=+85% encoder=-48451 delta=-53[0m
+[0;33mW (44147) chassis_teleop: Movement key expired after 700 ms; stopping[0m
+[0;32mI (44168) chassis_teleop: key=idle age=732 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-415.3, 687.6 cm, -846.7 deg)[0m
+[0;32mI (44168) chassis_teleop: M1 target=+7.3 measured=-111.9 cm/s pwm=+85% encoder=-28300 delta=-57[0m
+[0;32mI (44176) chassis_teleop: M2 target=+7.3 measured=-111.9 cm/s pwm=+85% encoder=-28022 delta=-57[0m
+[0;32mI (44184) chassis_teleop: M3 target=+7.3 measured=-111.9 cm/s pwm=+85% encoder=-53578 delta=-57[0m
+[0;32mI (44192) chassis_teleop: M4 target=+7.3 measured=-108.0 cm/s pwm=+85% encoder=-51365 delta=-55[0m
+[0;32mI (44701) chassis_teleop: key=idle age=1265 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-388.5, 725.4 cm, -843.9 deg)[0m
+[0;32mI (44701) chassis_teleop: M1 target=+0.0 measured=-41.2 cm/s pwm=+0% encoder=-30710 delta=-21[0m
+[0;32mI (44708) chassis_teleop: M2 target=+0.0 measured=-39.3 cm/s pwm=+0% encoder=-30412 delta=-20[0m
+[0;32mI (44717) chassis_teleop: M3 target=+0.0 measured=-35.3 cm/s pwm=+0% encoder=-55947 delta=-18[0m
+[0;32mI (44725) chassis_teleop: M4 target=+0.0 measured=-33.4 cm/s pwm=+0% encoder=-53632 delta=-17[0m
+[0;32mI (45233) chassis_teleop: key=idle age=1797 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-386.2, 728.6 cm, -840.9 deg)[0m
+[0;32mI (45233) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-30956 delta=0[0m
+[0;32mI (45240) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-30652 delta=0[0m
+[0;32mI (45248) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-56091 delta=0[0m
+[0;32mI (45256) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-53803 delta=0[0m
+[0;32mI (45764) chassis_teleop: key=idle age=2328 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-386.2, 728.6 cm, -840.9 deg)[0m
+[0;32mI (45764) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-30956 delta=0[0m
+[0;32mI (45771) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-30652 delta=0[0m
+[0;32mI (45779) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-56091 delta=0[0m
+[0;32mI (45787) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-53803 delta=0[0m
+[0;32mI (46295) chassis_teleop: key=idle age=2859 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-386.2, 728.6 cm, -840.9 deg)[0m
+[0;32mI (46295) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-30956 delta=0[0m
+[0;32mI (46302) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-30652 delta=0[0m
+[0;32mI (46310) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-56091 delta=0[0m
+[0;32mI (46318) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-53803 delta=0[0m
+[0;32mI (46506) chassis_teleop: RX q strafe-left[0m
+[0;32mI (46826) chassis_teleop: key=q strafe-left age=319 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-409.2, 742.4 cm, -840.9 deg)[0m
+[0;32mI (46826) chassis_teleop: M1 target=-8.0 measured=+111.9 cm/s pwm=-85% encoder=-29590 delta=57[0m
+[0;32mI (46834) chassis_teleop: M2 target=+8.0 measured=-110.0 cm/s pwm=+85% encoder=-32038 delta=-56[0m
+[0;32mI (46843) chassis_teleop: M3 target=+8.0 measured=-111.9 cm/s pwm=+85% encoder=-57465 delta=-57[0m
+[0;32mI (46851) chassis_teleop: M4 target=-8.0 measured=+108.0 cm/s pwm=-85% encoder=-52452 delta=55[0m
+[0;33mW (47207) chassis_teleop: Movement key expired after 700 ms; stopping[0m
+[0;32mI (47359) chassis_teleop: key=idle age=852 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-459.1, 774.4 cm, -843.3 deg)[0m
+[0;32mI (47359) chassis_teleop: M1 target=-2.8 measured=+111.9 cm/s pwm=-85% encoder=-26544 delta=57[0m
+[0;32mI (47366) chassis_teleop: M2 target=+2.8 measured=-113.9 cm/s pwm=+85% encoder=-35066 delta=-58[0m
+[0;32mI (47375) chassis_teleop: M3 target=+2.8 measured=-111.9 cm/s pwm=+85% encoder=-60521 delta=-57[0m
+[0;32mI (47383) chassis_teleop: M4 target=-2.8 measured=+110.0 cm/s pwm=-85% encoder=-49513 delta=56[0m
+[0;32mI (47892) chassis_teleop: key=idle age=1385 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-488.2, 794.3 cm, -845.0 deg)[0m
+[0;32mI (47892) chassis_teleop: M1 target=+0.0 measured=+17.7 cm/s pwm=+0% encoder=-24688 delta=9[0m
+[0;32mI (47899) chassis_teleop: M2 target=+0.0 measured=-19.6 cm/s pwm=+0% encoder=-36888 delta=-10[0m
+[0;32mI (47908) chassis_teleop: M3 target=+0.0 measured=-9.8 cm/s pwm=+0% encoder=-62303 delta=-5[0m
+[0;32mI (47916) chassis_teleop: M4 target=+0.0 measured=+13.7 cm/s pwm=+0% encoder=-47793 delta=7[0m
+[0;32mI (48424) chassis_teleop: key=idle age=1917 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-488.8, 794.6 cm, -844.6 deg)[0m
+[0;32mI (48424) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-24638 delta=0[0m
+[0;32mI (48431) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-36945 delta=0[0m
+[0;32mI (48439) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-62313 delta=0[0m
+[0;32mI (48447) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-47771 delta=0[0m
+[0;32mI (48615) chassis_teleop: RX q strafe-left[0m
+[0;32mI (48955) chassis_teleop: key=q strafe-left age=339 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-511.8, 810.6 cm, -845.0 deg)[0m
+[0;32mI (48955) chassis_teleop: M1 target=-8.0 measured=+111.9 cm/s pwm=-85% encoder=-23203 delta=57[0m
+[0;32mI (48963) chassis_teleop: M2 target=+8.0 measured=-111.9 cm/s pwm=+85% encoder=-38379 delta=-57[0m
+[0;32mI (48972) chassis_teleop: M3 target=+8.0 measured=-111.9 cm/s pwm=+85% encoder=-63742 delta=-57[0m
+[0;32mI (48980) chassis_teleop: M4 target=-8.0 measured=+109.9 cm/s pwm=-85% encoder=-46362 delta=56[0m
+[0;33mW (49327) chassis_teleop: Movement key expired after 700 ms; stopping[0m
+[0;32mI (49489) chassis_teleop: key=idle age=873 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-559.6, 845.7 cm, -847.0 deg)[0m
+[0;32mI (49489) chassis_teleop: M1 target=-2.4 measured=+111.9 cm/s pwm=-85% encoder=-20152 delta=57[0m
+[0;32mI (49496) chassis_teleop: M2 target=+2.4 measured=-111.9 cm/s pwm=+85% encoder=-41405 delta=-57[0m
+[0;32mI (49505) chassis_teleop: M3 target=+2.4 measured=-113.9 cm/s pwm=+85% encoder=-66787 delta=-58[0m
+[0;32mI (49513) chassis_teleop: M4 target=-2.4 measured=+108.0 cm/s pwm=-85% encoder=-43408 delta=55[0m
+[0;32mI (50022) chassis_teleop: key=idle age=1406 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-586.8, 866.5 cm, -847.6 deg)[0m
+[0;32mI (50022) chassis_teleop: M1 target=+0.0 measured=+15.7 cm/s pwm=+0% encoder=-18332 delta=8[0m
+[0;32mI (50029) chassis_teleop: M2 target=+0.0 measured=-17.7 cm/s pwm=+0% encoder=-43191 delta=-9[0m
+[0;32mI (50037) chassis_teleop: M3 target=+0.0 measured=-3.9 cm/s pwm=+0% encoder=-68473 delta=-2[0m
+[0;32mI (50046) chassis_teleop: M4 target=+0.0 measured=+11.8 cm/s pwm=+0% encoder=-41722 delta=6[0m
+[0;32mI (50334) chassis_teleop: RX e strafe-right[0m
+[0;32mI (50554) chassis_teleop: key=e strafe-right age=219 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-576.2, 858.6 cm, -846.7 deg)[0m
+[0;32mI (50554) chassis_teleop: M1 target=+7.0 measured=-106.0 cm/s pwm=+85% encoder=-19007 delta=-54[0m
+[0;32mI (50562) chassis_teleop: M2 target=-7.0 measured=+108.0 cm/s pwm=-85% encoder=-42539 delta=55[0m
+[0;32mI (50571) chassis_teleop: M3 target=-7.0 measured=+108.0 cm/s pwm=-85% encoder=-67775 delta=55[0m
+[0;32mI (50579) chassis_teleop: M4 target=+7.0 measured=-104.1 cm/s pwm=+85% encoder=-42388 delta=-53[0m
+[0;33mW (51047) chassis_teleop: Movement key expired after 700 ms; stopping[0m
+[0;32mI (51088) chassis_teleop: key=idle age=753 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-528.0, 823.5 cm, -844.6 deg)[0m
+[0;32mI (51088) chassis_teleop: M1 target=+6.6 measured=-111.9 cm/s pwm=+85% encoder=-22069 delta=-57[0m
+[0;32mI (51096) chassis_teleop: M2 target=-6.6 measured=+110.0 cm/s pwm=-85% encoder=-39496 delta=56[0m
+[0;32mI (51104) chassis_teleop: M3 target=-6.6 measured=+111.9 cm/s pwm=-85% encoder=-64704 delta=57[0m
+[0;32mI (51112) chassis_teleop: M4 target=+6.6 measured=-110.0 cm/s pwm=+85% encoder=-45358 delta=-56[0m
+[0;32mI (51621) chassis_teleop: key=idle age=1286 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-491.1, 799.1 cm, -841.9 deg)[0m
+[0;32mI (51621) chassis_teleop: M1 target=+0.0 measured=-39.3 cm/s pwm=+0% encoder=-24410 delta=-20[0m
+[0;32mI (51629) chassis_teleop: M2 target=+0.0 measured=+31.4 cm/s pwm=+0% encoder=-37244 delta=16[0m
+[0;32mI (51637) chassis_teleop: M3 target=+0.0 measured=+25.5 cm/s pwm=+0% encoder=-62455 delta=13[0m
+[0;32mI (51645) chassis_teleop: M4 target=+0.0 measured=-31.4 cm/s pwm=+0% encoder=-47545 delta=-16[0m
+[0;32mI (52153) chassis_teleop: key=idle age=1818 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-488.3, 798.0 cm, -841.9 deg)[0m
+[0;32mI (52153) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-24620 delta=0[0m
+[0;32mI (52160) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-37093 delta=0[0m
+[0;32mI (52168) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-62371 delta=0[0m
+[0;32mI (52176) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-47683 delta=0[0m
+[0;32mI (52684) chassis_teleop: key=idle age=2349 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-488.3, 798.0 cm, -841.9 deg)[0m
+[0;32mI (52684) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-24620 delta=0[0m
+[0;32mI (52691) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-37093 delta=0[0m
+[0;32mI (52699) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-62371 delta=0[0m
+[0;32mI (52707) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-47683 delta=0[0m
+[0;32mI (53215) chassis_teleop: key=idle age=2881 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-488.3, 798.0 cm, -841.9 deg)[0m
+[0;32mI (53215) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-24620 delta=0[0m
+[0;32mI (53222) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-37093 delta=0[0m
+[0;32mI (53230) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-62371 delta=0[0m
+[0;32mI (53238) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-47683 delta=0[0m
+[0;32mI (53746) chassis_teleop: key=idle age=3411 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-488.3, 798.0 cm, -841.9 deg)[0m
+[0;32mI (53746) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-24620 delta=0[0m
+[0;32mI (53753) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-37093 delta=0[0m
+[0;32mI (53761) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-62371 delta=0[0m
+[0;32mI (53769) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-47683 delta=0[0m
+[0;32mI (54277) chassis_teleop: key=idle age=3942 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-488.3, 798.0 cm, -841.9 deg)[0m
+[0;32mI (54277) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-24620 delta=0[0m
+[0;32mI (54284) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-37093 delta=0[0m
+[0;32mI (54292) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-62371 delta=0[0m
+[0;32mI (54300) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-47683 delta=0[0m
+[0;32mI (54348) chassis_teleop: Translation speed: 7 cm/s[0m
+[0;32mI (54788) chassis_teleop: Translation speed: 6 cm/s[0m
+[0;32mI (54808) chassis_teleop: key=idle age=4473 ms speed=6 cm/s turn=30 deg/s estop=off odom=(-488.3, 798.0 cm, -841.9 deg)[0m
+[0;32mI (54808) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-24620 delta=0[0m
+[0;32mI (54815) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-37093 delta=0[0m
+[0;32mI (54823) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-62371 delta=0[0m
+[0;32mI (54831) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-47683 delta=0[0m
+[0;32mI (55159) chassis_teleop: Translation speed: 5 cm/s[0m
+[0;32mI (55339) chassis_teleop: key=idle age=5004 ms speed=5 cm/s turn=30 deg/s estop=off odom=(-488.3, 798.0 cm, -841.9 deg)[0m
+[0;32mI (55339) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-24620 delta=0[0m
+[0;32mI (55346) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-37093 delta=0[0m
+[0;32mI (55354) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-62371 delta=0[0m
+[0;32mI (55362) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-47683 delta=0[0m
+[0;32mI (55410) chassis_teleop: Translation speed: 4 cm/s[0m
+[0;32mI (55650) chassis_teleop: Translation speed: 3 cm/s[0m
+[0;32mI (55870) chassis_teleop: key=idle age=5535 ms speed=3 cm/s turn=30 deg/s estop=off odom=(-488.3, 798.0 cm, -841.9 deg)[0m
+[0;32mI (55870) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-24620 delta=0[0m
+[0;32mI (55877) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-37093 delta=0[0m
+[0;32mI (55885) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-62371 delta=0[0m
+[0;32mI (55893) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-47683 delta=0[0m
+[0;32mI (55901) chassis_teleop: Translation speed: 2 cm/s[0m
+[0;32mI (56066) chassis_teleop: Translation speed: 2 cm/s[0m
+[0;32mI (56346) chassis_teleop: Translation speed: 2 cm/s[0m
+[0;32mI (56401) chassis_teleop: key=idle age=6066 ms speed=2 cm/s turn=30 deg/s estop=off odom=(-488.3, 798.0 cm, -841.9 deg)[0m
+[0;32mI (56401) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-24620 delta=0[0m
+[0;32mI (56408) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-37093 delta=0[0m
+[0;32mI (56416) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-62371 delta=0[0m
+[0;32mI (56424) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-47683 delta=0[0m
+[0;32mI (56932) chassis_teleop: key=idle age=6597 ms speed=2 cm/s turn=30 deg/s estop=off odom=(-488.3, 798.0 cm, -841.9 deg)[0m
+[0;32mI (56932) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-24620 delta=0[0m
+[0;32mI (56939) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-37093 delta=0[0m
+[0;32mI (56947) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-62371 delta=0[0m
+[0;32mI (56955) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-47683 delta=0[0m
+[0;32mI (57403) chassis_teleop: RX w forward[0m
+[0;32mI (57463) chassis_teleop: key=w forward age=59 ms speed=2 cm/s turn=30 deg/s estop=off odom=(-488.0, 798.4 cm, -842.0 deg)[0m
+[0;32mI (57463) chassis_teleop: M1 target=+1.8 measured=-25.5 cm/s pwm=+85% encoder=-24646 delta=-13[0m
+[0;32mI (57471) chassis_teleop: M2 target=+1.8 measured=-23.6 cm/s pwm=+85% encoder=-37116 delta=-12[0m
+[0;32mI (57479) chassis_teleop: M3 target=+1.8 measured=-27.5 cm/s pwm=+85% encoder=-62398 delta=-14[0m
+[0;32mI (57487) chassis_teleop: M4 target=+1.8 measured=-27.5 cm/s pwm=+85% encoder=-47711 delta=-14[0m
+[0;32mI (57996) chassis_teleop: key=w forward age=592 ms speed=2 cm/s turn=30 deg/s estop=off odom=(-459.0, 846.9 cm, -840.7 deg)[0m
+[0;32mI (57996) chassis_teleop: M1 target=+2.0 measured=-111.9 cm/s pwm=+85% encoder=-27549 delta=-57[0m
+[0;32mI (58004) chassis_teleop: M2 target=+2.0 measured=-111.9 cm/s pwm=+85% encoder=-40002 delta=-57[0m
+[0;32mI (58012) chassis_teleop: M3 target=+2.0 measured=-111.9 cm/s pwm=+85% encoder=-65315 delta=-57[0m
+[0;32mI (58021) chassis_teleop: M4 target=+2.0 measured=-108.0 cm/s pwm=+85% encoder=-50509 delta=-55[0m
+[0;33mW (58107) chassis_teleop: Movement key expired after 700 ms; stopping[0m
+[0;32mI (58529) chassis_teleop: key=idle age=1125 ms speed=2 cm/s turn=30 deg/s estop=off odom=(-438.4, 883.9 cm, -836.2 deg)[0m
+[0;32mI (58529) chassis_teleop: M1 target=+0.0 measured=-33.4 cm/s pwm=+0% encoder=-29801 delta=-17[0m
+[0;32mI (58536) chassis_teleop: M2 target=+0.0 measured=-31.4 cm/s pwm=+0% encoder=-42193 delta=-16[0m
+[0;32mI (58545) chassis_teleop: M3 target=+0.0 measured=-23.6 cm/s pwm=+0% encoder=-67474 delta=-12[0m
+[0;32mI (58553) chassis_teleop: M4 target=+0.0 measured=-23.6 cm/s pwm=+0% encoder=-52536 delta=-12[0m
+[0;32mI (58741) chassis_teleop: RX w forward[0m
+[0;32mI (59061) chassis_teleop: key=w forward age=319 ms speed=2 cm/s turn=30 deg/s estop=off odom=(-427.1, 909.8 cm, -832.4 deg)[0m
+[0;32mI (59061) chassis_teleop: M1 target=+2.0 measured=-111.9 cm/s pwm=+85% encoder=-31316 delta=-57[0m
+[0;32mI (59069) chassis_teleop: M2 target=+2.0 measured=-111.9 cm/s pwm=+85% encoder=-43668 delta=-57[0m
+[0;32mI (59077) chassis_teleop: M3 target=+2.0 measured=-111.9 cm/s pwm=+85% encoder=-68855 delta=-57[0m
+[0;32mI (59086) chassis_teleop: M4 target=+2.0 measured=-106.0 cm/s pwm=+85% encoder=-53930 delta=-54[0m
+[0;33mW (59447) chassis_teleop: Movement key expired after 700 ms; stopping[0m
+[0;32mI (59594) chassis_teleop: key=idle age=852 ms speed=2 cm/s turn=30 deg/s estop=off odom=(-406.4, 963.9 cm, -830.3 deg)[0m
+[0;32mI (59594) chassis_teleop: M1 target=+0.0 measured=-90.3 cm/s pwm=+0% encoder=-34312 delta=-46[0m
+[0;32mI (59601) chassis_teleop: M2 target=+0.0 measured=-90.3 cm/s pwm=+0% encoder=-46638 delta=-46[0m
+[0;32mI (59610) chassis_teleop: M3 target=+0.0 measured=-90.3 cm/s pwm=+0% encoder=-71842 delta=-46[0m
+[0;32mI (59618) chassis_teleop: M4 target=+0.0 measured=-84.4 cm/s pwm=+0% encoder=-56783 delta=-43[0m
+[0;32mI (60126) chassis_teleop: key=idle age=1384 ms speed=2 cm/s turn=30 deg/s estop=off odom=(-400.2, 980.7 cm, -823.5 deg)[0m
+[0;32mI (60126) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-35366 delta=0[0m
+[0;32mI (60133) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-47596 delta=0[0m
+[0;32mI (60141) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-72652 delta=0[0m
+[0;32mI (60149) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-57598 delta=0[0m
+[0;32mI (60317) chassis_teleop: Translation speed: 2 cm/s[0m
+[0;32mI (60517) chassis_teleop: Translation speed: 2 cm/s[0m
+[0;32mI (60657) chassis_teleop: key=idle age=1915 ms speed=2 cm/s turn=30 deg/s estop=off odom=(-400.2, 980.7 cm, -823.5 deg)[0m
+[0;32mI (60657) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-35367 delta=0[0m
+[0;32mI (60664) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-47596 delta=0[0m
+[0;32mI (60672) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-72652 delta=0[0m
+[0;32mI (60680) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-57598 delta=0[0m
+[0;32mI (60808) chassis_teleop: Translation speed: 2 cm/s[0m
+[0;32mI (61188) chassis_teleop: key=idle age=2446 ms speed=2 cm/s turn=30 deg/s estop=off odom=(-400.2, 980.7 cm, -823.5 deg)[0m
+[0;32mI (61188) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-35367 delta=0[0m
+[0;32mI (61195) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-47596 delta=0[0m
+[0;32mI (61203) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-72652 delta=0[0m
+[0;32mI (61211) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-57598 delta=0[0m
+[0;32mI (61719) chassis_teleop: key=idle age=2977 ms speed=2 cm/s turn=30 deg/s estop=off odom=(-400.2, 980.7 cm, -823.5 deg)[0m
+[0;32mI (61719) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-35367 delta=0[0m
+[0;32mI (61726) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-47596 delta=0[0m
+[0;32mI (61734) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-72652 delta=0[0m
+[0;32mI (61742) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-57598 delta=0[0m
+[0;32mI (61850) chassis_teleop: RX w forward[0m
+[0;32mI (62250) chassis_teleop: key=w forward age=399 ms speed=2 cm/s turn=30 deg/s estop=off odom=(-392.8, 1013.5 cm, -822.6 deg)[0m
+[0;32mI (62250) chassis_teleop: M1 target=+2.0 measured=-113.9 cm/s pwm=+85% encoder=-37087 delta=-58[0m
+[0;32mI (62258) chassis_teleop: M2 target=+2.0 measured=-113.9 cm/s pwm=+85% encoder=-49320 delta=-58[0m
+[0;32mI (62266) chassis_teleop: M3 target=+2.0 measured=-113.9 cm/s pwm=+85% encoder=-74371 delta=-58[0m
+[0;32mI (62275) chassis_teleop: M4 target=+2.0 measured=-108.0 cm/s pwm=+85% encoder=-59272 delta=-55[0m
+[0;33mW (62567) chassis_teleop: Movement key expired after 700 ms; stopping[0m
+[0;32mI (62783) chassis_teleop: key=idle age=932 ms speed=2 cm/s turn=30 deg/s estop=off odom=(-382.2, 1068.2 cm, -819.8 deg)[0m
+[0;32mI (62783) chassis_teleop: M1 target=+0.0 measured=-78.5 cm/s pwm=+0% encoder=-39986 delta=-40[0m
+[0;32mI (62790) chassis_teleop: M2 target=+0.0 measured=-72.6 cm/s pwm=+0% encoder=-52180 delta=-37[0m
+[0;32mI (62799) chassis_teleop: M3 target=+0.0 measured=-70.7 cm/s pwm=+0% encoder=-77239 delta=-36[0m
+[0;32mI (62807) chassis_teleop: M4 target=+0.0 measured=-64.8 cm/s pwm=+0% encoder=-62001 delta=-33[0m
+[0;32mI (63315) chassis_teleop: key=idle age=1465 ms speed=2 cm/s turn=30 deg/s estop=off odom=(-380.0, 1080.5 cm, -813.4 deg)[0m
+[0;32mI (63315) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-40758 delta=0[0m
+[0;32mI (63322) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-52865 delta=0[0m
+[0;32mI (63330) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-77782 delta=0[0m
+[0;32mI (63338) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-62547 delta=0[0m
+[0;32mI (63406) chassis_teleop: Translation speed: 3 cm/s[0m
+[0;32mI (63566) chassis_teleop: Translation speed: 4 cm/s[0m
+[0;32mI (63746) chassis_teleop: Translation speed: 5 cm/s[0m
+[0;32mI (63846) chassis_teleop: key=idle age=1995 ms speed=5 cm/s turn=30 deg/s estop=off odom=(-380.0, 1080.5 cm, -813.4 deg)[0m
+[0;32mI (63846) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-40758 delta=0[0m
+[0;32mI (63853) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-52865 delta=0[0m
+[0;32mI (63861) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-77782 delta=0[0m
+[0;32mI (63869) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-62547 delta=0[0m
+[0;32mI (63917) chassis_teleop: Translation speed: 6 cm/s[0m
+[0;32mI (64077) chassis_teleop: Translation speed: 7 cm/s[0m
+[0;32mI (64237) chassis_teleop: Translation speed: 8 cm/s[0m
+[0;32mI (64377) chassis_teleop: key=idle age=2526 ms speed=8 cm/s turn=30 deg/s estop=off odom=(-380.0, 1080.5 cm, -813.4 deg)[0m
+[0;32mI (64377) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-40758 delta=0[0m
+[0;32mI (64384) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-52865 delta=0[0m
+[0;32mI (64392) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-77782 delta=0[0m
+[0;32mI (64400) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-62547 delta=0[0m
+[0;32mI (64408) chassis_teleop: Translation speed: 9 cm/s[0m
+[0;32mI (64553) chassis_teleop: Translation speed: 10 cm/s[0m
+[0;32mI (64908) chassis_teleop: key=idle age=3057 ms speed=10 cm/s turn=30 deg/s estop=off odom=(-380.0, 1080.5 cm, -813.4 deg)[0m
+[0;32mI (64908) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-40758 delta=0[0m
+[0;32mI (64915) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-52865 delta=0[0m
+[0;32mI (64923) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-77782 delta=0[0m
+[0;32mI (64931) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-62547 delta=0[0m
+[0;32mI (65439) chassis_teleop: key=idle age=3588 ms speed=10 cm/s turn=30 deg/s estop=off odom=(-380.0, 1080.5 cm, -813.4 deg)[0m
+[0;32mI (65439) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-40758 delta=0[0m
+[0;32mI (65446) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-52865 delta=0[0m
+[0;32mI (65454) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-77782 delta=0[0m
+[0;32mI (65462) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-62547 delta=0[0m
+[0;32mI (65470) chassis_teleop: RX w forward[0m
+[0;32mI (65970) chassis_teleop: key=w forward age=499 ms speed=10 cm/s turn=30 deg/s estop=off odom=(-378.1, 1125.2 cm, -812.2 deg)[0m
+[0;32mI (65970) chassis_teleop: M1 target=+10.0 measured=-111.9 cm/s pwm=+85% encoder=-43052 delta=-57[0m
+[0;32mI (65978) chassis_teleop: M2 target=+10.0 measured=-111.9 cm/s pwm=+85% encoder=-55163 delta=-57[0m
+[0;32mI (65987) chassis_teleop: M3 target=+10.0 measured=-113.9 cm/s pwm=+85% encoder=-80088 delta=-58[0m
+[0;32mI (65995) chassis_teleop: M4 target=+10.0 measured=-108.0 cm/s pwm=+85% encoder=-64766 delta=-55[0m
+[0;33mW (66187) chassis_teleop: Movement key expired after 700 ms; stopping[0m
+[0;32mI (66504) chassis_teleop: key=idle age=1033 ms speed=10 cm/s turn=30 deg/s estop=off odom=(-377.5, 1184.3 cm, -809.9 deg)[0m
+[0;32mI (66504) chassis_teleop: M1 target=+0.0 measured=-108.0 cm/s pwm=+0% encoder=-46104 delta=-55[0m
+[0;32mI (66512) chassis_teleop: M2 target=+0.0 measured=-106.0 cm/s pwm=+0% encoder=-58194 delta=-54[0m
+[0;32mI (66520) chassis_teleop: M3 target=+0.0 measured=-106.0 cm/s pwm=+0% encoder=-83129 delta=-54[0m
+[0;32mI (66528) chassis_teleop: M4 target=+0.0 measured=-100.1 cm/s pwm=+0% encoder=-67677 delta=-51[0m
+[0;32mI (67037) chassis_teleop: key=idle age=1566 ms speed=10 cm/s turn=30 deg/s estop=off odom=(-377.8, 1208.2 cm, -802.3 deg)[0m
+[0;32mI (67037) chassis_teleop: M1 target=+0.0 measured=-5.9 cm/s pwm=+0% encoder=-47483 delta=-3[0m
+[0;32mI (67045) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-59464 delta=0[0m
+[0;32mI (67052) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-84248 delta=0[0m
+[0;32mI (67060) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-68769 delta=0[0m
+[0;32mI (67568) chassis_teleop: key=idle age=2097 ms speed=10 cm/s turn=30 deg/s estop=off odom=(-377.8, 1208.1 cm, -802.4 deg)[0m
+[0;32mI (67568) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-47483 delta=0[0m
+[0;32mI (67575) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-59460 delta=0[0m
+[0;32mI (67583) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-84248 delta=0[0m
+[0;32mI (67591) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-68769 delta=0[0m
+[0;32mI (68099) chassis_teleop: key=idle age=2628 ms speed=10 cm/s turn=30 deg/s estop=off odom=(-377.8, 1208.1 cm, -802.4 deg)[0m
+[0;32mI (68099) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-47483 delta=0[0m
+[0;32mI (68106) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-59460 delta=0[0m
+[0;32mI (68114) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-84248 delta=0[0m
+[0;32mI (68122) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-68769 delta=0[0m
+[0;32mI (68550) chassis_teleop: Translation speed: 9 cm/s[0m
+[0;32mI (68630) chassis_teleop: key=idle age=3159 ms speed=9 cm/s turn=30 deg/s estop=off odom=(-377.8, 1208.1 cm, -802.4 deg)[0m
+[0;32mI (68630) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-47483 delta=0[0m
+[0;32mI (68637) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-59460 delta=0[0m
+[0;32mI (68645) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-84248 delta=0[0m
+[0;32mI (68653) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-68769 delta=0[0m
+[0;32mI (68741) chassis_teleop: Translation speed: 8 cm/s[0m
+[0;32mI (68921) chassis_teleop: Translation speed: 7 cm/s[0m
+[0;32mI (69101) chassis_teleop: Translation speed: 6 cm/s[0m
+[0;32mI (69161) chassis_teleop: key=idle age=3690 ms speed=6 cm/s turn=30 deg/s estop=off odom=(-377.8, 1208.1 cm, -802.4 deg)[0m
+[0;32mI (69161) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-47483 delta=0[0m
+[0;32mI (69168) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-59460 delta=0[0m
+[0;32mI (69176) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-84248 delta=0[0m
+[0;32mI (69184) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-68769 delta=0[0m
+[0;32mI (69292) chassis_teleop: Translation speed: 5 cm/s[0m
+[0;32mI (69472) chassis_teleop: Translation speed: 4 cm/s[0m
+[0;32mI (69652) chassis_teleop: Translation speed: 3 cm/s[0m
+[0;32mI (69692) chassis_teleop: key=idle age=4221 ms speed=3 cm/s turn=30 deg/s estop=off odom=(-377.8, 1208.1 cm, -802.4 deg)[0m
+[0;32mI (69692) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-47483 delta=0[0m
+[0;32mI (69699) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-59460 delta=0[0m
+[0;32mI (69707) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-84248 delta=0[0m
+[0;32mI (69715) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-68769 delta=0[0m
+[0;32mI (69843) chassis_teleop: Translation speed: 2 cm/s[0m
+[0;32mI (70223) chassis_teleop: key=idle age=4752 ms speed=2 cm/s turn=30 deg/s estop=off odom=(-377.8, 1208.1 cm, -802.4 deg)[0m
+[0;32mI (70223) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-47483 delta=0[0m
+[0;32mI (70230) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-59460 delta=0[0m
+[0;32mI (70238) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-84248 delta=0[0m
+[0;32mI (70246) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-68769 delta=0[0m
+[0;32mI (70634) chassis_teleop: Translation speed: 2 cm/s[0m
+[0;32mI (70754) chassis_teleop: key=idle age=5283 ms speed=2 cm/s turn=30 deg/s estop=off odom=(-377.8, 1208.1 cm, -802.4 deg)[0m
+[0;32mI (70754) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-47483 delta=0[0m
+[0;32mI (70761) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-59460 delta=0[0m
+[0;32mI (70769) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-84248 delta=0[0m
+[0;32mI (70777) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-68769 delta=0[0m
+[0;32mI (71285) chassis_teleop: key=idle age=5814 ms speed=2 cm/s turn=30 deg/s estop=off odom=(-377.8, 1208.1 cm, -802.4 deg)[0m
+[0;32mI (71285) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-47483 delta=0[0m
+[0;32mI (71292) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-59460 delta=0[0m
+[0;32mI (71300) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-84248 delta=0[0m
+[0;32mI (71308) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-68769 delta=0[0m
+[0;32mI (71736) chassis_teleop: RX w forward[0m
+[0;32mI (71816) chassis_teleop: key=w forward age=79 ms speed=2 cm/s turn=30 deg/s estop=off odom=(-378.0, 1209.6 cm, -802.2 deg)[0m
+[0;32mI (71816) chassis_teleop: M1 target=+2.0 measured=-55.0 cm/s pwm=+85% encoder=-47556 delta=-28[0m
+[0;32mI (71824) chassis_teleop: M2 target=+2.0 measured=-58.9 cm/s pwm=+85% encoder=-59542 delta=-30[0m
+[0;32mI (71832) chassis_teleop: M3 target=+2.0 measured=-56.9 cm/s pwm=+85% encoder=-84318 delta=-29[0m
+[0;32mI (71841) chassis_teleop: M4 target=+2.0 measured=-56.9 cm/s pwm=+85% encoder=-68845 delta=-29[0m
+[0;32mI (72349) chassis_teleop: key=w forward age=612 ms speed=2 cm/s turn=30 deg/s estop=off odom=(-386.9, 1265.5 cm, -800.6 deg)[0m
+[0;32mI (72349) chassis_teleop: M1 target=+2.0 measured=-113.9 cm/s pwm=+85% encoder=-50468 delta=-58[0m
+[0;32mI (72357) chassis_teleop: M2 target=+2.0 measured=-113.9 cm/s pwm=+85% encoder=-62442 delta=-58[0m
+[0;32mI (72366) chassis_teleop: M3 target=+2.0 measured=-113.9 cm/s pwm=+85% encoder=-87236 delta=-58[0m
+[0;32mI (72374) chassis_teleop: M4 target=+2.0 measured=-108.0 cm/s pwm=+85% encoder=-71645 delta=-55[0m
+[0;33mW (72447) chassis_teleop: Movement key expired after 700 ms; stopping[0m
+[0;32mI (72882) chassis_teleop: key=idle age=1145 ms speed=2 cm/s turn=30 deg/s estop=off odom=(-394.7, 1306.4 cm, -795.3 deg)[0m
+[0;32mI (72882) chassis_teleop: M1 target=+0.0 measured=-33.4 cm/s pwm=+0% encoder=-52704 delta=-17[0m
+[0;32mI (72890) chassis_teleop: M2 target=+0.0 measured=-29.5 cm/s pwm=+0% encoder=-64596 delta=-15[0m
+[0;32mI (72898) chassis_teleop: M3 target=+0.0 measured=-19.6 cm/s pwm=+0% encoder=-89328 delta=-10[0m
+[0;32mI (72906) chassis_teleop: M4 target=+0.0 measured=-23.6 cm/s pwm=+0% encoder=-73638 delta=-12[0m
+[0;32mI (73414) chassis_teleop: key=idle age=1677 ms speed=2 cm/s turn=30 deg/s estop=off odom=(-395.0, 1308.7 cm, -791.8 deg)[0m
+[0;32mI (73414) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-52891 delta=0[0m
+[0;32mI (73421) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-64740 delta=0[0m
+[0;32mI (73429) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-89379 delta=0[0m
+[0;32mI (73437) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-73719 delta=0[0m
+[0;32mI (73945) chassis_teleop: key=idle age=2209 ms speed=2 cm/s turn=30 deg/s estop=off odom=(-395.0, 1308.7 cm, -791.8 deg)[0m
+[0;32mI (73945) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-52891 delta=0[0m
+[0;32mI (73952) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-64740 delta=0[0m
+[0;32mI (73960) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-89379 delta=0[0m
+[0;32mI (73968) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-73719 delta=0[0m
+[0;32mI (74296) chassis_teleop: Translation speed: 3 cm/s[0m
+[0;32mI (74476) chassis_teleop: key=idle age=2739 ms speed=3 cm/s turn=30 deg/s estop=off odom=(-395.0, 1308.7 cm, -791.8 deg)[0m
+[0;32mI (74476) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-52891 delta=0[0m
+[0;32mI (74483) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-64740 delta=0[0m
+[0;32mI (74491) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-89379 delta=0[0m
+[0;32mI (74499) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-73719 delta=0[0m
+[0;32mI (74507) chassis_teleop: Translation speed: 4 cm/s[0m
+[0;32mI (74712) chassis_teleop: Translation speed: 5 cm/s[0m
+[0;32mI (74892) chassis_teleop: Translation speed: 6 cm/s[0m
+[0;32mI (75007) chassis_teleop: key=idle age=3270 ms speed=6 cm/s turn=30 deg/s estop=off odom=(-395.0, 1308.7 cm, -791.8 deg)[0m
+[0;32mI (75007) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-52891 delta=0[0m
+[0;32mI (75014) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-64740 delta=0[0m
+[0;32mI (75022) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-89379 delta=0[0m
+[0;32mI (75030) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-73719 delta=0[0m
+[0;32mI (75098) chassis_teleop: Translation speed: 7 cm/s[0m
+[0;32mI (75278) chassis_teleop: Translation speed: 8 cm/s[0m
+[0;32mI (75478) chassis_teleop: Translation speed: 9 cm/s[0m
+[0;32mI (75538) chassis_teleop: key=idle age=3801 ms speed=9 cm/s turn=30 deg/s estop=off odom=(-395.0, 1308.7 cm, -791.8 deg)[0m
+[0;32mI (75538) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-52891 delta=0[0m
+[0;32mI (75545) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-64740 delta=0[0m
+[0;32mI (75553) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-89379 delta=0[0m
+[0;32mI (75561) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-73719 delta=0[0m
+[0;32mI (75689) chassis_teleop: Translation speed: 10 cm/s[0m
+[0;32mI (75909) chassis_teleop: Translation speed: 11 cm/s[0m
+[0;32mI (76069) chassis_teleop: key=idle age=4332 ms speed=11 cm/s turn=30 deg/s estop=off odom=(-395.0, 1308.7 cm, -791.8 deg)[0m
+[0;32mI (76069) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-52891 delta=0[0m
+[0;32mI (76076) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-64740 delta=0[0m
+[0;32mI (76084) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-89379 delta=0[0m
+[0;32mI (76092) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-73719 delta=0[0m
+[0;32mI (76120) chassis_teleop: Translation speed: 12 cm/s[0m
+[0;32mI (76360) chassis_teleop: Translation speed: 13 cm/s[0m
+[0;32mI (76580) chassis_teleop: Translation speed: 14 cm/s[0m
+[0;32mI (76600) chassis_teleop: key=idle age=4863 ms speed=14 cm/s turn=30 deg/s estop=off odom=(-395.0, 1308.7 cm, -791.8 deg)[0m
+[0;32mI (76600) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-52891 delta=0[0m
+[0;32mI (76607) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-64740 delta=0[0m
+[0;32mI (76615) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-89379 delta=0[0m
+[0;32mI (76623) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-73719 delta=0[0m
+[0;32mI (76811) chassis_teleop: Translation speed: 15 cm/s[0m
+[0;32mI (77011) chassis_teleop: Translation speed: 16 cm/s[0m
+[0;32mI (77131) chassis_teleop: key=idle age=5394 ms speed=16 cm/s turn=30 deg/s estop=off odom=(-395.0, 1308.7 cm, -791.8 deg)[0m
+[0;32mI (77131) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-52891 delta=0[0m
+[0;32mI (77138) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-64740 delta=0[0m
+[0;32mI (77146) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-89379 delta=0[0m
+[0;32mI (77154) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-73719 delta=0[0m
+[0;32mI (77202) chassis_teleop: Translation speed: 17 cm/s[0m
+[0;32mI (77662) chassis_teleop: key=idle age=5925 ms speed=17 cm/s turn=30 deg/s estop=off odom=(-395.0, 1308.7 cm, -791.8 deg)[0m
+[0;32mI (77662) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-52891 delta=0[0m
+[0;32mI (77669) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-64740 delta=0[0m
+[0;32mI (77677) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-89379 delta=0[0m
+[0;32mI (77685) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-73719 delta=0[0m
+[0;32mI (77873) chassis_teleop: Translation speed: 18 cm/s[0m
+[0;32mI (78073) chassis_teleop: Translation speed: 19 cm/s[0m
+[0;32mI (78193) chassis_teleop: key=idle age=6456 ms speed=19 cm/s turn=30 deg/s estop=off odom=(-395.0, 1308.7 cm, -791.8 deg)[0m
+[0;32mI (78193) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-52891 delta=0[0m
+[0;32mI (78200) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-64740 delta=0[0m
+[0;32mI (78208) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-89379 delta=0[0m
+[0;32mI (78216) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-73719 delta=0[0m
+[0;32mI (78284) chassis_teleop: Translation speed: 20 cm/s[0m
+[0;32mI (78724) chassis_teleop: key=idle age=6987 ms speed=20 cm/s turn=30 deg/s estop=off odom=(-395.0, 1308.7 cm, -791.8 deg)[0m
+[0;32mI (78724) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-52891 delta=0[0m
+[0;32mI (78731) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-64740 delta=0[0m
+[0;32mI (78739) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-89379 delta=0[0m
+[0;32mI (78747) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-73719 delta=0[0m
+[0;32mI (79255) chassis_teleop: key=idle age=7519 ms speed=20 cm/s turn=30 deg/s estop=off odom=(-395.0, 1308.7 cm, -791.8 deg)[0m
+[0;32mI (79255) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-52891 delta=0[0m
+[0;32mI (79262) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-64740 delta=0[0m
+[0;32mI (79270) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-89379 delta=0[0m
+[0;32mI (79278) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-73719 delta=0[0m
+[0;32mI (79786) chassis_teleop: key=idle age=8049 ms speed=20 cm/s turn=30 deg/s estop=off odom=(-395.0, 1308.7 cm, -791.8 deg)[0m
+[0;32mI (79786) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-52891 delta=0[0m
+[0;32mI (79793) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-64740 delta=0[0m
+[0;32mI (79801) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-89379 delta=0[0m
+[0;32mI (79809) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-73719 delta=0[0m
+[0;32mI (80317) chassis_teleop: key=idle age=8580 ms speed=20 cm/s turn=30 deg/s estop=off odom=(-395.0, 1308.7 cm, -791.8 deg)[0m
+[0;32mI (80317) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-52891 delta=0[0m
+[0;32mI (80324) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-64740 delta=0[0m
+[0;32mI (80332) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-89379 delta=0[0m
+[0;32mI (80340) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-73719 delta=0[0m
+[0;32mI (80848) chassis_teleop: key=idle age=9111 ms speed=20 cm/s turn=30 deg/s estop=off odom=(-395.0, 1308.7 cm, -791.8 deg)[0m
+[0;32mI (80848) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-52891 delta=0[0m
+[0;32mI (80855) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-64740 delta=0[0m
+[0;32mI (80863) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-89379 delta=0[0m
+[0;32mI (80871) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-73719 delta=0[0m
+[0;32mI (81339) chassis_teleop: RX w forward[0m
+[0;32mI (81379) chassis_teleop: key=w forward age=39 ms speed=20 cm/s turn=30 deg/s estop=off odom=(-395.0, 1308.7 cm, -791.8 deg)[0m
+[0;32mI (81379) chassis_teleop: M1 target=+1.0 measured=-5.9 cm/s pwm=+67% encoder=-52895 delta=-3[0m
+[0;32mI (81387) chassis_teleop: M2 target=+1.0 measured=-5.9 cm/s pwm=+67% encoder=-64743 delta=-3[0m
+[0;32mI (81395) chassis_teleop: M3 target=+1.0 measured=-5.9 cm/s pwm=+67% encoder=-89383 delta=-3[0m
+[0;32mI (81403) chassis_teleop: M4 target=+1.0 measured=-5.9 cm/s pwm=+67% encoder=-73723 delta=-3[0m
+[0;32mI (81911) chassis_teleop: key=w forward age=571 ms speed=20 cm/s turn=30 deg/s estop=off odom=(-412.6, 1359.1 cm, -790.2 deg)[0m
+[0;32mI (81911) chassis_teleop: M1 target=+19.6 measured=-113.9 cm/s pwm=+85% encoder=-55650 delta=-58[0m
+[0;32mI (81919) chassis_teleop: M2 target=+19.6 measured=-111.9 cm/s pwm=+85% encoder=-67474 delta=-57[0m
+[0;32mI (81928) chassis_teleop: M3 target=+19.6 measured=-113.9 cm/s pwm=+85% encoder=-92134 delta=-58[0m
+[0;32mI (81936) chassis_teleop: M4 target=+19.6 measured=-108.0 cm/s pwm=+85% encoder=-76366 delta=-55[0m
+[0;33mW (82047) chassis_teleop: Movement key expired after 700 ms; stopping[0m
+[0;32mI (82445) chassis_teleop: key=idle age=1106 ms speed=20 cm/s turn=30 deg/s estop=off odom=(-434.8, 1415.3 cm, -787.7 deg)[0m
+[0;32mI (82445) chassis_teleop: M1 target=+6.0 measured=-113.9 cm/s pwm=+85% encoder=-58774 delta=-58[0m
+[0;32mI (82453) chassis_teleop: M2 target=+6.0 measured=-113.9 cm/s pwm=+85% encoder=-70570 delta=-58[0m
+[0;32mI (82461) chassis_teleop: M3 target=+6.0 measured=-111.9 cm/s pwm=+85% encoder=-95243 delta=-57[0m
+[0;32mI (82470) chassis_teleop: M4 target=+6.0 measured=-108.0 cm/s pwm=+85% encoder=-79335 delta=-55[0m
+[0;32mI (82978) chassis_teleop: key=idle age=1638 ms speed=20 cm/s turn=30 deg/s estop=off odom=(-452.3, 1455.0 cm, -782.3 deg)[0m
+[0;32mI (82978) chassis_teleop: M1 target=+0.0 measured=-39.3 cm/s pwm=+0% encoder=-61109 delta=-20[0m
+[0;32mI (82986) chassis_teleop: M2 target=+0.0 measured=-33.4 cm/s pwm=+0% encoder=-72814 delta=-17[0m
+[0;32mI (82994) chassis_teleop: M3 target=+0.0 measured=-25.5 cm/s pwm=+0% encoder=-97431 delta=-13[0m
+[0;32mI (83002) chassis_teleop: M4 target=+0.0 measured=-25.5 cm/s pwm=+0% encoder=-81416 delta=-13[0m
+[0;32mI (83311) chassis_teleop: RX w forward[0m
+[0;32mI (83510) chassis_teleop: key=w forward age=198 ms speed=20 cm/s turn=30 deg/s estop=off odom=(-459.5, 1467.7 cm, -777.9 deg)[0m
+[0;32mI (83510) chassis_teleop: M1 target=+6.3 measured=-106.0 cm/s pwm=+85% encoder=-61946 delta=-54[0m
+[0;32mI (83518) chassis_teleop: M2 target=+6.3 measured=-104.1 cm/s pwm=+85% encoder=-73592 delta=-53[0m
+[0;32mI (83527) chassis_teleop: M3 target=+6.3 measured=-106.0 cm/s pwm=+85% encoder=-98098 delta=-54[0m
+[0;32mI (83535) chassis_teleop: M4 target=+6.3 measured=-104.1 cm/s pwm=+85% encoder=-82110 delta=-53[0m
+[0;33mW (84027) chassis_teleop: Movement key expired after 700 ms; stopping[0m
+[0;32mI (84043) chassis_teleop: key=idle age=731 ms speed=20 cm/s turn=30 deg/s estop=off odom=(-492.0, 1516.7 cm, -775.8 deg)[0m
+[0;32mI (84043) chassis_teleop: M1 target=+19.7 measured=-113.9 cm/s pwm=+85% encoder=-64978 delta=-58[0m
+[0;32mI (84051) chassis_teleop: M2 target=+19.7 measured=-111.9 cm/s pwm=+85% encoder=-76605 delta=-57[0m
+[0;32mI (84059) chassis_teleop: M3 target=+19.7 measured=-111.9 cm/s pwm=+85% encoder=-101123 delta=-57[0m
+[0;32mI (84068) chassis_teleop: M4 target=+19.7 measured=-108.0 cm/s pwm=+85% encoder=-85008 delta=-55[0m
+[0;32mI (84576) chassis_teleop: key=idle age=1264 ms speed=20 cm/s turn=30 deg/s estop=off odom=(-527.4, 1565.6 cm, -773.3 deg)[0m
+[0;32mI (84576) chassis_teleop: M1 target=+0.8 measured=-113.9 cm/s pwm=+85% encoder=-68104 delta=-58[0m
+[0;32mI (84584) chassis_teleop: M2 target=+0.8 measured=-111.9 cm/s pwm=+85% encoder=-79706 delta=-57[0m
+[0;32mI (84592) chassis_teleop: M3 target=+0.8 measured=-113.9 cm/s pwm=+85% encoder=-104231 delta=-58[0m
+[0;32mI (84601) chassis_teleop: M4 target=+0.8 measured=-108.0 cm/s pwm=+85% encoder=-87981 delta=-55[0m
+[0;32mI (85109) chassis_teleop: key=idle age=1797 ms speed=20 cm/s turn=30 deg/s estop=off odom=(-545.5, 1588.8 cm, -765.3 deg)[0m
+[0;32mI (85109) chassis_teleop: M1 target=+0.0 measured=-15.7 cm/s pwm=+0% encoder=-69759 delta=-8[0m
+[0;32mI (85117) chassis_teleop: M2 target=+0.0 measured=-11.8 cm/s pwm=+0% encoder=-81278 delta=-6[0m
+[0;32mI (85125) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-105631 delta=0[0m
+[0;32mI (85133) chassis_teleop: M4 target=+0.0 measured=-3.9 cm/s pwm=+0% encoder=-89351 delta=-2[0m
+[0;32mI (85501) chassis_teleop: Translation speed: 19 cm/s[0m
+[0;32mI (85641) chassis_teleop: key=idle age=2329 ms speed=19 cm/s turn=30 deg/s estop=off odom=(-545.7, 1589.1 cm, -764.4 deg)[0m
+[0;32mI (85641) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-69791 delta=0[0m
+[0;32mI (85648) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-81301 delta=0[0m
+[0;32mI (85656) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-105631 delta=0[0m
+[0;32mI (85664) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-89353 delta=0[0m
+[0;32mI (85713) chassis_teleop: Translation speed: 18 cm/s[0m
+[0;32mI (85893) chassis_teleop: Translation speed: 17 cm/s[0m
+[0;32mI (86053) chassis_teleop: Translation speed: 16 cm/s[0m
+[0;32mI (86172) chassis_teleop: key=idle age=2860 ms speed=16 cm/s turn=30 deg/s estop=off odom=(-545.7, 1589.1 cm, -764.4 deg)[0m
+[0;32mI (86172) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-69791 delta=0[0m
+[0;32mI (86179) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-81301 delta=0[0m
+[0;32mI (86187) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-105631 delta=0[0m
+[0;32mI (86195) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-89353 delta=0[0m
+[0;32mI (86204) chassis_teleop: Translation speed: 15 cm/s[0m
+[0;32mI (86368) chassis_teleop: Translation speed: 14 cm/s[0m
+[0;32mI (86548) chassis_teleop: Translation speed: 13 cm/s[0m
+[0;32mI (86703) chassis_teleop: key=idle age=3391 ms speed=13 cm/s turn=30 deg/s estop=off odom=(-545.7, 1589.1 cm, -764.4 deg)[0m
+[0;32mI (86703) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-69791 delta=0[0m
+[0;32mI (86710) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-81301 delta=0[0m
+[0;32mI (86718) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-105631 delta=0[0m
+[0;32mI (86726) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-89353 delta=0[0m
+[0;32mI (86735) chassis_teleop: Translation speed: 12 cm/s[0m
+[0;32mI (86879) chassis_teleop: Translation speed: 11 cm/s[0m
+[0;32mI (87039) chassis_teleop: Translation speed: 10 cm/s[0m
+[0;32mI (87199) chassis_teleop: Translation speed: 9 cm/s[0m
+[0;32mI (87234) chassis_teleop: key=idle age=3922 ms speed=9 cm/s turn=30 deg/s estop=off odom=(-545.7, 1589.1 cm, -764.4 deg)[0m
+[0;32mI (87234) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-69791 delta=0[0m
+[0;32mI (87241) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-81301 delta=0[0m
+[0;32mI (87249) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-105631 delta=0[0m
+[0;32mI (87257) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-89353 delta=0[0m
+[0;32mI (87365) chassis_teleop: Translation speed: 8 cm/s[0m
+[0;32mI (87545) chassis_teleop: Translation speed: 7 cm/s[0m
+[0;32mI (87705) chassis_teleop: Translation speed: 6 cm/s[0m
+[0;32mI (87765) chassis_teleop: key=idle age=4454 ms speed=6 cm/s turn=30 deg/s estop=off odom=(-545.7, 1589.1 cm, -764.4 deg)[0m
+[0;32mI (87765) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-69791 delta=0[0m
+[0;32mI (87772) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-81301 delta=0[0m
+[0;32mI (87780) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-105631 delta=0[0m
+[0;32mI (87788) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-89353 delta=0[0m
+[0;32mI (87897) chassis_teleop: Translation speed: 5 cm/s[0m
+[0;32mI (88057) chassis_teleop: Translation speed: 4 cm/s[0m
+[0;32mI (88237) chassis_teleop: Translation speed: 3 cm/s[0m
+[0;32mI (88296) chassis_teleop: key=idle age=4984 ms speed=3 cm/s turn=30 deg/s estop=off odom=(-545.7, 1589.1 cm, -764.4 deg)[0m
+[0;32mI (88296) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-69791 delta=0[0m
+[0;32mI (88303) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-81301 delta=0[0m
+[0;32mI (88311) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-105631 delta=0[0m
+[0;32mI (88319) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-89353 delta=0[0m
+[0;32mI (88427) chassis_teleop: Translation speed: 2 cm/s[0m
+[0;32mI (88607) chassis_teleop: Translation speed: 2 cm/s[0m
+[0;32mI (88807) chassis_teleop: Translation speed: 2 cm/s[0m
+[0;32mI (88827) chassis_teleop: key=idle age=5515 ms speed=2 cm/s turn=30 deg/s estop=off odom=(-545.7, 1589.1 cm, -764.4 deg)[0m
+[0;32mI (88827) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-69791 delta=0[0m
+[0;32mI (88834) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-81301 delta=0[0m
+[0;32mI (88842) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-105631 delta=0[0m
+[0;32mI (88850) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-89353 delta=0[0m
+[0;32mI (89358) chassis_teleop: key=idle age=6046 ms speed=2 cm/s turn=30 deg/s estop=off odom=(-545.7, 1589.1 cm, -764.4 deg)[0m
+[0;32mI (89358) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-69791 delta=0[0m
+[0;32mI (89365) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-81301 delta=0[0m
+[0;32mI (89373) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-105631 delta=0[0m
+[0;32mI (89381) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-89353 delta=0[0m
+[0;32mI (89569) chassis_teleop: RX w forward[0m
+[0;32mI (89889) chassis_teleop: key=w forward age=319 ms speed=2 cm/s turn=30 deg/s estop=off odom=(-563.5, 1606.1 cm, -763.9 deg)[0m
+[0;32mI (89889) chassis_teleop: M1 target=+2.0 measured=-111.9 cm/s pwm=+85% encoder=-71054 delta=-57[0m
+[0;32mI (89897) chassis_teleop: M2 target=+2.0 measured=-110.0 cm/s pwm=+85% encoder=-82562 delta=-56[0m
+[0;32mI (89906) chassis_teleop: M3 target=+2.0 measured=-111.9 cm/s pwm=+85% encoder=-106897 delta=-57[0m
+[0;32mI (89914) chassis_teleop: M4 target=+2.0 measured=-108.0 cm/s pwm=+85% encoder=-90585 delta=-55[0m
+[0;33mW (90287) chassis_teleop: Movement key expired after 700 ms; stopping[0m
+[0;32mI (90422) chassis_teleop: key=idle age=852 ms speed=2 cm/s turn=30 deg/s estop=off odom=(-606.6, 1645.3 cm, -761.3 deg)[0m
+[0;32mI (90422) chassis_teleop: M1 target=+0.0 measured=-96.2 cm/s pwm=+0% encoder=-74075 delta=-49[0m
+[0;32mI (90429) chassis_teleop: M2 target=+0.0 measured=-92.3 cm/s pwm=+0% encoder=-85553 delta=-47[0m
+[0;32mI (90438) chassis_teleop: M3 target=+0.0 measured=-92.3 cm/s pwm=+0% encoder=-109897 delta=-47[0m
+[0;32mI (90446) chassis_teleop: M4 target=+0.0 measured=-86.4 cm/s pwm=+0% encoder=-93449 delta=-44[0m
+[0;32mI (90954) chassis_teleop: key=idle age=1384 ms speed=2 cm/s turn=30 deg/s estop=off odom=(-621.2, 1658.0 cm, -753.5 deg)[0m
+[0;32mI (90954) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-75236 delta=0[0m
+[0;32mI (90961) chassis_teleop: M2 target=+0.0 measured=+2.0 cm/s pwm=+0% encoder=-86588 delta=1[0m
+[0;32mI (90969) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-110778 delta=0[0m
+[0;32mI (90977) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-94311 delta=0[0m
+[0;32mI (91485) chassis_teleop: key=idle age=1916 ms speed=2 cm/s turn=30 deg/s estop=off odom=(-621.2, 1658.0 cm, -753.5 deg)[0m
+[0;32mI (91485) chassis_teleop: M1 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-75234 delta=0[0m
+[0;32mI (91492) chassis_teleop: M2 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-86586 delta=0[0m
+[0;32mI (91500) chassis_teleop: M3 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-110778 delta=0[0m
+[0;32mI (91508) chassis_teleop: M4 target=+0.0 measured=+0.0 cm/s pwm=+0% encoder=-94311 delta=0[0m

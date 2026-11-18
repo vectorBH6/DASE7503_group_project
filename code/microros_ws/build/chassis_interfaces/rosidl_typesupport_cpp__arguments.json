@@ -1,0 +1,23 @@
+{
+  "package_name": "chassis_interfaces",
+  "output_dir": "/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces/rosidl_typesupport_cpp/chassis_interfaces",
+  "template_dir": "/opt/ros/jazzy/share/rosidl_typesupport_cpp/resource",
+  "idl_tuples": [
+    "/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces/rosidl_adapter/chassis_interfaces:msg/RelativeMove.idl",
+    "/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces/rosidl_adapter/chassis_interfaces:msg/ChassisStatus.idl",
+    "/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces/rosidl_adapter/chassis_interfaces:msg/ServoCommand.idl",
+    "/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces/rosidl_adapter/chassis_interfaces:msg/ServoStatus.idl"
+  ],
+  "target_dependencies": [
+    "/opt/ros/jazzy/lib/rosidl_typesupport_cpp/rosidl_typesupport_cpp",
+    "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_typesupport_cpp/__init__.py",
+    "/opt/ros/jazzy/share/rosidl_typesupport_cpp/resource/action__type_support.cpp.em",
+    "/opt/ros/jazzy/share/rosidl_typesupport_cpp/resource/idl__type_support.cpp.em",
+    "/opt/ros/jazzy/share/rosidl_typesupport_cpp/resource/msg__type_support.cpp.em",
+    "/opt/ros/jazzy/share/rosidl_typesupport_cpp/resource/srv__type_support.cpp.em",
+    "/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces/rosidl_adapter/chassis_interfaces/msg/RelativeMove.idl",
+    "/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces/rosidl_adapter/chassis_interfaces/msg/ChassisStatus.idl",
+    "/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces/rosidl_adapter/chassis_interfaces/msg/ServoCommand.idl",
+    "/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces/rosidl_adapter/chassis_interfaces/msg/ServoStatus.idl"
+  ]
+}

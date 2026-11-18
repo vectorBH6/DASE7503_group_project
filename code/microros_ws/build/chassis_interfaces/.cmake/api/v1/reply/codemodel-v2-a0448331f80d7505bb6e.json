@@ -1,0 +1,267 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-cb149bb0ce48a9a58516.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				},
+				{
+					"build" : "chassis_interfaces__py",
+					"jsonFile" : "directory-chassis_interfaces__py-8dcea9e45efd9195c1f1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces/chassis_interfaces__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "chassis_interfaces__rs",
+					"jsonFile" : "directory-chassis_interfaces__rs-b7f6dd16588278a6a568.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces/chassis_interfaces__rs",
+					"targetIndexes" : 
+					[
+						14
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "chassis_interfaces",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_chassis_interfaces_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_chassis_interfaces_egg-3fd9e6fb343dae22347f.json",
+					"name" : "ament_cmake_python_build_chassis_interfaces_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_chassis_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_chassis_interfaces-2bddbc9badb2d4ab4399.json",
+					"name" : "ament_cmake_python_copy_chassis_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "chassis_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-chassis_interfaces-251f2b748f0fb20da9cb.json",
+					"name" : "chassis_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "chassis_interfaces__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-chassis_interfaces__cpp-3bd4d62e3c54c5bb588b.json",
+					"name" : "chassis_interfaces__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "chassis_interfaces__py::@c443e6039c9d59a33eb2",
+					"jsonFile" : "target-chassis_interfaces__py-1667dd2ee31bbf7fb607.json",
+					"name" : "chassis_interfaces__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "chassis_interfaces__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-chassis_interfaces__rosidl_generator_c-d7282d8a4df16e760a48.json",
+					"name" : "chassis_interfaces__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "chassis_interfaces__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-chassis_interfaces__rosidl_generator_py-c770e48e7420bc3a9f6f.json",
+					"name" : "chassis_interfaces__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "chassis_interfaces__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-chassis_interfaces__rosidl_generator_type_description-a5f20ed5879cdd50ccef.json",
+					"name" : "chassis_interfaces__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "chassis_interfaces__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-chassis_interfaces__rosidl_typesupport_c-4def44a227a469079ed7.json",
+					"name" : "chassis_interfaces__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "chassis_interfaces__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-chassis_interfaces__rosidl_typesupport_cpp-39a295b9e12a713b382c.json",
+					"name" : "chassis_interfaces__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "chassis_interfaces__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-chassis_interfaces__rosidl_typesupport_fastrtps_c-5b32b4fd84f6ae301119.json",
+					"name" : "chassis_interfaces__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "chassis_interfaces__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-chassis_interfaces__rosidl_typesupport_fastrtps_cpp-fb782cf776d5d8878950.json",
+					"name" : "chassis_interfaces__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "chassis_interfaces__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-chassis_interfaces__rosidl_typesupport_introspection_c-da3d277ef0cba0cdbbb6.json",
+					"name" : "chassis_interfaces__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "chassis_interfaces__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-chassis_interfaces__rosidl_typesupport_introspection_cpp-1d8f9709ed137b7d4a84.json",
+					"name" : "chassis_interfaces__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "chassis_interfaces__rs::@4aa1683dca675d7f084c",
+					"jsonFile" : "target-chassis_interfaces__rs-cafbbb8e9872e8a5cdc0.json",
+					"name" : "chassis_interfaces__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "chassis_interfaces_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-chassis_interfaces_s__rosidl_typesupport_c-5bd49d6212b1c8750916.json",
+					"name" : "chassis_interfaces_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "chassis_interfaces_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-chassis_interfaces_s__rosidl_typesupport_fastrtps_c-605f55cdd3371ab03e7e.json",
+					"name" : "chassis_interfaces_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "chassis_interfaces_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-chassis_interfaces_s__rosidl_typesupport_introspection_c-6fcb437baec9d5a6b259.json",
+					"name" : "chassis_interfaces_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "chassis_interfaces_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-chassis_interfaces_uninstall-06b6b1a268d7d4e67342.json",
+					"name" : "chassis_interfaces_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-41cc675caa92e9b1f1b8.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces",
+		"source" : "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/extra_ros_packages/chassis_interfaces"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

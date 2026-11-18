@@ -1,0 +1,14 @@
+{
+  "package_name": "stereo_msgs",
+  "output_dir": "/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/stereo_msgs/rosidl_generator_type_description/stereo_msgs",
+  "idl_tuples": [
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/stereo_msgs/rosidl_adapter/stereo_msgs:msg/DisparityImage.idl"
+  ],
+  "include_paths": [
+    "sensor_msgs:/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/sensor_msgs",
+    "builtin_interfaces:/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/builtin_interfaces",
+    "geometry_msgs:/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/geometry_msgs",
+    "std_msgs:/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/std_msgs",
+    "service_msgs:/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/service_msgs"
+  ]
+}

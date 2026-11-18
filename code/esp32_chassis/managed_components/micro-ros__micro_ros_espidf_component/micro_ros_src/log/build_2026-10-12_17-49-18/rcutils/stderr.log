@@ -1,0 +1,274 @@
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/error_handling.h:28,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/char_array.c:16:
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/include_override/assert.h:3:2: warning: #include_next is a GCC extension
+    3 | #include_next <assert.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/error_handling.h:28,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/error_handling.c:22:
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/include_override/assert.h:3:2: warning: #include_next is a GCC extension
+    3 | #include_next <assert.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/error_handling.h:28,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/array_list.c:23:
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/include_override/assert.h:3:2: warning: #include_next is a GCC extension
+    3 | #include_next <assert.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/error_handling.h:32:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/include_override/assert.h:3:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/assert.h:15:2: warning: #include_next is a GCC extension
+   15 | #include_next <assert.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/allocator.c:16:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/error_handling.h:32:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/error_handling.h:28,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/allocator.c:20:
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/include_override/assert.h:3:2: warning: #include_next is a GCC extension
+    3 | #include_next <assert.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/find.c:16:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/logging.c:15:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/ctype.h:7:2: warning: #include_next is a GCC extension
+    7 | #include_next <ctype.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/filesystem.c:22:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/include_override/assert.h:3:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/assert.h:15:2: warning: #include_next is a GCC extension
+   15 | #include_next <assert.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/error_handling.h:32:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/split.c:20:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/shared_library.c:19:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/env.c:21:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/./error_handling_helpers.h:37,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/error_handling.c:35:
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/include_override/assert.h:3:2: warning: #include_next is a GCC extension
+    3 | #include_next <assert.h>
+      |  ^~~~~~~~~~~~
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/./error_handling_helpers.h: In function '__rcutils_convert_uint64_t_into_c_str':
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/./error_handling_helpers.h:109:48: warning: unused parameter 'number' [-Wunused-parameter]
+  109 | __rcutils_convert_uint64_t_into_c_str(uint64_t number, char * buffer, size_t buffer_size)
+      |                                       ~~~~~~~~~^~~~~~
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/./error_handling_helpers.h:109:63: warning: unused parameter 'buffer' [-Wunused-parameter]
+  109 | __rcutils_convert_uint64_t_into_c_str(uint64_t number, char * buffer, size_t buffer_size)
+      |                                                        ~~~~~~~^~~~~~
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/./error_handling_helpers.h:109:78: warning: unused parameter 'buffer_size' [-Wunused-parameter]
+  109 | __rcutils_convert_uint64_t_into_c_str(uint64_t number, char * buffer, size_t buffer_size)
+      |                                                                       ~~~~~~~^~~~~~~~~~~
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/./error_handling_helpers.h: In function '__rcutils_format_error_string':
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/./error_handling_helpers.h:142:28: warning: unused parameter 'error_string' [-Wunused-parameter]
+  142 |   rcutils_error_string_t * error_string,
+      |   ~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/./error_handling_helpers.h:143:33: warning: unused parameter 'error_state' [-Wunused-parameter]
+  143 |   const rcutils_error_state_t * error_state)
+      |   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/error_handling.c: In function 'rcutils_get_error_string':
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/error_handling.c:240:38: warning: initializer-string for array of 'char' is too long
+  240 |     return (rcutils_error_string_t) {"error not set"};  // NOLINT(readability/braces)
+      |                                      ^~~~~~~~~~~~~~~
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/error_handling.c:240:38: note: (near initialization for '(anonymous).str')
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/logging.c:19:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/error_handling.h:28,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/env.c:25:
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/include_override/assert.h:3:2: warning: #include_next is a GCC extension
+    3 | #include_next <assert.h>
+      |  ^~~~~~~~~~~~
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/./error_handling_helpers.h: At top level:
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/./error_handling_helpers.h:109:1: warning: '__rcutils_convert_uint64_t_into_c_str' defined but not used [-Wunused-function]
+  109 | __rcutils_convert_uint64_t_into_c_str(uint64_t number, char * buffer, size_t buffer_size)
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/./error_handling_helpers.h:91:1: warning: '__rcutils_reverse_str' defined but not used [-Wunused-function]
+   91 | __rcutils_reverse_str(char * string_in, size_t string_len)
+      | ^~~~~~~~~~~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/error_handling.h:28,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/types/string_array.h:28,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/types.h:26,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/find.h:25,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/find.c:20:
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/include_override/assert.h:3:2: warning: #include_next is a GCC extension
+    3 | #include_next <assert.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/error_handling.h:28,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/split.c:24:
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/include_override/assert.h:3:2: warning: #include_next is a GCC extension
+    3 | #include_next <assert.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/hash_map.c:21:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/sha256.c:15:
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/include_override/assert.h:3:2: warning: #include_next is a GCC extension
+    3 | #include_next <assert.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/error_handling.h:28,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/filesystem.c:50:
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/include_override/assert.h:3:2: warning: #include_next is a GCC extension
+    3 | #include_next <assert.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/error_handling.h:28,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/qsort.c:22:
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/include_override/assert.h:3:2: warning: #include_next is a GCC extension
+    3 | #include_next <assert.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/error_handling.h:28,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/hash_map.c:24:
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/include_override/assert.h:3:2: warning: #include_next is a GCC extension
+    3 | #include_next <assert.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/error_handling.h:32:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/error_handling.h:28,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/logging.c:42:
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/include_override/assert.h:3:2: warning: #include_next is a GCC extension
+    3 | #include_next <assert.h>
+      |  ^~~~~~~~~~~~
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/logging.c: In function 'rcutils_get_env_var_zero_or_one':
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/logging.c:154:35: warning: unused parameter 'zero_semantic' [-Wunused-parameter]
+  154 |   const char * name, const char * zero_semantic,
+      |                      ~~~~~~~~~~~~~^~~~~~~~~~~~~
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/logging.c:155:16: warning: unused parameter 'one_semantic' [-Wunused-parameter]
+  155 |   const char * one_semantic)
+      |   ~~~~~~~~~~~~~^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/error_handling.h:28,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/shared_library.c:57:
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/include_override/assert.h:3:2: warning: #include_next is a GCC extension
+    3 | #include_next <assert.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/testing/fault_injection.h:18,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/testing/fault_injection.c:15:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/logging.h:22,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/rcutils/include/rcutils/logging_macros.h:24,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/time_unix.c:19:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/error_handling.h:28,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/process.c:43:
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/include_override/assert.h:3:2: warning: #include_next is a GCC extension
+    3 | #include_next <assert.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/error_handling.h:32:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/snprintf.c:27:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/include_override/assert.h:3:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/assert.h:15:2: warning: #include_next is a GCC extension
+   15 | #include_next <assert.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/error_handling.h:28,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/uint8_array.c:17:
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/include_override/assert.h:3:2: warning: #include_next is a GCC extension
+    3 | #include_next <assert.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/error_handling.h:28,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/./common.h:23,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/strdup.c:26:
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/include_override/assert.h:3:2: warning: #include_next is a GCC extension
+    3 | #include_next <assert.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/error_handling.h:32:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/stdatomic_helper.h:53,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/testing/fault_injection.c:17:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdatomic.h:7:2: warning: #include_next is a GCC extension
+    7 | #include_next <stdatomic.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/include_override/assert.h:3:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/assert.h:15:2: warning: #include_next is a GCC extension
+   15 | #include_next <assert.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/error_handling.h:32:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In function 'rcutils_strndup',
+    inlined from 'rcutils_strdup' at /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/strdup.c:35:10:
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/strdup.c:47:14: warning: 'memchr' specified bound 4294967295 exceeds maximum object size 2147483647 [-Wstringop-overread]
+   47 |   char * p = memchr(str, '\0', max_length);
+      |              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/error_handling.h:28,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/string_array.c:24:
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/include_override/assert.h:3:2: warning: #include_next is a GCC extension
+    3 | #include_next <assert.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/error_handling.h:32:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/time.c:23:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/string_map.c:22:
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/include_override/assert.h:3:2: warning: #include_next is a GCC extension
+    3 | #include_next <assert.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/error_handling.h:28,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/./common.h:23,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/string_map.c:27:
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/include_override/assert.h:3:2: warning: #include_next is a GCC extension
+    3 | #include_next <assert.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/error_handling.h:32:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/stdio.h:8:2: warning: #include_next is a GCC extension
+    8 | #include_next <stdio.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/error_handling.h:28,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/logging.h:25:
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/include_override/assert.h:3:2: warning: #include_next is a GCC extension
+    3 | #include_next <assert.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/time.c:25:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/time.h:11:2: warning: #include_next is a GCC extension
+   11 | #include_next <time.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/include/rcutils/error_handling.h:28,
+                 from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/time.c:28:
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/include_override/assert.h:3:2: warning: #include_next is a GCC extension
+    3 | #include_next <assert.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcutils/src/time_unix.c:36:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/time.h:11:2: warning: #include_next is a GCC extension
+   11 | #include_next <time.h>
+      |  ^~~~~~~~~~~~

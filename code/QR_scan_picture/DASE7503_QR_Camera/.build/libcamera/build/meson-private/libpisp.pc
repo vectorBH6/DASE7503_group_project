@@ -1,0 +1,11 @@
+prefix=/home/pi/QR_scan_picture/DASE7503_QR_Camera/.native
+includedir=${prefix}/include
+libdir=${prefix}/lib
+
+Name: libpisp
+Description: PiSP Library
+Version: 1.2.1
+Requires.private: nlohmann_json
+Libs: -L${libdir} -lpisp
+Libs.private: -pthread -ldl
+Cflags: -I${includedir}/libpisp

@@ -1,0 +1,15 @@
+Command: make -j 10 all
+/home/v123456/DASE7503_group_project/code/esp32_chassis/components/encoder/encoder.c: In function 'encoder_get_count':
+/home/v123456/DASE7503_group_project/code/esp32_chassis/components/encoder/encoder.c:100:58: error: passing argument 2 of 'pcnt_unit_get_count' from incompatible pointer type [-Wincompatible-pointer-types]
+  100 |     return pcnt_unit_get_count(s_encoders[encoder].unit, count);
+      |                                                          ^~~~~
+      |                                                          |
+      |                                                          int32_t * {aka long int *}
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/components/encoder/encoder.c:6:
+/tmp/codex-esp-idf-v5.5.5/components/esp_driver_pcnt/include/driver/pulse_cnt.h:268:61: note: expected 'int *' but argument is of type 'int32_t *' {aka 'long int *'}
+  268 | esp_err_t pcnt_unit_get_count(pcnt_unit_handle_t unit, int *value);
+      |                                                        ~~~~~^~~~~
+make[2]: *** [esp-idf/encoder/CMakeFiles/__idf_encoder.dir/build.make:76: esp-idf/encoder/CMakeFiles/__idf_encoder.dir/encoder.c.obj] Error 1
+make[1]: *** [CMakeFiles/Makefile2:6030: esp-idf/encoder/CMakeFiles/__idf_encoder.dir/all] Error 2
+make[1]: *** Waiting for unfinished jobs....
+make: *** [Makefile:136: all] Error 2

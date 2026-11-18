@@ -1,0 +1,4 @@
+CMakeFiles/rosidl_typesupport_introspection_c.dir/src/identifier.c.obj: \
+ /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rosidl/rosidl_typesupport_introspection_c/src/identifier.c \
+ /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rosidl/rosidl_typesupport_introspection_c/include/rosidl_typesupport_introspection_c/identifier.h \
+ /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rosidl/rosidl_typesupport_introspection_c/include/rosidl_typesupport_introspection_c/visibility_control.h

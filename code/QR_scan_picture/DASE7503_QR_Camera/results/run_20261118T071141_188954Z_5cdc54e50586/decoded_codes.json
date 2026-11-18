@@ -1,0 +1,36 @@
+{
+  "schema_version": 2,
+  "source": {
+    "kind": "csi",
+    "device": null,
+    "width": 1280,
+    "height": 720,
+    "fps": 15,
+    "clock": "gstreamer-monotonic",
+    "timestamp_source": "buffer-pts",
+    "autofocus_requested": false
+  },
+  "run_id": "20261118T071141_188954Z_5cdc54e50586",
+  "started_at_utc": "2026-11-18T07:11:41.188954+00:00",
+  "codes": {},
+  "events": [
+    {
+      "event": "TIMEOUT",
+      "run_id": "20261118T071141_188954Z_5cdc54e50586",
+      "request_id": "local-1",
+      "target_key": "START",
+      "message": "解码完成时已超过任务时限",
+      "source": {
+        "kind": "csi",
+        "device": null,
+        "width": 1280,
+        "height": 720,
+        "fps": 15,
+        "clock": "gstreamer-monotonic",
+        "timestamp_source": "buffer-pts",
+        "autofocus_requested": false
+      },
+      "saved_at_utc": "2026-11-18T07:11:51.828345+00:00"
+    }
+  ]
+}

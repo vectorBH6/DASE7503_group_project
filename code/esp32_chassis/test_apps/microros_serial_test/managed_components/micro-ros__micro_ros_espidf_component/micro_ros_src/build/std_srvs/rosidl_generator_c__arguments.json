@@ -1,0 +1,52 @@
+{
+  "package_name": "std_srvs",
+  "output_dir": "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/std_srvs/rosidl_generator_c/std_srvs",
+  "template_dir": "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/cmake/../resource",
+  "idl_tuples": [
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/std_srvs/rosidl_adapter/std_srvs:srv/Empty.idl",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/std_srvs/rosidl_adapter/std_srvs:srv/SetBool.idl",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/std_srvs/rosidl_adapter/std_srvs:srv/Trigger.idl"
+  ],
+  "ros_interface_files": [
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/common_interfaces/std_srvs/srv/Empty.srv",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/common_interfaces/std_srvs/srv/SetBool.srv",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/common_interfaces/std_srvs/srv/Trigger.srv"
+  ],
+  "ros_interface_dependencies": [
+    "service_msgs:/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/service_msgs/msg/ServiceEventInfo.idl",
+    "builtin_interfaces:/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/builtin_interfaces/msg/Duration.idl",
+    "builtin_interfaces:/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/builtin_interfaces/msg/Time.idl"
+  ],
+  "target_dependencies": [
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/cmake/../../../lib/rosidl_generator_c/rosidl_generator_c",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/cmake/../../../lib/python3.12/site-packages/rosidl_generator_c/__init__.py",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/cmake/../resource/action__type_support.h.em",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/cmake/../resource/action__type_support.c.em",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/cmake/../resource/empty__description.c.em",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/cmake/../resource/full__description.c.em",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/cmake/../resource/idl.h.em",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/cmake/../resource/idl__description.c.em",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/cmake/../resource/idl__functions.c.em",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/cmake/../resource/idl__functions.h.em",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/cmake/../resource/idl__struct.h.em",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/cmake/../resource/idl__type_support.c.em",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/cmake/../resource/idl__type_support.h.em",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/cmake/../resource/msg__functions.c.em",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/cmake/../resource/msg__functions.h.em",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/cmake/../resource/msg__struct.h.em",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/cmake/../resource/msg__type_support.h.em",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/cmake/../resource/srv__type_support.c.em",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/cmake/../resource/srv__type_support.h.em",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/std_srvs/rosidl_adapter/std_srvs/srv/Empty.idl",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/std_srvs/rosidl_adapter/std_srvs/srv/SetBool.idl",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/std_srvs/rosidl_adapter/std_srvs/srv/Trigger.idl",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/service_msgs/msg/ServiceEventInfo.idl",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/builtin_interfaces/msg/Duration.idl",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/builtin_interfaces/msg/Time.idl"
+  ],
+  "type_description_tuples": [
+    "srv/Empty.idl:/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/std_srvs/rosidl_generator_type_description/std_srvs/srv/Empty.json",
+    "srv/SetBool.idl:/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/std_srvs/rosidl_generator_type_description/std_srvs/srv/SetBool.json",
+    "srv/Trigger.idl:/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/std_srvs/rosidl_generator_type_description/std_srvs/srv/Trigger.json"
+  ]
+}

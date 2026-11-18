@@ -1,0 +1,25 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/chassis_interfaces__rosidl_typesupport_microxrcedds_c.dir/rosidl_typesupport_microxrcedds_c/chassis_interfaces/msg/detail/microxrcedds/chassis_status__type_support_c.c.obj"
+  "CMakeFiles/chassis_interfaces__rosidl_typesupport_microxrcedds_c.dir/rosidl_typesupport_microxrcedds_c/chassis_interfaces/msg/detail/microxrcedds/chassis_status__type_support_c.c.obj.d"
+  "CMakeFiles/chassis_interfaces__rosidl_typesupport_microxrcedds_c.dir/rosidl_typesupport_microxrcedds_c/chassis_interfaces/msg/detail/microxrcedds/relative_move__type_support_c.c.obj"
+  "CMakeFiles/chassis_interfaces__rosidl_typesupport_microxrcedds_c.dir/rosidl_typesupport_microxrcedds_c/chassis_interfaces/msg/detail/microxrcedds/relative_move__type_support_c.c.obj.d"
+  "CMakeFiles/chassis_interfaces__rosidl_typesupport_microxrcedds_c.dir/rosidl_typesupport_microxrcedds_c/chassis_interfaces/msg/detail/microxrcedds/servo_command__type_support_c.c.obj"
+  "CMakeFiles/chassis_interfaces__rosidl_typesupport_microxrcedds_c.dir/rosidl_typesupport_microxrcedds_c/chassis_interfaces/msg/detail/microxrcedds/servo_command__type_support_c.c.obj.d"
+  "CMakeFiles/chassis_interfaces__rosidl_typesupport_microxrcedds_c.dir/rosidl_typesupport_microxrcedds_c/chassis_interfaces/msg/detail/microxrcedds/servo_status__type_support_c.c.obj"
+  "CMakeFiles/chassis_interfaces__rosidl_typesupport_microxrcedds_c.dir/rosidl_typesupport_microxrcedds_c/chassis_interfaces/msg/detail/microxrcedds/servo_status__type_support_c.c.obj.d"
+  "libchassis_interfaces__rosidl_typesupport_microxrcedds_c.a"
+  "libchassis_interfaces__rosidl_typesupport_microxrcedds_c.pdb"
+  "rosidl_typesupport_microxrcedds_c/chassis_interfaces/msg/detail/chassis_status__rosidl_typesupport_microxrcedds_c.h"
+  "rosidl_typesupport_microxrcedds_c/chassis_interfaces/msg/detail/microxrcedds/chassis_status__type_support_c.c"
+  "rosidl_typesupport_microxrcedds_c/chassis_interfaces/msg/detail/microxrcedds/relative_move__type_support_c.c"
+  "rosidl_typesupport_microxrcedds_c/chassis_interfaces/msg/detail/microxrcedds/servo_command__type_support_c.c"
+  "rosidl_typesupport_microxrcedds_c/chassis_interfaces/msg/detail/microxrcedds/servo_status__type_support_c.c"
+  "rosidl_typesupport_microxrcedds_c/chassis_interfaces/msg/detail/relative_move__rosidl_typesupport_microxrcedds_c.h"
+  "rosidl_typesupport_microxrcedds_c/chassis_interfaces/msg/detail/servo_command__rosidl_typesupport_microxrcedds_c.h"
+  "rosidl_typesupport_microxrcedds_c/chassis_interfaces/msg/detail/servo_status__rosidl_typesupport_microxrcedds_c.h"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C)
+  include(CMakeFiles/chassis_interfaces__rosidl_typesupport_microxrcedds_c.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

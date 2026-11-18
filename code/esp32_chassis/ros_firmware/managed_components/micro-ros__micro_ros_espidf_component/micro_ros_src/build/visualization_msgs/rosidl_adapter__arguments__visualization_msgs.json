@@ -1,0 +1,18 @@
+{
+  "package_name": "visualization_msgs",
+  "non_idl_tuples": [
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/common_interfaces/visualization_msgs:msg/ImageMarker.msg",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/common_interfaces/visualization_msgs:msg/InteractiveMarker.msg",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/common_interfaces/visualization_msgs:msg/InteractiveMarkerControl.msg",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/common_interfaces/visualization_msgs:msg/InteractiveMarkerFeedback.msg",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/common_interfaces/visualization_msgs:msg/InteractiveMarkerInit.msg",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/common_interfaces/visualization_msgs:msg/InteractiveMarkerPose.msg",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/common_interfaces/visualization_msgs:msg/InteractiveMarkerUpdate.msg",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/common_interfaces/visualization_msgs:msg/Marker.msg",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/common_interfaces/visualization_msgs:msg/MarkerArray.msg",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/common_interfaces/visualization_msgs:msg/MenuEntry.msg",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/common_interfaces/visualization_msgs:msg/MeshFile.msg",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/common_interfaces/visualization_msgs:msg/UVCoordinate.msg",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/common_interfaces/visualization_msgs:srv/GetInteractiveMarkers.srv"
+  ]
+}

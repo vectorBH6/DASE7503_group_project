@@ -1,0 +1,13 @@
+# generated from colcon_core/shell/template/command_prefix.sh.em
+. "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/ament_lint/share/ament_lint/package.sh"
+. "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/ament_package/share/ament_package/package.sh"
+. "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_core/share/ament_cmake_core/package.sh"
+. "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/ament_flake8/share/ament_flake8/package.sh"
+. "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_python/share/ament_cmake_python/package.sh"
+. "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/ament_pep257/share/ament_pep257/package.sh"
+. "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/share/ament_cmake_test/package.sh"
+. "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/share/ament_copyright/package.sh"
+. "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/ament_clang_tidy/share/ament_clang_tidy/package.sh"
+. "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/ament_lint_cmake/share/ament_lint_cmake/package.sh"
+. "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_lint_cmake/share/ament_cmake_lint_cmake/package.sh"
+. "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_copyright/share/ament_cmake_copyright/package.sh"

@@ -1,0 +1,333 @@
+{
+	"archive" : {},
+	"artifacts" : 
+	[
+		{
+			"path" : "libservice_msgs__rosidl_typesupport_c.a"
+		}
+	],
+	"backtrace" : 5,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"include",
+			"ament_execute_extensions",
+			"rosidl_generate_interfaces",
+			"install",
+			"target_link_libraries",
+			"set_target_properties",
+			"add_compile_definitions",
+			"project",
+			"target_compile_definitions",
+			"add_definitions",
+			"find_package",
+			"include_directories"
+		],
+		"files" : 
+		[
+			"/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_typesupport_c/cmake/rosidl_typesupport_c_generate_interfaces.cmake",
+			"/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_core/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake",
+			"/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake",
+			"CMakeLists.txt",
+			"/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/esp32_toolchain.cmake",
+			"/usr/share/cmake-3.28/Modules/CMakeDetermineSystem.cmake",
+			"/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_ros/share/ament_cmake_ros/cmake/ament_cmake_ros-extras.cmake",
+			"/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_ros/share/ament_cmake_ros/cmake/ament_cmake_rosConfig.cmake",
+			"/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_typesupport_microxrcedds_c/cmake/rosidl_typesupport_microxrcedds_c_generate_interfaces.cmake"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 3
+			},
+			{
+				"command" : 3,
+				"file" : 3,
+				"line" : 24,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 280,
+				"parent" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 48,
+				"parent" : 2
+			},
+			{
+				"file" : 0,
+				"parent" : 3
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 106,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 4
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 143,
+				"parent" : 4
+			},
+			{
+				"command" : 6,
+				"file" : 0,
+				"line" : 119,
+				"parent" : 4
+			},
+			{
+				"command" : 8,
+				"file" : 3,
+				"line" : 3,
+				"parent" : 0
+			},
+			{
+				"file" : 5,
+				"parent" : 9
+			},
+			{
+				"command" : 1,
+				"file" : 5,
+				"line" : 170,
+				"parent" : 10
+			},
+			{
+				"file" : 4,
+				"parent" : 11
+			},
+			{
+				"command" : 7,
+				"file" : 4,
+				"line" : 50,
+				"parent" : 12
+			},
+			{
+				"command" : 9,
+				"file" : 0,
+				"line" : 135,
+				"parent" : 4
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 48,
+				"parent" : 2
+			},
+			{
+				"file" : 8,
+				"parent" : 15
+			},
+			{
+				"command" : 11,
+				"file" : 8,
+				"line" : 15,
+				"parent" : 16
+			},
+			{
+				"file" : 7,
+				"parent" : 17
+			},
+			{
+				"command" : 1,
+				"file" : 7,
+				"line" : 41,
+				"parent" : 18
+			},
+			{
+				"file" : 6,
+				"parent" : 19
+			},
+			{
+				"command" : 10,
+				"file" : 6,
+				"line" : 25,
+				"parent" : 20
+			},
+			{
+				"command" : 12,
+				"file" : 4,
+				"line" : 52,
+				"parent" : 12
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 146,
+				"parent" : 4
+			},
+			{
+				"command" : 6,
+				"file" : 0,
+				"line" : 116,
+				"parent" : 4
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : " -fno-exceptions -fno-rtti -mlongcalls -ffunction-sections -fdata-sections -I/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/include_override -I/tmp/codex-esp-idf-v5.5.5/components/xtensa/esp32s3/include -I/tmp/codex-esp-idf-v5.5.5/components/xtensa/include -I/tmp/codex-esp-idf-v5.5.5/components/xtensa/deprecated_include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_gpio/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_pm/include -I/tmp/codex-esp-idf-v5.5.5/components/mbedtls/port/include -I/tmp/codex-esp-idf-v5.5.5/components/mbedtls/mbedtls/include -I/tmp/codex-esp-idf-v5.5.5/components/mbedtls/mbedtls/library -I/tmp/codex-esp-idf-v5.5.5/components/mbedtls/esp_crt_bundle/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_app_format/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_bootloader_format/include -I/tmp/codex-esp-idf-v5.5.5/components/app_update/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_partition/include -I/tmp/codex-esp-idf-v5.5.5/components/efuse/include -I/tmp/codex-esp-idf-v5.5.5/components/efuse/esp32s3/include -I/tmp/codex-esp-idf-v5.5.5/components/bootloader_support/include -I/tmp/codex-esp-idf-v5.5.5/components/bootloader_support/bootloader_flash/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_mm/include -I/tmp/codex-esp-idf-v5.5.5/components/spi_flash/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_system/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_common/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_rom/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/include/esp32s3 -I/tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3 -I/tmp/codex-esp-idf-v5.5.5/components/hal/platform_port/include -I/tmp/codex-esp-idf-v5.5.5/components/hal/esp32s3/include -I/tmp/codex-esp-idf-v5.5.5/components/hal/include -I/tmp/codex-esp-idf-v5.5.5/components/log/include -I/tmp/codex-esp-idf-v5.5.5/components/heap/include -I/tmp/codex-esp-idf-v5.5.5/components/heap/tlsf -I/tmp/codex-esp-idf-v5.5.5/components/soc/include -I/tmp/codex-esp-idf-v5.5.5/components/soc/esp32s3 -I/tmp/codex-esp-idf-v5.5.5/components/soc/esp32s3/include -I/tmp/codex-esp-idf-v5.5.5/components/soc/esp32s3/register -I/tmp/codex-esp-idf-v5.5.5/components/esp_security/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/include/soc -I/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/include/soc/esp32s3 -I/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/dma/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/ldo/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/debug_probe/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/mspi_timing_tuning/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/mspi_timing_tuning/tuning_scheme_impl/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/power_supply/include -I/tmp/codex-esp-idf-v5.5.5/components/freertos/config/include -I/tmp/codex-esp-idf-v5.5.5/components/freertos/config/include/freertos -I/tmp/codex-esp-idf-v5.5.5/components/freertos/config/xtensa/include -I/tmp/codex-esp-idf-v5.5.5/components/freertos/FreeRTOS-Kernel/include -I/tmp/codex-esp-idf-v5.5.5/components/freertos/FreeRTOS-Kernel/portable/xtensa/include -I/tmp/codex-esp-idf-v5.5.5/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos -I/tmp/codex-esp-idf-v5.5.5/components/freertos/esp_additions/include -I/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include -I/tmp/codex-esp-idf-v5.5.5/components/pthread/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_timer/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_gptimer/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_ringbuf/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_psram/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_psram/device/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_psram/xip_impl/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_uart/include -I/tmp/codex-esp-idf-v5.5.5/components/app_trace/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_event/include -I/tmp/codex-esp-idf-v5.5.5/components/nvs_flash/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_phy/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_phy/esp32s3/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_usb_serial_jtag/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_vfs_console/include -I/tmp/codex-esp-idf-v5.5.5/components/vfs/include -I/tmp/codex-esp-idf-v5.5.5/components/lwip/include -I/tmp/codex-esp-idf-v5.5.5/components/lwip/include/apps -I/tmp/codex-esp-idf-v5.5.5/components/lwip/include/apps/sntp -I/tmp/codex-esp-idf-v5.5.5/components/lwip/lwip/src/include -I/tmp/codex-esp-idf-v5.5.5/components/lwip/port/include -I/tmp/codex-esp-idf-v5.5.5/components/lwip/port/freertos/include/ -I/tmp/codex-esp-idf-v5.5.5/components/lwip/port/esp32xx/include -I/tmp/codex-esp-idf-v5.5.5/components/lwip/port/esp32xx/include/arch -I/tmp/codex-esp-idf-v5.5.5/components/lwip/port/esp32xx/include/sys -I/tmp/codex-esp-idf-v5.5.5/components/esp_netif/include -I/tmp/codex-esp-idf-v5.5.5/components/wpa_supplicant/include -I/tmp/codex-esp-idf-v5.5.5/components/wpa_supplicant/port/include -I/tmp/codex-esp-idf-v5.5.5/components/wpa_supplicant/esp_supplicant/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_coex/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_wifi/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_wifi/include/local -I/tmp/codex-esp-idf-v5.5.5/components/esp_wifi/wifi_apps/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_wifi/wifi_apps/nan_app/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_spi/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_gdbstub/include -I/tmp/codex-esp-idf-v5.5.5/components/unity/include -I/tmp/codex-esp-idf-v5.5.5/components/unity/unity/src -I/tmp/codex-esp-idf-v5.5.5/components/cmock/CMock/src -I/tmp/codex-esp-idf-v5.5.5/components/console//tmp/codex-esp-idf-v5.5.5/components/console -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_pcnt/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_mcpwm/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_ana_cmpr/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_i2s/include -I/tmp/codex-esp-idf-v5.5.5/components/sdmmc/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_sdmmc/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_sdspi/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_sdio/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_dac/./include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_bitscrambler/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_rmt/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_tsens/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_sdm/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_i2c/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_ledc/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_parlio/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_twai/include -I/tmp/codex-esp-idf-v5.5.5/components/driver/deprecated -I/tmp/codex-esp-idf-v5.5.5/components/driver/i2c/include -I/tmp/codex-esp-idf-v5.5.5/components/driver/touch_sensor/include -I/tmp/codex-esp-idf-v5.5.5/components/driver/twai/include -I/tmp/codex-esp-idf-v5.5.5/components/driver/touch_sensor/esp32s3/include -I/tmp/codex-esp-idf-v5.5.5/components/http_parser/. -I/tmp/codex-esp-idf-v5.5.5/components/esp-tls//tmp/codex-esp-idf-v5.5.5/components/esp-tls -I/tmp/codex-esp-idf-v5.5.5/components/esp-tls/esp-tls-crypto -I/tmp/codex-esp-idf-v5.5.5/components/esp_adc/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_adc/interface -I/tmp/codex-esp-idf-v5.5.5/components/esp_adc/esp32s3/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_adc/deprecated/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_isp/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_cam/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_cam/interface -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_cam/dvp/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_jpeg/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_ppa/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_touch_sens/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_touch_sens/hw_ver2/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_eth/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_hal_ieee802154/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_hid/include -I/tmp/codex-esp-idf-v5.5.5/components/tcp_transport/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_http_client/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_http_server/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_https_ota/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_https_server/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_lcd/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_lcd/interface -I/tmp/codex-esp-idf-v5.5.5/components/esp_lcd/rgb/include -I/tmp/codex-esp-idf-v5.5.5/components/protobuf-c/protobuf-c -I/tmp/codex-esp-idf-v5.5.5/components/protocomm/include/common -I/tmp/codex-esp-idf-v5.5.5/components/protocomm/include/security -I/tmp/codex-esp-idf-v5.5.5/components/protocomm/include/transports -I/tmp/codex-esp-idf-v5.5.5/components/protocomm/include/crypto/srp6a -I/tmp/codex-esp-idf-v5.5.5/components/protocomm/proto-c -I/tmp/codex-esp-idf-v5.5.5/components/esp_local_ctrl/include -I/tmp/codex-esp-idf-v5.5.5/components/espcoredump/include -I/tmp/codex-esp-idf-v5.5.5/components/espcoredump/include/port/xtensa -I/tmp/codex-esp-idf-v5.5.5/components/wear_levelling/include -I/tmp/codex-esp-idf-v5.5.5/components/fatfs/diskio -I/tmp/codex-esp-idf-v5.5.5/components/fatfs/src -I/tmp/codex-esp-idf-v5.5.5/components/fatfs/vfs -I/tmp/codex-esp-idf-v5.5.5/components/idf_test/include -I/tmp/codex-esp-idf-v5.5.5/components/idf_test/include/esp32s3 -I/tmp/codex-esp-idf-v5.5.5/components/ieee802154/include -I/tmp/codex-esp-idf-v5.5.5/components/json/cJSON -I/tmp/codex-esp-idf-v5.5.5/components/mqtt//tmp/codex-esp-idf-v5.5.5/components/mqtt/esp-mqtt/include -I/tmp/codex-esp-idf-v5.5.5/components/nvs_sec_provider/include -I/tmp/codex-esp-idf-v5.5.5/components/perfmon/include -I/tmp/codex-esp-idf-v5.5.5/components/rt/include -I/tmp/codex-esp-idf-v5.5.5/components/spiffs/include -I/tmp/codex-esp-idf-v5.5.5/components/touch_element/include -I/tmp/codex-esp-idf-v5.5.5/components/usb/include -I/tmp/codex-esp-idf-v5.5.5/components/wifi_provisioning/include -I/home/v123456/DASE7503_group_project/code/esp32_chassis/components/board_config/include -I/home/v123456/DASE7503_group_project/code/esp32_chassis/main/. -I/home/v123456/DASE7503_group_project/code/esp32_chassis/components/encoder/include -I/home/v123456/DASE7503_group_project/code/esp32_chassis/components/imu/include -I/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/network_interfaces -I/home/v123456/DASE7503_group_project/code/esp32_chassis/components/microros_bridge/include -I/home/v123456/DASE7503_group_project/code/esp32_chassis/components/pwm_motor/include -I/home/v123456/DASE7503_group_project/code/esp32_chassis/components/servo/include -O3 -DNDEBUG -std=gnu++17"
+				},
+				{
+					"backtrace" : 8,
+					"fragment" : "-Wall"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 13,
+					"define" : "ESP_PLATFORM"
+				},
+				{
+					"backtrace" : 13,
+					"define" : "LWIP_IPV4"
+				},
+				{
+					"backtrace" : 13,
+					"define" : "LWIP_IPV6"
+				},
+				{
+					"backtrace" : 13,
+					"define" : "PLATFORM_NAME_FREERTOS"
+				},
+				{
+					"backtrace" : 14,
+					"define" : "ROSIDL_TYPESUPPORT_STATIC_TYPESUPPORT"
+				},
+				{
+					"backtrace" : 21,
+					"define" : "ROS_PACKAGE_NAME=\"service_msgs\""
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 22,
+					"path" : "/home/v123456/DASE7503_group_project/code/esp32_chassis/build/config"
+				},
+				{
+					"backtrace" : 7,
+					"path" : "/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/service_msgs/rosidl_generator_c"
+				},
+				{
+					"backtrace" : 7,
+					"isSystem" : true,
+					"path" : "/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/builtin_interfaces"
+				},
+				{
+					"backtrace" : 7,
+					"isSystem" : true,
+					"path" : "/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c"
+				},
+				{
+					"backtrace" : 7,
+					"isSystem" : true,
+					"path" : "/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rcutils"
+				},
+				{
+					"backtrace" : 7,
+					"isSystem" : true,
+					"path" : "/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_typesupport_interface"
+				},
+				{
+					"backtrace" : 23,
+					"isSystem" : true,
+					"path" : "/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_typesupport_c"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					24
+				],
+				"standard" : "17"
+			},
+			"sourceIndexes" : 
+			[
+				0
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 7,
+			"id" : "service_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "service_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+	"install" : 
+	{
+		"destinations" : 
+		[
+			{
+				"backtrace" : 6,
+				"path" : "lib"
+			}
+		],
+		"prefix" : 
+		{
+			"path" : "/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install"
+		}
+	},
+	"name" : "service_msgs__rosidl_typesupport_c",
+	"nameOnDisk" : "libservice_msgs__rosidl_typesupport_c.a",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				1
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/service_msgs/rosidl_typesupport_c/service_msgs/msg/service_event_info__type_support.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/service_msgs/rosidl_typesupport_c/service_msgs/msg/service_event_info__type_support.cpp.rule",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "STATIC_LIBRARY"
+}

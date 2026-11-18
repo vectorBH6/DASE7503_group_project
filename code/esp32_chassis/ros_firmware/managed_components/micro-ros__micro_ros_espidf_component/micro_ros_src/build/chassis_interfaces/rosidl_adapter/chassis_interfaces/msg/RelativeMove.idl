@@ -1,0 +1,28 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from chassis_interfaces/msg/RelativeMove.msg
+// generated code does not contain a copyright notice
+
+
+module chassis_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "One non-blocking relative pose command in the chassis frame at start." "\n"
+      "Positive X forward, positive Y left, positive yaw counter-clockwise." "\n"
+      "The sender must use nonzero, increasing request_id values after each ESP boot.")
+    struct RelativeMove {
+      uint32 request_id;
+
+      float dx_m;
+
+      float dy_m;
+
+      float dyaw_rad;
+
+      float max_linear_speed_mps;
+
+      float max_angular_speed_rad_s;
+
+      uint32 timeout_ms;
+    };
+  };
+};

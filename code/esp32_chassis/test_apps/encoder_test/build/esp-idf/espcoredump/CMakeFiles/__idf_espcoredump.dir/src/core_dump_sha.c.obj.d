@@ -1,0 +1,3 @@
+esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/core_dump_sha.c.obj: \
+ /tmp/codex-esp-idf-v5.5.5/components/espcoredump/src/core_dump_sha.c \
+ /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/encoder_test/build/config/sdkconfig.h

@@ -1,0 +1,14 @@
+Command: make -j 10 all
+/home/v123456/DASE7503_group_project/code/esp32_chassis/components/chassis_control/chassis_control.c:172:13: warning: 'pid_reset' defined but not used [-Wunused-function]
+  172 | static void pid_reset(void)
+      |             ^~~~~~~~~
+/home/v123456/DASE7503_group_project/code/esp32_chassis/components/chassis_control/chassis_control.c:49:14: warning: 's_command_wheel' defined but not used [-Wunused-variable]
+   49 | static float s_command_wheel[CHASSIS_WHEEL_COUNT];
+      |              ^~~~~~~~~~~~~~~
+/home/v123456/DASE7503_group_project/code/esp32_chassis/components/chassis_control/chassis_control.c:27:27: error: 's_encoder_ids' defined but not used [-Werror=unused-const-variable=]
+   27 | static const encoder_id_t s_encoder_ids[CHASSIS_WHEEL_COUNT] = {
+      |                           ^~~~~~~~~~~~~
+cc1: some warnings being treated as errors
+make[2]: *** [esp-idf/chassis_control/CMakeFiles/__idf_chassis_control.dir/build.make:76: esp-idf/chassis_control/CMakeFiles/__idf_chassis_control.dir/chassis_control.c.obj] Error 1
+make[1]: *** [CMakeFiles/Makefile2:3176: esp-idf/chassis_control/CMakeFiles/__idf_chassis_control.dir/all] Error 2
+make: *** [Makefile:136: all] Error 2

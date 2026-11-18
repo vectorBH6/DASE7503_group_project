@@ -1,0 +1,74 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/home/v123456/.espressif/python_env/idf5.5_py3.12_env/bin/python -DESP_PLATFORM=1 -DIDF_TARGET=esp32s3 -DCCACHE_ENABLE=0 /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware
+-- Existing sdkconfig '/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/sdkconfig' renamed to '/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/sdkconfig.old'.
+-- Found Git: /usr/bin/git (found version "2.43.0") 
+-- Component directory /home/v123456/esp/esp-idf-v5.5.5/components/esp_blockdev does not contain a CMakeLists.txt file. No component will be added
+-- Minimal build - OFF
+-- The C compiler identification is GNU 14.2.0
+-- The CXX compiler identification is GNU 14.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /home/v123456/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/xtensa-esp32s3-elf-gcc
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /home/v123456/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/xtensa-esp32s3-elf-gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /home/v123456/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/xtensa-esp32s3-elf-g++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- git rev-parse returned 'fatal: 不是 git 仓库（或者任何父目录）：.git'
+-- Could not use 'git describe' to determine PROJECT_VER.
+-- Building ESP-IDF components for target esp32s3
+NOTICE: Skipping optional dependency: espressif/esp_hosted
+NOTICE: Skipping optional dependency: espressif/esp_wifi_remote
+NOTICE: Processing 2 dependencies:
+NOTICE: [1/2] micro-ros/micro_ros_espidf_component (24.0.0)
+NOTICE: [2/2] idf (5.5.5)
+-- ESP-TEE is currently supported only on the esp32c6;esp32h2;esp32c5 SoCs
+NOTICE: Skipping optional dependency: espressif/esp_hosted
+NOTICE: Skipping optional dependency: espressif/esp_wifi_remote
+-- Project sdkconfig file /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/sdkconfig
+Loading defaults file /home/v123456/DASE7503_group_project/code/esp32_chassis/sdkconfig.defaults...
+Loading defaults file /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/sdkconfig.defaults...
+-- Compiler supported targets: xtensa-esp-elf
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Found Python3: /home/v123456/.espressif/python_env/idf5.5_py3.12_env/bin/python (found version "3.12.3") found components: Interpreter 
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Performing Test C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS
+-- Performing Test C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS - Success
+-- USING O3
+-- App "esp32_chassis_ros" version: 1
+-- Adding linker script /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/build/esp-idf/esp_system/ld/memory.ld
+-- Adding linker script /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/build/esp-idf/esp_system/ld/sections.ld.in
+-- Adding linker script /home/v123456/esp/esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.ld
+-- Adding linker script /home/v123456/esp/esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.api.ld
+-- Adding linker script /home/v123456/esp/esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.bt_funcs.ld
+-- Adding linker script /home/v123456/esp/esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.libgcc.ld
+-- Adding linker script /home/v123456/esp/esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.wdt.ld
+-- Adding linker script /home/v123456/esp/esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.version.ld
+-- Adding linker script /home/v123456/esp/esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_master.ld
+-- Adding linker script /home/v123456/esp/esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_50.ld
+-- Adding linker script /home/v123456/esp/esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_smp.ld
+-- Adding linker script /home/v123456/esp/esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_dtm.ld
+-- Adding linker script /home/v123456/esp/esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_test.ld
+-- Adding linker script /home/v123456/esp/esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_scan.ld
+-- Adding linker script /home/v123456/esp/esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.libc.ld
+-- Adding linker script /home/v123456/esp/esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.newlib.ld
+-- Adding linker script /home/v123456/esp/esp-idf-v5.5.5/components/soc/esp32s3/ld/esp32s3.peripherals.ld
+-- Using Micro XRCE-DDS middleware
+make: 对“all”无需做任何事。
+-- Components: app_trace app_update board_config bootloader bootloader_support bt chassis_control cmock console cxx driver efuse encoder esp-tls esp_adc esp_app_format esp_bootloader_format esp_coex esp_common esp_driver_ana_cmpr esp_driver_bitscrambler esp_driver_cam esp_driver_dac esp_driver_gpio esp_driver_gptimer esp_driver_i2c esp_driver_i2s esp_driver_isp esp_driver_jpeg esp_driver_ledc esp_driver_mcpwm esp_driver_parlio esp_driver_pcnt esp_driver_ppa esp_driver_rmt esp_driver_sdio esp_driver_sdm esp_driver_sdmmc esp_driver_sdspi esp_driver_spi esp_driver_touch_sens esp_driver_tsens esp_driver_twai esp_driver_uart esp_driver_usb_serial_jtag esp_eth esp_event esp_gdbstub esp_hal_ieee802154 esp_hid esp_http_client esp_http_server esp_https_ota esp_https_server esp_hw_support esp_lcd esp_local_ctrl esp_mm esp_netif esp_netif_stack esp_partition esp_phy esp_pm esp_psram esp_ringbuf esp_rom esp_security esp_system esp_timer esp_vfs_console esp_wifi espcoredump esptool_py fatfs freertos hal heap http_parser idf_test ieee802154 json log lwip main mbedtls micro-ros__micro_ros_espidf_component microros_bridge mqtt newlib nvs_flash nvs_sec_provider openthread partition_table perfmon protobuf-c protocomm pthread pwm_motor rt sdmmc servo soc spi_flash spiffs tcp_transport touch_element ulp unity usb vfs wear_levelling wifi_provisioning wpa_supplicant xtensa
+-- Component paths: /home/v123456/esp/esp-idf-v5.5.5/components/app_trace /home/v123456/esp/esp-idf-v5.5.5/components/app_update /home/v123456/DASE7503_group_project/code/esp32_chassis/components/board_config /home/v123456/esp/esp-idf-v5.5.5/components/bootloader /home/v123456/esp/esp-idf-v5.5.5/components/bootloader_support /home/v123456/esp/esp-idf-v5.5.5/components/bt /home/v123456/DASE7503_group_project/code/esp32_chassis/components/chassis_control /home/v123456/esp/esp-idf-v5.5.5/components/cmock /home/v123456/esp/esp-idf-v5.5.5/components/console /home/v123456/esp/esp-idf-v5.5.5/components/cxx /home/v123456/esp/esp-idf-v5.5.5/components/driver /home/v123456/esp/esp-idf-v5.5.5/components/efuse /home/v123456/DASE7503_group_project/code/esp32_chassis/components/encoder /home/v123456/esp/esp-idf-v5.5.5/components/esp-tls /home/v123456/esp/esp-idf-v5.5.5/components/esp_adc /home/v123456/esp/esp-idf-v5.5.5/components/esp_app_format /home/v123456/esp/esp-idf-v5.5.5/components/esp_bootloader_format /home/v123456/esp/esp-idf-v5.5.5/components/esp_coex /home/v123456/esp/esp-idf-v5.5.5/components/esp_common /home/v123456/esp/esp-idf-v5.5.5/components/esp_driver_ana_cmpr /home/v123456/esp/esp-idf-v5.5.5/components/esp_driver_bitscrambler /home/v123456/esp/esp-idf-v5.5.5/components/esp_driver_cam /home/v123456/esp/esp-idf-v5.5.5/components/esp_driver_dac /home/v123456/esp/esp-idf-v5.5.5/components/esp_driver_gpio /home/v123456/esp/esp-idf-v5.5.5/components/esp_driver_gptimer /home/v123456/esp/esp-idf-v5.5.5/components/esp_driver_i2c /home/v123456/esp/esp-idf-v5.5.5/components/esp_driver_i2s /home/v123456/esp/esp-idf-v5.5.5/components/esp_driver_isp /home/v123456/esp/esp-idf-v5.5.5/components/esp_driver_jpeg /home/v123456/esp/esp-idf-v5.5.5/components/esp_driver_ledc /home/v123456/esp/esp-idf-v5.5.5/components/esp_driver_mcpwm /home/v123456/esp/esp-idf-v5.5.5/components/esp_driver_parlio /home/v123456/esp/esp-idf-v5.5.5/components/esp_driver_pcnt /home/v123456/esp/esp-idf-v5.5.5/components/esp_driver_ppa /home/v123456/esp/esp-idf-v5.5.5/components/esp_driver_rmt /home/v123456/esp/esp-idf-v5.5.5/components/esp_driver_sdio /home/v123456/esp/esp-idf-v5.5.5/components/esp_driver_sdm /home/v123456/esp/esp-idf-v5.5.5/components/esp_driver_sdmmc /home/v123456/esp/esp-idf-v5.5.5/components/esp_driver_sdspi /home/v123456/esp/esp-idf-v5.5.5/components/esp_driver_spi /home/v123456/esp/esp-idf-v5.5.5/components/esp_driver_touch_sens /home/v123456/esp/esp-idf-v5.5.5/components/esp_driver_tsens /home/v123456/esp/esp-idf-v5.5.5/components/esp_driver_twai /home/v123456/esp/esp-idf-v5.5.5/components/esp_driver_uart /home/v123456/esp/esp-idf-v5.5.5/components/esp_driver_usb_serial_jtag /home/v123456/esp/esp-idf-v5.5.5/components/esp_eth /home/v123456/esp/esp-idf-v5.5.5/components/esp_event /home/v123456/esp/esp-idf-v5.5.5/components/esp_gdbstub /home/v123456/esp/esp-idf-v5.5.5/components/esp_hal_ieee802154 /home/v123456/esp/esp-idf-v5.5.5/components/esp_hid /home/v123456/esp/esp-idf-v5.5.5/components/esp_http_client /home/v123456/esp/esp-idf-v5.5.5/components/esp_http_server /home/v123456/esp/esp-idf-v5.5.5/components/esp_https_ota /home/v123456/esp/esp-idf-v5.5.5/components/esp_https_server /home/v123456/esp/esp-idf-v5.5.5/components/esp_hw_support /home/v123456/esp/esp-idf-v5.5.5/components/esp_lcd /home/v123456/esp/esp-idf-v5.5.5/components/esp_local_ctrl /home/v123456/esp/esp-idf-v5.5.5/components/esp_mm /home/v123456/esp/esp-idf-v5.5.5/components/esp_netif /home/v123456/esp/esp-idf-v5.5.5/components/esp_netif_stack /home/v123456/esp/esp-idf-v5.5.5/components/esp_partition /home/v123456/esp/esp-idf-v5.5.5/components/esp_phy /home/v123456/esp/esp-idf-v5.5.5/components/esp_pm /home/v123456/esp/esp-idf-v5.5.5/components/esp_psram /home/v123456/esp/esp-idf-v5.5.5/components/esp_ringbuf /home/v123456/esp/esp-idf-v5.5.5/components/esp_rom /home/v123456/esp/esp-idf-v5.5.5/components/esp_security /home/v123456/esp/esp-idf-v5.5.5/components/esp_system /home/v123456/esp/esp-idf-v5.5.5/components/esp_timer /home/v123456/esp/esp-idf-v5.5.5/components/esp_vfs_console /home/v123456/esp/esp-idf-v5.5.5/components/esp_wifi /home/v123456/esp/esp-idf-v5.5.5/components/espcoredump /home/v123456/esp/esp-idf-v5.5.5/components/esptool_py /home/v123456/esp/esp-idf-v5.5.5/components/fatfs /home/v123456/esp/esp-idf-v5.5.5/components/freertos /home/v123456/esp/esp-idf-v5.5.5/components/hal /home/v123456/esp/esp-idf-v5.5.5/components/heap /home/v123456/esp/esp-idf-v5.5.5/components/http_parser /home/v123456/esp/esp-idf-v5.5.5/components/idf_test /home/v123456/esp/esp-idf-v5.5.5/components/ieee802154 /home/v123456/esp/esp-idf-v5.5.5/components/json /home/v123456/esp/esp-idf-v5.5.5/components/log /home/v123456/esp/esp-idf-v5.5.5/components/lwip /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/main /home/v123456/esp/esp-idf-v5.5.5/components/mbedtls /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component /home/v123456/DASE7503_group_project/code/esp32_chassis/components/microros_bridge /home/v123456/esp/esp-idf-v5.5.5/components/mqtt /home/v123456/esp/esp-idf-v5.5.5/components/newlib /home/v123456/esp/esp-idf-v5.5.5/components/nvs_flash /home/v123456/esp/esp-idf-v5.5.5/components/nvs_sec_provider /home/v123456/esp/esp-idf-v5.5.5/components/openthread /home/v123456/esp/esp-idf-v5.5.5/components/partition_table /home/v123456/esp/esp-idf-v5.5.5/components/perfmon /home/v123456/esp/esp-idf-v5.5.5/components/protobuf-c /home/v123456/esp/esp-idf-v5.5.5/components/protocomm /home/v123456/esp/esp-idf-v5.5.5/components/pthread /home/v123456/DASE7503_group_project/code/esp32_chassis/components/pwm_motor /home/v123456/esp/esp-idf-v5.5.5/components/rt /home/v123456/esp/esp-idf-v5.5.5/components/sdmmc /home/v123456/DASE7503_group_project/code/esp32_chassis/components/servo /home/v123456/esp/esp-idf-v5.5.5/components/soc /home/v123456/esp/esp-idf-v5.5.5/components/spi_flash /home/v123456/esp/esp-idf-v5.5.5/components/spiffs /home/v123456/esp/esp-idf-v5.5.5/components/tcp_transport /home/v123456/esp/esp-idf-v5.5.5/components/touch_element /home/v123456/esp/esp-idf-v5.5.5/components/ulp /home/v123456/esp/esp-idf-v5.5.5/components/unity /home/v123456/esp/esp-idf-v5.5.5/components/usb /home/v123456/esp/esp-idf-v5.5.5/components/vfs /home/v123456/esp/esp-idf-v5.5.5/components/wear_levelling /home/v123456/esp/esp-idf-v5.5.5/components/wifi_provisioning /home/v123456/esp/esp-idf-v5.5.5/components/wpa_supplicant /home/v123456/esp/esp-idf-v5.5.5/components/xtensa
+-- Configuring done (4.2s)
+-- Generating done (0.3s)
+-- Build files have been written to: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/build

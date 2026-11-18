@@ -1,0 +1,26 @@
+{
+  "package_name": "rcl_interfaces",
+  "non_idl_tuples": [
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcl_interfaces/rcl_interfaces:msg/FloatingPointRange.msg",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcl_interfaces/rcl_interfaces:msg/IntegerRange.msg",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcl_interfaces/rcl_interfaces:msg/ListParametersResult.msg",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcl_interfaces/rcl_interfaces:msg/Log.msg",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcl_interfaces/rcl_interfaces:msg/ParameterDescriptor.msg",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcl_interfaces/rcl_interfaces:msg/ParameterEventDescriptors.msg",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcl_interfaces/rcl_interfaces:msg/ParameterEvent.msg",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcl_interfaces/rcl_interfaces:msg/Parameter.msg",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcl_interfaces/rcl_interfaces:msg/ParameterType.msg",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcl_interfaces/rcl_interfaces:msg/ParameterValue.msg",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcl_interfaces/rcl_interfaces:msg/SetParametersResult.msg",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcl_interfaces/rcl_interfaces:msg/LoggerLevel.msg",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcl_interfaces/rcl_interfaces:msg/SetLoggerLevelsResult.msg",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcl_interfaces/rcl_interfaces:srv/DescribeParameters.srv",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcl_interfaces/rcl_interfaces:srv/GetParameters.srv",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcl_interfaces/rcl_interfaces:srv/GetParameterTypes.srv",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcl_interfaces/rcl_interfaces:srv/ListParameters.srv",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcl_interfaces/rcl_interfaces:srv/SetParametersAtomically.srv",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcl_interfaces/rcl_interfaces:srv/SetParameters.srv",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcl_interfaces/rcl_interfaces:srv/GetLoggerLevels.srv",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rcl_interfaces/rcl_interfaces:srv/SetLoggerLevels.srv"
+  ]
+}

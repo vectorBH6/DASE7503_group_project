@@ -1,0 +1,100 @@
+Not searching for unused variables given on the command line.
+-- The C compiler identification is GNU 14.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/xtensa-esp32s3-elf-gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Found ament_cmake_ros: 0.12.2 (/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_ros/share/ament_cmake_ros/cmake)
+-- Found Python3: /tmp/codex-espressif-tools/python_env/idf5.5_py3.12_env/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Found rcutils: 6.7.6 (/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rcutils/cmake)
+-- Found rosidl_typesupport_interface: 4.6.9 (/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_typesupport_interface/cmake)
+-- Configuring done (0.6s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/rosidl_runtime_c
+gmake[1]: Entering directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/rosidl_runtime_c'
+gmake[2]: Entering directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/rosidl_runtime_c'
+gmake[3]: Entering directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/rosidl_runtime_c'
+gmake[3]: Leaving directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/rosidl_runtime_c'
+gmake[3]: Entering directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/rosidl_runtime_c'
+[  4%] Building C object CMakeFiles/rosidl_runtime_c.dir/src/message_type_support.c.obj
+[  9%] Building C object CMakeFiles/rosidl_runtime_c.dir/src/primitives_sequence_functions.c.obj
+[ 14%] Building C object CMakeFiles/rosidl_runtime_c.dir/src/sequence_bound.c.obj
+[ 19%] Building C object CMakeFiles/rosidl_runtime_c.dir/src/string_functions.c.obj
+[ 23%] Building C object CMakeFiles/rosidl_runtime_c.dir/src/type_description_utils.c.obj
+[ 28%] Building C object CMakeFiles/rosidl_runtime_c.dir/src/type_description/field__description.c.obj
+[ 33%] Building C object CMakeFiles/rosidl_runtime_c.dir/src/service_type_support.c.obj
+[ 38%] Building C object CMakeFiles/rosidl_runtime_c.dir/src/type_hash.c.obj
+[ 42%] Building C object CMakeFiles/rosidl_runtime_c.dir/src/u16string_functions.c.obj
+[ 52%] Building C object CMakeFiles/rosidl_runtime_c.dir/src/type_description/field_type__description.c.obj
+[ 52%] Building C object CMakeFiles/rosidl_runtime_c.dir/src/type_description/field__functions.c.obj
+[ 57%] Building C object CMakeFiles/rosidl_runtime_c.dir/src/type_description/field_type__functions.c.obj
+[ 61%] Building C object CMakeFiles/rosidl_runtime_c.dir/src/type_description/individual_type_description__description.c.obj
+[ 66%] Building C object CMakeFiles/rosidl_runtime_c.dir/src/type_description/individual_type_description__functions.c.obj
+[ 71%] Building C object CMakeFiles/rosidl_runtime_c.dir/src/type_description/key_value__description.c.obj
+[ 76%] Building C object CMakeFiles/rosidl_runtime_c.dir/src/type_description/key_value__functions.c.obj
+[ 80%] Building C object CMakeFiles/rosidl_runtime_c.dir/src/type_description/type_source__description.c.obj
+[ 85%] Building C object CMakeFiles/rosidl_runtime_c.dir/src/type_description/type_description__description.c.obj
+[ 90%] Building C object CMakeFiles/rosidl_runtime_c.dir/src/type_description/type_source__functions.c.obj
+[ 95%] Building C object CMakeFiles/rosidl_runtime_c.dir/src/type_description/type_description__functions.c.obj
+[100%] Linking C static library librosidl_runtime_c.a
+gmake[3]: Leaving directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/rosidl_runtime_c'
+[100%] Built target rosidl_runtime_c
+gmake[2]: Leaving directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/rosidl_runtime_c'
+gmake[1]: Leaving directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/rosidl_runtime_c'
+-- Install configuration: "Release"
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_runtime_c/environment/library_path.sh
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_runtime_c/environment/library_path.dsv
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/ament_index/resource_index/rosidl_runtime_packages/rosidl_runtime_c
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c/string_bound.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c/string_functions.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c/type_description_utils.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c/type_hash.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c/primitives_sequence_functions.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c/u16string_functions.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c/message_type_support_struct.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c/u16string.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c/primitives_sequence.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c/service_type_support_struct.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c/sequence_bound.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c/string.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c/type_description
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c/type_description/key_value__functions.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c/type_description/type_source__functions.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c/type_description/type_description__struct.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c/type_description/individual_type_description__functions.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c/type_description/field_type__functions.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c/type_description/key_value__struct.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c/type_description/type_source__struct.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c/type_description/field__struct.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c/type_description/field__functions.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c/type_description/field_type__struct.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c/type_description/type_description__functions.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c/type_description/individual_type_description__struct.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c/message_initialization.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c/action_type_support_struct.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rosidl_runtime_c/rosidl_runtime_c/visibility_control.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/lib/librosidl_runtime_c.a
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/ament_index/resource_index/package_run_dependencies/rosidl_runtime_c
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/ament_index/resource_index/parent_prefix_path/rosidl_runtime_c
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_runtime_c/environment/ament_prefix_path.sh
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_runtime_c/environment/ament_prefix_path.dsv
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_runtime_c/environment/path.sh
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_runtime_c/environment/path.dsv
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_runtime_c/local_setup.bash
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_runtime_c/local_setup.sh
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_runtime_c/local_setup.zsh
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_runtime_c/local_setup.dsv
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_runtime_c/package.dsv
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/ament_index/resource_index/packages/rosidl_runtime_c
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_runtime_c/cmake/rosidl_runtime_cExport.cmake
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_runtime_c/cmake/rosidl_runtime_cExport-release.cmake
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_runtime_c/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_runtime_c/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_runtime_c/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_runtime_c/cmake/ament_cmake_export_targets-extras.cmake
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_runtime_c/cmake/rosidl_runtime_cConfig.cmake
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_runtime_c/cmake/rosidl_runtime_cConfig-version.cmake
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_runtime_c/package.xml

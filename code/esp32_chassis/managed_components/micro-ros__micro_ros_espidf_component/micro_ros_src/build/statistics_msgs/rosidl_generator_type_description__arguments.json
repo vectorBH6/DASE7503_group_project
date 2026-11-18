@@ -1,0 +1,12 @@
+{
+  "package_name": "statistics_msgs",
+  "output_dir": "/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/statistics_msgs/rosidl_generator_type_description/statistics_msgs",
+  "idl_tuples": [
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/statistics_msgs/rosidl_adapter/statistics_msgs:msg/MetricsMessage.idl",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/statistics_msgs/rosidl_adapter/statistics_msgs:msg/StatisticDataPoint.idl",
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/statistics_msgs/rosidl_adapter/statistics_msgs:msg/StatisticDataType.idl"
+  ],
+  "include_paths": [
+    "builtin_interfaces:/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/builtin_interfaces"
+  ]
+}

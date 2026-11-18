@@ -1,0 +1,66 @@
+Command: cmake -G Unix Makefiles -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/tmp/codex-espressif-tools/python_env/idf5.5_py3.12_env/bin/python -DESP_PLATFORM=1 -DIDF_TARGET=esp32s3 -DCCACHE_ENABLE=0 /home/v123456/DASE7503_group_project/code/esp32_chassis
+-- Existing sdkconfig '/home/v123456/DASE7503_group_project/code/esp32_chassis/sdkconfig' renamed to '/home/v123456/DASE7503_group_project/code/esp32_chassis/sdkconfig.old'.
+-- Found Git: /usr/bin/git (found version "2.43.0") 
+-- Component directory /tmp/codex-esp-idf-v5.5.5/components/esp_blockdev does not contain a CMakeLists.txt file. No component will be added
+-- Component directory /home/v123456/DASE7503_group_project/code/esp32_chassis/components/battery_monitor does not contain a CMakeLists.txt file. No component will be added
+-- Component directory /home/v123456/DASE7503_group_project/code/esp32_chassis/components/safety does not contain a CMakeLists.txt file. No component will be added
+-- Minimal build - OFF
+-- The C compiler identification is GNU 14.2.0
+-- The CXX compiler identification is GNU 14.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/xtensa-esp32s3-elf-gcc
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/xtensa-esp32s3-elf-gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/xtensa-esp32s3-elf-g++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- git rev-parse returned 'fatal: not a git repository (or any of the parent directories): .git'
+-- Could not use 'git describe' to determine PROJECT_VER.
+-- Building ESP-IDF components for target esp32s3
+-- ESP-TEE is currently supported only on the esp32c6;esp32h2;esp32c5 SoCs
+-- Project sdkconfig file /home/v123456/DASE7503_group_project/code/esp32_chassis/sdkconfig
+Loading defaults file /home/v123456/DASE7503_group_project/code/esp32_chassis/sdkconfig.defaults...
+-- Compiler supported targets: xtensa-esp-elf
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Found Python3: /tmp/codex-espressif-tools/python_env/idf5.5_py3.12_env/bin/python (found version "3.12.3") found components: Interpreter 
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Performing Test C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS
+-- Performing Test C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS - Success
+-- USING O3
+-- App "esp32_chassis" version: 1
+-- Adding linker script /home/v123456/DASE7503_group_project/code/esp32_chassis/build/esp-idf/esp_system/ld/memory.ld
+-- Adding linker script /home/v123456/DASE7503_group_project/code/esp32_chassis/build/esp-idf/esp_system/ld/sections.ld.in
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.ld
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.api.ld
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.bt_funcs.ld
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.libgcc.ld
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.wdt.ld
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.version.ld
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_master.ld
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_50.ld
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_smp.ld
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_dtm.ld
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_test.ld
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_scan.ld
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.libc.ld
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.newlib.ld
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/soc/esp32s3/ld/esp32s3.peripherals.ld
+-- Components: app_update board_config bootloader bootloader_support chassis_control cxx efuse encoder esp_app_format esp_bootloader_format esp_common esp_driver_gpio esp_driver_ledc esp_driver_pcnt esp_hw_support esp_mm esp_partition esp_pm esp_psram esp_rom esp_security esp_system esp_timer esptool_py freertos hal heap log main mbedtls newlib partition_table pthread pwm_motor soc spi_flash xtensa
+-- Component paths: /tmp/codex-esp-idf-v5.5.5/components/app_update /home/v123456/DASE7503_group_project/code/esp32_chassis/components/board_config /tmp/codex-esp-idf-v5.5.5/components/bootloader /tmp/codex-esp-idf-v5.5.5/components/bootloader_support /home/v123456/DASE7503_group_project/code/esp32_chassis/components/chassis_control /tmp/codex-esp-idf-v5.5.5/components/cxx /tmp/codex-esp-idf-v5.5.5/components/efuse /home/v123456/DASE7503_group_project/code/esp32_chassis/components/encoder /tmp/codex-esp-idf-v5.5.5/components/esp_app_format /tmp/codex-esp-idf-v5.5.5/components/esp_bootloader_format /tmp/codex-esp-idf-v5.5.5/components/esp_common /tmp/codex-esp-idf-v5.5.5/components/esp_driver_gpio /tmp/codex-esp-idf-v5.5.5/components/esp_driver_ledc /tmp/codex-esp-idf-v5.5.5/components/esp_driver_pcnt /tmp/codex-esp-idf-v5.5.5/components/esp_hw_support /tmp/codex-esp-idf-v5.5.5/components/esp_mm /tmp/codex-esp-idf-v5.5.5/components/esp_partition /tmp/codex-esp-idf-v5.5.5/components/esp_pm /tmp/codex-esp-idf-v5.5.5/components/esp_psram /tmp/codex-esp-idf-v5.5.5/components/esp_rom /tmp/codex-esp-idf-v5.5.5/components/esp_security /tmp/codex-esp-idf-v5.5.5/components/esp_system /tmp/codex-esp-idf-v5.5.5/components/esp_timer /tmp/codex-esp-idf-v5.5.5/components/esptool_py /tmp/codex-esp-idf-v5.5.5/components/freertos /tmp/codex-esp-idf-v5.5.5/components/hal /tmp/codex-esp-idf-v5.5.5/components/heap /tmp/codex-esp-idf-v5.5.5/components/log /home/v123456/DASE7503_group_project/code/esp32_chassis/main /tmp/codex-esp-idf-v5.5.5/components/mbedtls /tmp/codex-esp-idf-v5.5.5/components/newlib /tmp/codex-esp-idf-v5.5.5/components/partition_table /tmp/codex-esp-idf-v5.5.5/components/pthread /home/v123456/DASE7503_group_project/code/esp32_chassis/components/pwm_motor /tmp/codex-esp-idf-v5.5.5/components/soc /tmp/codex-esp-idf-v5.5.5/components/spi_flash /tmp/codex-esp-idf-v5.5.5/components/xtensa
+-- Configuring done (2.2s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/v123456/DASE7503_group_project/code/esp32_chassis/build

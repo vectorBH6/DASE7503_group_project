@@ -1,0 +1,132 @@
+[0.382s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--base-paths', '../esp32_chassis/ros_firmware/extra_ros_packages', '--packages-select', 'chassis_interfaces', '--cmake-clean-cache']
+[0.382s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['../esp32_chassis/ros_firmware/extra_ros_packages'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['chassis_interfaces'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=True, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x75f9f8194b90>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x75f9f8194470>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x75f9f8194470>>, mixin_verb=('build',))
+[0.473s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.473s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.473s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.473s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.473s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.473s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/extra_ros_packages'
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(../esp32_chassis/ros_firmware/extra_ros_packages) by extensions ['ignore', 'ignore_ament_install']
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(../esp32_chassis/ros_firmware/extra_ros_packages) by extension 'ignore'
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(../esp32_chassis/ros_firmware/extra_ros_packages) by extension 'ignore_ament_install'
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(../esp32_chassis/ros_firmware/extra_ros_packages) by extensions ['colcon_pkg']
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(../esp32_chassis/ros_firmware/extra_ros_packages) by extension 'colcon_pkg'
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(../esp32_chassis/ros_firmware/extra_ros_packages) by extensions ['colcon_meta']
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(../esp32_chassis/ros_firmware/extra_ros_packages) by extension 'colcon_meta'
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(../esp32_chassis/ros_firmware/extra_ros_packages) by extensions ['ros']
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(../esp32_chassis/ros_firmware/extra_ros_packages) by extension 'ros'
+[0.510s] Level 1:colcon.colcon_core.package_identification:_identify(../esp32_chassis/ros_firmware/extra_ros_packages) by extensions ['cmake', 'python']
+[0.510s] Level 1:colcon.colcon_core.package_identification:_identify(../esp32_chassis/ros_firmware/extra_ros_packages) by extension 'cmake'
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(../esp32_chassis/ros_firmware/extra_ros_packages) by extension 'python'
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(../esp32_chassis/ros_firmware/extra_ros_packages) by extensions ['python_setup_py']
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(../esp32_chassis/ros_firmware/extra_ros_packages) by extension 'python_setup_py'
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(../esp32_chassis/ros_firmware/extra_ros_packages/chassis_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(../esp32_chassis/ros_firmware/extra_ros_packages/chassis_interfaces) by extension 'ignore'
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(../esp32_chassis/ros_firmware/extra_ros_packages/chassis_interfaces) by extension 'ignore_ament_install'
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(../esp32_chassis/ros_firmware/extra_ros_packages/chassis_interfaces) by extensions ['colcon_pkg']
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(../esp32_chassis/ros_firmware/extra_ros_packages/chassis_interfaces) by extension 'colcon_pkg'
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(../esp32_chassis/ros_firmware/extra_ros_packages/chassis_interfaces) by extensions ['colcon_meta']
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(../esp32_chassis/ros_firmware/extra_ros_packages/chassis_interfaces) by extension 'colcon_meta'
+[0.512s] Level 1:colcon.colcon_core.package_identification:_identify(../esp32_chassis/ros_firmware/extra_ros_packages/chassis_interfaces) by extensions ['ros']
+[0.512s] Level 1:colcon.colcon_core.package_identification:_identify(../esp32_chassis/ros_firmware/extra_ros_packages/chassis_interfaces) by extension 'ros'
+[0.515s] DEBUG:colcon.colcon_core.package_identification:Package '../esp32_chassis/ros_firmware/extra_ros_packages/chassis_interfaces' with type 'ros.ament_cmake' and name 'chassis_interfaces'
+[0.515s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.541s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.541s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.548s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 4 installed packages in /home/v123456/DASE7503_group_project/code/microros_ws/install
+[0.549s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 3 installed packages in /home/v123456/ros2_ws/install
+[0.552s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 339 installed packages in /opt/ros/jazzy
+[0.553s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.619s] Level 5:colcon.colcon_core.verb:set package 'chassis_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.619s] Level 5:colcon.colcon_core.verb:set package 'chassis_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.619s] Level 5:colcon.colcon_core.verb:set package 'chassis_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.619s] Level 5:colcon.colcon_core.verb:set package 'chassis_interfaces' build argument 'cmake_clean_cache' from command line to 'True'
+[0.619s] Level 5:colcon.colcon_core.verb:set package 'chassis_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.619s] Level 5:colcon.colcon_core.verb:set package 'chassis_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.619s] Level 5:colcon.colcon_core.verb:set package 'chassis_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.619s] Level 5:colcon.colcon_core.verb:set package 'chassis_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.619s] Level 5:colcon.colcon_core.verb:set package 'chassis_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.619s] DEBUG:colcon.colcon_core.verb:Building package 'chassis_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': True, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces', 'merge_install': False, 'path': '/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/extra_ros_packages/chassis_interfaces', 'symlink_install': False, 'test_result_base': None}
+[0.620s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.621s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.621s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/extra_ros_packages/chassis_interfaces' with build type 'ament_cmake'
+[0.622s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/extra_ros_packages/chassis_interfaces'
+[0.627s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.627s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.627s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.646s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/v123456/ros2_ws/install/turtle_publisher_py:/home/v123456/ros2_ws/install/py_pubsub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/extra_ros_packages/chassis_interfaces -DCMAKE_INSTALL_PREFIX=/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces
+[7.215s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/v123456/ros2_ws/install/turtle_publisher_py:/home/v123456/ros2_ws/install/py_pubsub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/extra_ros_packages/chassis_interfaces -DCMAKE_INSTALL_PREFIX=/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces
+[7.217s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/v123456/ros2_ws/install/turtle_publisher_py:/home/v123456/ros2_ws/install/py_pubsub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces -- -j8 -l8
+[8.505s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/v123456/ros2_ws/install/turtle_publisher_py:/home/v123456/ros2_ws/install/py_pubsub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces -- -j8 -l8
+[8.554s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/v123456/ros2_ws/install/turtle_publisher_py:/home/v123456/ros2_ws/install/py_pubsub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces
+[8.826s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(chassis_interfaces)
+[8.827s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/v123456/ros2_ws/install/turtle_publisher_py:/home/v123456/ros2_ws/install/py_pubsub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces
+[8.841s] Level 1:colcon.colcon_core.environment:checking '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces' for CMake module files
+[8.842s] Level 1:colcon.colcon_core.environment:checking '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces' for CMake config files
+[8.851s] Level 1:colcon.colcon_core.shell:create_environment_hook('chassis_interfaces', 'cmake_prefix_path')
+[8.851s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/hook/cmake_prefix_path.ps1'
+[8.853s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/hook/cmake_prefix_path.dsv'
+[8.853s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/hook/cmake_prefix_path.sh'
+[8.858s] Level 1:colcon.colcon_core.environment:checking '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib'
+[8.858s] Level 1:colcon.colcon_core.shell:create_environment_hook('chassis_interfaces', 'ld_library_path_lib')
+[8.858s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/hook/ld_library_path_lib.ps1'
+[8.859s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/hook/ld_library_path_lib.dsv'
+[8.860s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/hook/ld_library_path_lib.sh'
+[8.864s] Level 1:colcon.colcon_core.environment:checking '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/bin'
+[8.864s] Level 1:colcon.colcon_core.environment:checking '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/pkgconfig/chassis_interfaces.pc'
+[8.864s] Level 1:colcon.colcon_core.environment:checking '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages'
+[8.865s] Level 1:colcon.colcon_core.shell:create_environment_hook('chassis_interfaces', 'pythonpath')
+[8.865s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/hook/pythonpath.ps1'
+[8.865s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/hook/pythonpath.dsv'
+[8.866s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/hook/pythonpath.sh'
+[8.866s] Level 1:colcon.colcon_core.environment:checking '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/bin'
+[8.867s] INFO:colcon.colcon_core.shell:Creating package script '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/package.ps1'
+[8.872s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/package.dsv'
+[8.872s] INFO:colcon.colcon_core.shell:Creating package script '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/package.sh'
+[8.876s] INFO:colcon.colcon_core.shell:Creating package script '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/package.bash'
+[8.877s] INFO:colcon.colcon_core.shell:Creating package script '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/package.zsh'
+[8.877s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/colcon-core/packages/chassis_interfaces)
+[8.878s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(chassis_interfaces)
+[8.878s] Level 1:colcon.colcon_core.environment:checking '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces' for CMake module files
+[8.879s] Level 1:colcon.colcon_core.environment:checking '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces' for CMake config files
+[8.885s] Level 1:colcon.colcon_core.shell:create_environment_hook('chassis_interfaces', 'cmake_prefix_path')
+[8.885s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/hook/cmake_prefix_path.ps1'
+[8.886s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/hook/cmake_prefix_path.dsv'
+[8.886s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/hook/cmake_prefix_path.sh'
+[8.887s] Level 1:colcon.colcon_core.environment:checking '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib'
+[8.887s] Level 1:colcon.colcon_core.shell:create_environment_hook('chassis_interfaces', 'ld_library_path_lib')
+[8.887s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/hook/ld_library_path_lib.ps1'
+[8.888s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/hook/ld_library_path_lib.dsv'
+[8.892s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/hook/ld_library_path_lib.sh'
+[8.892s] Level 1:colcon.colcon_core.environment:checking '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/bin'
+[8.892s] Level 1:colcon.colcon_core.environment:checking '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/pkgconfig/chassis_interfaces.pc'
+[8.893s] Level 1:colcon.colcon_core.environment:checking '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages'
+[8.893s] Level 1:colcon.colcon_core.shell:create_environment_hook('chassis_interfaces', 'pythonpath')
+[8.893s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/hook/pythonpath.ps1'
+[8.893s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/hook/pythonpath.dsv'
+[8.896s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/hook/pythonpath.sh'
+[8.897s] Level 1:colcon.colcon_core.environment:checking '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/bin'
+[8.897s] INFO:colcon.colcon_core.shell:Creating package script '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/package.ps1'
+[8.898s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/package.dsv'
+[8.901s] INFO:colcon.colcon_core.shell:Creating package script '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/package.sh'
+[8.902s] INFO:colcon.colcon_core.shell:Creating package script '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/package.bash'
+[8.904s] INFO:colcon.colcon_core.shell:Creating package script '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/package.zsh'
+[8.908s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/colcon-core/packages/chassis_interfaces)
+[8.908s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[8.908s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[8.908s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[8.908s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[8.931s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[8.931s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[8.931s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[8.960s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[8.960s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/v123456/DASE7503_group_project/code/microros_ws/install/local_setup.ps1'
+[8.964s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/v123456/DASE7503_group_project/code/microros_ws/install/_local_setup_util_ps1.py'
+[8.966s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/v123456/DASE7503_group_project/code/microros_ws/install/setup.ps1'
+[8.971s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/v123456/DASE7503_group_project/code/microros_ws/install/local_setup.sh'
+[8.972s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/v123456/DASE7503_group_project/code/microros_ws/install/_local_setup_util_sh.py'
+[8.973s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/v123456/DASE7503_group_project/code/microros_ws/install/setup.sh'
+[8.980s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/v123456/DASE7503_group_project/code/microros_ws/install/local_setup.bash'
+[8.982s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/v123456/DASE7503_group_project/code/microros_ws/install/setup.bash'
+[8.987s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/v123456/DASE7503_group_project/code/microros_ws/install/local_setup.zsh'
+[8.989s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/v123456/DASE7503_group_project/code/microros_ws/install/setup.zsh'

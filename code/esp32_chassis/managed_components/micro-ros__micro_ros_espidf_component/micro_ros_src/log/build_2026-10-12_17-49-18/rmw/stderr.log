@@ -1,0 +1,22 @@
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rmw/rmw/src/validate_full_topic_name.c:17:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/ctype.h:7:2: warning: #include_next is a GCC extension
+    7 | #include_next <ctype.h>
+      |  ^~~~~~~~~~~~
+In file included from /tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/ctype.h:7:
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rmw/rmw/src/validate_full_topic_name.c: In function 'rmw_validate_full_topic_name_with_size':
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rmw/rmw/src/validate_full_topic_name.c:106:29: warning: array subscript has type 'char' [-Wchar-subscripts]
+  106 |       if (isdigit(topic_name[i + 1]) != 0) {
+      |                   ~~~~~~~~~~^~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rmw/rmw/src/validate_namespace.c:17:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/ctype.h:7:2: warning: #include_next is a GCC extension
+    7 | #include_next <ctype.h>
+      |  ^~~~~~~~~~~~
+In file included from /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rmw/rmw/src/validate_node_name.c:17:
+/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/ctype.h:7:2: warning: #include_next is a GCC extension
+    7 | #include_next <ctype.h>
+      |  ^~~~~~~~~~~~
+In file included from /tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include/ctype.h:7:
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rmw/rmw/src/validate_node_name.c: In function 'rmw_validate_node_name_with_size':
+/home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/src/rmw/rmw/src/validate_node_name.c:72:24: warning: array subscript has type 'char' [-Wchar-subscripts]
+   72 |   if (isdigit(node_name[0]) != 0) {
+      |               ~~~~~~~~~^~~

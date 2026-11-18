@@ -1,0 +1,6 @@
+# CMake generated Testfile for 
+# Source directory: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/src/ament_lint/ament_cmake_cpplint
+# Build directory: /home/v123456/DASE7503_group_project/code/esp32_chassis/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_cpplint
+# 
+# This file includes the relevant testing commands required for 
+# testing this directory and lists subdirectories to be tested as well.

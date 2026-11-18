@@ -1,0 +1,12 @@
+prefix=/home/pi/QR_scan_picture/DASE7503_QR_Camera/.build/libcamera/build
+includedir=${prefix}/include
+libdir=${prefix}/lib
+srcdir=/home/pi/QR_scan_picture/DASE7503_QR_Camera/.build/libcamera
+
+Name: libpisp
+Description: PiSP Library
+Version: 1.2.1
+Requires.private: nlohmann_json
+Libs: -L${prefix}/subprojects/libpisp/src -lpisp
+Libs.private: -pthread -ldl
+Cflags: -I${prefix}/subprojects/libpisp/src -I${srcdir}/subprojects/libpisp/src -I${prefix}/subprojects/libpisp/src/libpisp -I${srcdir}/subprojects/libpisp/src/libpisp -I${prefix}/subprojects/libpisp/src -I${srcdir}/subprojects/libpisp/src

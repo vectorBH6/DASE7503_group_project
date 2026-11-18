@@ -1,0 +1,32 @@
+dependencies:
+  espressif/esp_hosted:
+    rules:
+    - if: target in [esp32p4]
+    version: ~2
+  espressif/esp_wifi_remote:
+    rules:
+    - if: target in [esp32p4]
+    version: '>=0.10,<2.0'
+  idf: '>=5.2'
+description: Micro-ROS ESP-IDF component and sample code
+files:
+  exclude:
+  - .github/**
+  use_gitignore: true
+license: Apache-2.0
+repository: git://github.com/micro-ROS/micro_ros_espidf_component.git
+repository_info:
+  commit_sha: 5cd71f525eedc1e59a48e3a12184ba75b60b05b7
+  path: .
+tags:
+- micro-ros
+- ros2
+targets:
+- esp32
+- esp32s2
+- esp32s3
+- esp32c3
+- esp32c6
+- esp32p4
+url: https://github.com/micro-ROS/micro_ros_espidf_component
+version: 24.0.0

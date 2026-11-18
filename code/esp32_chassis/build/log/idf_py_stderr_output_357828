@@ -1,0 +1,4 @@
+Command: make -j 10 all
+/home/v123456/DASE7503_group_project/code/esp32_chassis/components/chassis_control/chassis_control.c:124:13: warning: 'set_action_state' defined but not used [-Wunused-function]
+  124 | static void set_action_state(chassis_action_state_t state)
+      |             ^~~~~~~~~~~~~~~~

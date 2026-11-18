@@ -1,0 +1,50 @@
+[0.150s] Invoking command in '/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microcdr': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microcdr
+[0.305s] gmake[1]: Entering directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microcdr'
+[0.305s] gmake[2]: Entering directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microcdr'
+[0.305s] gmake[3]: Entering directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microcdr'
+[0.305s] gmake[3]: Leaving directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microcdr'
+[0.305s] gmake[3]: Entering directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microcdr'
+[0.305s] [ 12%] Creating directories for 'ucdr'
+[0.305s] [ 25%] No download step for 'ucdr'
+[0.305s] [ 37%] No update step for 'ucdr'
+[0.305s] [ 50%] No patch step for 'ucdr'
+[0.305s] [ 62%] Performing configure step for 'ucdr'
+[0.324s] loading initial cache file /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microcdr/ucdr-prefix/tmp/ucdr-cache-Release.cmake
+[0.331s] -- Configuring done (0.0s)
+[0.337s] -- Generating done (0.0s)
+[0.338s] -- Build files have been written to: /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microcdr
+[0.358s] [ 75%] Performing build step for 'ucdr'
+[0.360s] gmake[4]: Entering directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microcdr'
+[0.390s] gmake[5]: Entering directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microcdr'
+[0.392s] gmake[6]: Entering directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microcdr'
+[0.414s] gmake[6]: Leaving directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microcdr'
+[0.416s] gmake[6]: Entering directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microcdr'
+[0.435s] [ 16%] Building C object CMakeFiles/microcdr.dir/src/c/common.c.obj
+[0.435s] [ 33%] Building C object CMakeFiles/microcdr.dir/src/c/types/sequence.c.obj
+[0.436s] [ 50%] Building C object CMakeFiles/microcdr.dir/src/c/types/basic.c.obj
+[0.438s] [ 83%] Building C object CMakeFiles/microcdr.dir/src/c/types/string.c.obj
+[0.439s] [ 66%] Building C object CMakeFiles/microcdr.dir/src/c/types/array.c.obj
+[1.012s] [100%] Linking C static library libmicrocdr.a
+[1.138s] gmake[6]: Leaving directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microcdr'
+[1.170s] [100%] Built target microcdr
+[1.179s] gmake[5]: Leaving directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microcdr'
+[1.205s] gmake[4]: Leaving directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microcdr'
+[1.228s] No install step for 'ucdr'
+[1.261s] Completed 'ucdr'
+[1.284s] gmake[3]: Leaving directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microcdr'
+[1.292s] Built target ucdr
+[1.293s] gmake[2]: Leaving directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microcdr'
+[1.301s] gmake[1]: Leaving directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microcdr'
+[1.304s] Invoked command in '/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microcdr' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microcdr
+[1.305s] Invoking command in '/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microcdr': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microcdr
+[1.313s] -- Install configuration: "Release"
+[1.313s] -- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/lib/libmicrocdr.a
+[1.313s] -- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/ucdr
+[1.313s] -- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/ucdr/microcdr.h
+[1.313s] -- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/ucdr/visibility.h
+[1.313s] -- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/ucdr/config.h
+[1.313s] -- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/microcdr/cmake/microcdrTargets.cmake
+[1.313s] -- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/microcdr/cmake/microcdrTargets-release.cmake
+[1.313s] -- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/microcdr/cmake/microcdrConfig.cmake
+[1.314s] -- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/microcdr/cmake/microcdrConfigVersion.cmake
+[1.317s] Invoked command in '/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microcdr' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/microcdr

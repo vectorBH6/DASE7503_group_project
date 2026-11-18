@@ -1,0 +1,22 @@
+esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/usb_dwc_periph.c.obj: \
+ /tmp/codex-esp-idf-v5.5.5/components/soc/esp32s3/usb_dwc_periph.c \
+ /tmp/codex-esp-idf-v5.5.5/components/soc/esp32s3/include/soc/gpio_sig_map.h \
+ /tmp/codex-esp-idf-v5.5.5/components/soc/esp32s3/include/soc/interrupts.h \
+ /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/lib/gcc/xtensa-esp-elf/14.2.0/include/stdint.h \
+ /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/xtensa-esp-elf/include/stdint.h \
+ /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/xtensa-esp-elf/include/machine/_default_types.h \
+ /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/xtensa-esp-elf/include/sys/features.h \
+ /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/xtensa-esp-elf/include/_newlib_version.h \
+ /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/xtensa-esp-elf/include/sys/_intsup.h \
+ /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/xtensa-esp-elf/include/sys/_stdint.h \
+ /tmp/codex-esp-idf-v5.5.5/components/soc/include/soc/usb_dwc_periph.h \
+ /tmp/codex-esp-idf-v5.5.5/components/soc/esp32s3/include/soc/soc_caps.h \
+ /tmp/codex-esp-idf-v5.5.5/components/soc/esp32s3/include/soc/periph_defs.h \
+ /tmp/codex-esp-idf-v5.5.5/components/soc/include/soc/usb_periph.h \
+ /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/lib/gcc/xtensa-esp-elf/14.2.0/include/stdbool.h \
+ /tmp/codex-esp-idf-v5.5.5/components/soc/esp32s3/include/soc/soc_pins.h \
+ /tmp/codex-esp-idf-v5.5.5/components/soc/esp32s3/include/soc/usb_pins.h \
+ /tmp/codex-esp-idf-v5.5.5/components/soc/esp32s3/include/soc/gpio_pins.h \
+ /tmp/codex-esp-idf-v5.5.5/components/soc/esp32s3/include/soc/spi_pins.h \
+ /tmp/codex-esp-idf-v5.5.5/components/soc/esp32s3/include/soc/sdmmc_pins.h \
+ /tmp/codex-esp-idf-v5.5.5/components/soc/esp32s3/include/soc/touch_sensor_pins.h

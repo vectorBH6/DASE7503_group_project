@@ -1,0 +1,2 @@
+source /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/imu_test/build/gdbinit/symbols
+source /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/imu_test/build/gdbinit/connect

@@ -1,0 +1,11 @@
+Command: make -j 10 all
+CMake Error at /tmp/codex-esp-idf-v5.5.5/tools/cmake/build.cmake:633 (message):
+  ERROR: Failed to create cache directory:
+  /home/v123456/.cache/Espressif/ComponentManager
+
+Call Stack (most recent call first):
+  /tmp/codex-esp-idf-v5.5.5/tools/cmake/project.cmake:752 (idf_build_process)
+  CMakeLists.txt:10 (project)
+
+
+make: *** [Makefile:2190: cmake_check_build_system] Error 1

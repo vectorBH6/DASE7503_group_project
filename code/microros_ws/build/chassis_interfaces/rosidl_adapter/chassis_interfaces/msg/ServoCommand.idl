@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from chassis_interfaces/msg/ServoCommand.msg
+// generated code does not contain a copyright notice
+
+
+module chassis_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "Servo IDs: 1=S1 GPIO8, 2=S2. MG996R calibrated 0..180 degrees.")
+    struct ServoCommand {
+      uint32 request_id;
+
+      uint8 servo_id;
+
+      uint16 angle_deg;
+
+      @verbatim (language="comment", text=
+        "Maximum commanded speed; valid range 1..180 deg/s.")
+      float speed_deg_s;
+    };
+  };
+};

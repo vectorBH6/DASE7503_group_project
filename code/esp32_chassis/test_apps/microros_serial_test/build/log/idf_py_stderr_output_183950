@@ -1,0 +1,104 @@
+Command: cmake -G Unix Makefiles -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/tmp/codex-espressif-tools/python_env/idf5.5_py3.12_env/bin/python -DESP_PLATFORM=1 -DCCACHE_ENABLE=0 /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test
+Cloning into 'src/Micro-XRCE-DDS-Client'...
+Cloning into 'src/ament_cmake'...
+Cloning into 'src/ament_lint'...
+Cloning into 'src/rmw_microxrcedds'...
+Cloning into 'src/micro-CDR'...
+Cloning into 'src/ament_package'...
+Cloning into 'src/googletest'...
+Cloning into 'src/rcl'...
+Cloning into 'src/rclc'...
+Cloning into 'src/ament_cmake_ros'...
+Cloning into 'src/ament_index'...
+Cloning into 'src/rcutils'...
+[0.339s] WARNING:colcon.colcon_core.package_selection:Some selected packages are already built in one or more underlay workspaces:
+	'ament_cmake_lint_cmake' is in: /opt/ros/jazzy
+	'ament_cmake_ros' is in: /opt/ros/jazzy
+	'ament_cmake_pep257' is in: /opt/ros/jazzy
+	'ament_cmake_auto' is in: /opt/ros/jazzy
+	'ament_cmake_copyright' is in: /opt/ros/jazzy
+	'ament_cmake_core' is in: /opt/ros/jazzy
+	'ament_cmake_gmock' is in: /opt/ros/jazzy
+	'ament_lint_auto' is in: /opt/ros/jazzy
+	'ament_index_python' is in: /opt/ros/jazzy
+	'ament_cmake_test' is in: /opt/ros/jazzy
+	'ament_lint_common' is in: /opt/ros/jazzy
+	'ament_cmake_xmllint' is in: /opt/ros/jazzy
+	'ament_cmake_gtest' is in: /opt/ros/jazzy
+	'ament_cmake_cppcheck' is in: /opt/ros/jazzy
+	'ament_index_cpp' is in: /opt/ros/jazzy
+	'ament_cmake_cpplint' is in: /opt/ros/jazzy
+	'ament_cmake_flake8' is in: /opt/ros/jazzy
+	'ament_cmake_pytest' is in: /opt/ros/jazzy
+	'ament_cmake' is in: /opt/ros/jazzy
+	'ament_cmake_uncrustify' is in: /opt/ros/jazzy
+If a package in a merged underlay workspace is overridden and it installs headers, then all packages in the overlay must sort their include directories by workspace order. Failure to do so may result in build failures or undefined behavior at run time.
+If the overridden package is used by another package in any underlay, then the overriding package in the overlay must be API and ABI compatible or undefined behavior at run time may occur.
+
+If you understand the risks and want to override a package anyways, add the following to the command line:
+	--allow-overriding ament_cmake ament_cmake_auto ament_cmake_copyright ament_cmake_core ament_cmake_cppcheck ament_cmake_cpplint ament_cmake_flake8 ament_cmake_gmock ament_cmake_gtest ament_cmake_lint_cmake ament_cmake_pep257 ament_cmake_pytest ament_cmake_ros ament_cmake_test ament_cmake_uncrustify ament_cmake_xmllint ament_index_cpp ament_index_python ament_lint_auto ament_lint_common
+
+This may be promoted to an error in a future release of colcon-override-check.
+--- stderr: gtest_vendor
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    BUILD_TESTING
+    CMAKE_CXX_COMPILER
+    CMAKE_C_COMPILER
+
+
+---
+--- stderr: gmock_vendor
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    BUILD_TESTING
+    CMAKE_CXX_COMPILER
+    CMAKE_C_COMPILER
+
+
+---
+Cloning into 'src/micro_ros_msgs'...
+--- stderr: ament_cmake_core
+Traceback (most recent call last):
+  File "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/src/ament_cmake/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 22, in <module>
+    from catkin_pkg.package import parse_package_string
+ModuleNotFoundError: No module named 'catkin_pkg'
+CMake Error at cmake/core/ament_package_xml.cmake:95 (message):
+  
+  execute_process(/tmp/codex-espressif-tools/python_env/idf5.5_py3.12_env/bin/python3
+  /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/src/ament_cmake/ament_cmake_core/cmake/core/package_xml_2_cmake.py
+  /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/src/ament_cmake/ament_cmake_core/package.xml
+  /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_core/ament_cmake_core/package.cmake)
+  returned error code 1
+Call Stack (most recent call first):
+  cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)
+  CMakeLists.txt:15 (ament_package_xml)
+
+
+---
+Failed   <<< ament_cmake_core [0.17s, exited with code 1]
+make: *** [libmicroros.mk:33: /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install] Error 1
+make: *** Waiting for unfinished jobs....
+Cloning into 'src/rosidl_typesupport'...
+Cloning into 'src/rosidl_typesupport_microxrcedds'...
+Cloning into 'src/rosidl'...
+Cloning into 'src/rosidl_dynamic_typesupport'...
+Cloning into 'src/rmw'...
+Cloning into 'src/rcl_interfaces'...
+Cloning into 'src/rosidl_defaults'...
+Cloning into 'src/unique_identifier_msgs'...
+Cloning into 'src/common_interfaces'...
+Cloning into 'src/example_interfaces'...
+Cloning into 'src/test_interface_files'...
+Cloning into 'src/rmw_implementation'...
+Cloning into 'src/rcl_logging'...
+Cloning into 'src/ros2_tracing'...
+Cloning into 'src/micro_ros_utilities'...
+Cloning into 'src/rosidl_core'...
+touch: cannot touch 'src/rcl_logging/rcl_logging_log4cxx/COLCON_IGNORE': No such file or directory
+CMake Error at managed_components/micro-ros__micro_ros_espidf_component/CMakeLists.txt:81 (message):
+  FAILED: 2
+
+

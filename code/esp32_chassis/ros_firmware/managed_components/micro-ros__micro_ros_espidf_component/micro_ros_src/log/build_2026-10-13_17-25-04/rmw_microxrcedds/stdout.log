@@ -1,0 +1,118 @@
+Not searching for unused variables given on the command line.
+-- The C compiler identification is GNU 14.2.0
+-- The CXX compiler identification is GNU 14.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/xtensa-esp32s3-elf-gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/xtensa-esp32s3-elf-g++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake_ros: 0.12.2 (/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_ros/share/ament_cmake_ros/cmake)
+-- Found Python3: /tmp/codex-espressif-tools/python_env/idf5.5_py3.12_env/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Found rcutils: 6.7.6 (/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rcutils/cmake)
+-- Found rosidl_runtime_c: 4.6.9 (/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_runtime_c/cmake)
+-- Found rmw: 7.3.4 (/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rmw/cmake)
+-- Found rosidl_typesupport_microxrcedds_c: 5.0.1 (/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_typesupport_microxrcedds_c/cmake)
+-- Found rosidl_adapter: 4.6.9 (/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rosidl_adapter/cmake)
+-- Configuring done (13.7s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/rmw_microxrcedds
+gmake[2]: Entering directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/rmw_microxrcedds'
+gmake[3]: Entering directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/rmw_microxrcedds'
+gmake[4]: Entering directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/rmw_microxrcedds'
+gmake[4]: Leaving directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/rmw_microxrcedds'
+gmake[4]: Entering directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/rmw_microxrcedds'
+[  2%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/memory.c.obj
+[  4%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_count.c.obj
+[  6%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/identifiers.c.obj
+[  8%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_event.c.obj
+[ 12%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_get_endpoint_network_flow.c.obj
+[ 10%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_client.c.obj
+[ 16%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_get_gid_for_client.c.obj
+[ 18%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_qos_profile_check_compatible.c.obj
+[ 20%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_compare_gids_equal.c.obj
+[ 22%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_features.c.obj
+[ 22%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_get_gid_for_publisher.c.obj
+[ 25%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_dynamic_message_type_support.c.obj
+[ 27%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_get_topic_endpoint_info.c.obj
+[ 29%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_get_implementation_identifier.c.obj
+[ 31%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_get_serialization_format.c.obj
+[ 33%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_node_names.c.obj
+[ 35%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_node_info_and_types.c.obj
+[ 37%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_init.c.obj
+[ 39%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_microxrcedds_topic.c.obj
+[ 41%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_guard_condition.c.obj
+[ 43%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_node.c.obj
+[ 45%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_logging.c.obj
+[ 47%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_publish.c.obj
+[ 50%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_publisher.c.obj
+[ 52%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_request.c.obj
+[ 54%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_response.c.obj
+[ 58%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_service_server_is_available.c.obj
+[ 60%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_service.c.obj
+[ 58%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_subscription.c.obj
+[ 62%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_take.c.obj
+[ 66%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_service_names_and_types.c.obj
+[ 68%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_wait_set.c.obj
+[ 64%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/types.c.obj
+[ 70%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_serialize.c.obj
+[ 72%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/utils.c.obj
+[ 75%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_topic_names_and_types.c.obj
+[ 77%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_trigger_guard_condition.c.obj
+[ 79%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_uxrce_transports.c.obj
+[ 81%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_microros/continous_serialization.c.obj
+[ 83%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_microros/init_options.c.obj
+[ 85%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_wait.c.obj
+[ 87%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_event_callbacks.c.obj
+[ 89%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_microros/ping.c.obj
+[ 91%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_microros/timing.c.obj
+[ 93%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/callbacks.c.obj
+[ 95%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_microros/time_sync.c.obj
+[ 97%] Building C object CMakeFiles/rmw_microxrcedds.dir/src/rmw_microros/custom_transport.c.obj
+[100%] Linking C static library librmw_microxrcedds.a
+gmake[4]: Leaving directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/rmw_microxrcedds'
+[100%] Built target rmw_microxrcedds
+gmake[3]: Leaving directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/rmw_microxrcedds'
+gmake[2]: Leaving directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/rmw_microxrcedds'
+-- Install configuration: "Release"
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rmw_microxrcedds/environment/library_path.sh
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rmw_microxrcedds/environment/library_path.dsv
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/ament_index/resource_index/rmw_typesupport_c/rmw_microxrcedds
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/ament_index/resource_index/rmw_typesupport/rmw_microxrcedds
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/ament_index/resource_index/package_run_dependencies/rmw_microxrcedds
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/ament_index/resource_index/parent_prefix_path/rmw_microxrcedds
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rmw_microxrcedds/environment/ament_prefix_path.sh
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rmw_microxrcedds/environment/ament_prefix_path.dsv
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rmw_microxrcedds/environment/path.sh
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rmw_microxrcedds/environment/path.dsv
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rmw_microxrcedds/local_setup.bash
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rmw_microxrcedds/local_setup.sh
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rmw_microxrcedds/local_setup.zsh
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rmw_microxrcedds/local_setup.dsv
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rmw_microxrcedds/package.dsv
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/ament_index/resource_index/packages/rmw_microxrcedds
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rmw_microxrcedds/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rmw_microxrcedds/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rmw_microxrcedds/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rmw_microxrcedds/cmake/rmw_microxrceddsConfig.cmake
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rmw_microxrcedds/cmake/rmw_microxrceddsConfig-version.cmake
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/share/rmw_microxrcedds/package.xml
+-- Up-to-date: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rmw_microxrcedds_c
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rmw_microxrcedds_c/rmw_c_macros.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rmw_microros
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rmw_microros/time_sync.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rmw_microros/ping.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rmw_microros/init_options.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rmw_microros/error_handling.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rmw_microros/discovery.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rmw_microros/custom_transport.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rmw_microros/rmw_microros.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rmw_microros/timing.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rmw_microros/continous_serialization.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include/rmw_microxrcedds_c/config.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/lib/librmw_microxrcedds.a

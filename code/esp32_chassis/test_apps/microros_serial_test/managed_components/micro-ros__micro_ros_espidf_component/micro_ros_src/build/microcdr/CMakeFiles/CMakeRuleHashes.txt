@@ -1,0 +1,5 @@
+# Hashes of file build rules.
+e556057f845f726f60c88bfc8ff8f2e1 ucdr-prefix/src/ucdr-stamp/ucdr-download
+f3d2fa04a0f1623293f2d965a3ceb936 ucdr-prefix/src/ucdr-stamp/ucdr-mkdir
+844b08f6eb289ced2420b1ccad6efd32 ucdr-prefix/src/ucdr-stamp/ucdr-patch
+930f3fb8e3dba7c52d237d6fdc1c1fd5 ucdr-prefix/src/ucdr-stamp/ucdr-update

@@ -1,0 +1,726 @@
+[0.000000] (-) TimerEvent: {}
+[0.000095] (chassis_interfaces) JobQueued: {'identifier': 'chassis_interfaces', 'dependencies': OrderedDict()}
+[0.000174] (chassis_interfaces) JobStarted: {'identifier': 'chassis_interfaces'}
+[0.034295] (chassis_interfaces) JobProgress: {'identifier': 'chassis_interfaces', 'progress': 'cmake'}
+[0.035064] (chassis_interfaces) Command: {'cmd': ['/usr/bin/cmake', '/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/extra_ros_packages/chassis_interfaces', '-DCMAKE_INSTALL_PREFIX=/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces'], 'cwd': '/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/v123456', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'CODEX_CI': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'v123456', 'SNAP_COMMON': '/var/snap/code/common', 'CODEX_INTERNAL_ORIGINATOR_OVERRIDE': 'codex_vscode', 'VSCODE_NLS_CONFIG': '{"userLocale":"en-us","osLocale":"zh-cn","resolvedLanguage":"en","defaultMessagesFile":"/snap/code/268/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}', 'FONTCONFIG_PATH': '/etc/fonts', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'GIO_MODULE_DIR': '/home/v123456/snap/code/common/.cache/gio-modules', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'XDG_SESSION_TYPE': 'x11', 'DEBUG': 'release', 'SNAP_UID': '1000', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/home/v123456/ros2_ws/install/turtlesim/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/v123456', 'CHROME_DESKTOP': 'code_code.desktop', 'SNAP_LIBRARY_PATH': '/var/lib/snapd/lib/gl:/var/lib/snapd/lib/gl32', 'SNAP_APP_DESKTOP_FILE': '/var/lib/snapd/desktop/applications/code_code.desktop', 'DESKTOP_SESSION': 'ubuntu', 'SNAP_USER_DATA': '/home/v123456/snap/code/268', 'GTK_PATH': '/snap/code/268/usr/lib/x86_64-linux-gnu/gtk-3.0', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-6611375e-1.14-main.sock', 'GTK_IM_MODULE_FILE': '/home/v123456/snap/code/common/.cache/immodules/immodules.cache', 'GIO_LAUNCHED_DESKTOP_FILE': '/var/lib/snapd/desktop/applications/code_code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'cat', 'MANAGERPID': '2566', 'LC_CTYPE': 'C.UTF-8', 'SYSTEMD_EXEC_PID': '2869', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'SNAP_REVISION': '268', 'COLORTERM': '', 'SNAP_APP_COMMON_ID': 'code.desktop', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '15194', '_colcon_cd_root': '/opt/ros/jazzy/', 'VSCODE_CRASH_REPORTER_PROCESS_TYPE': 'extensionHost', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'VSCODE_L10N_BUNDLE_LOCATION': '', 'COLCON_PREFIX_PATH': '/home/v123456/ros2_ws/install', 'CODEX_PERMISSION_PROFILE': ':workspace', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'v123456', 'SNAP_CONTEXT': '6k3WDjUHfR4i_hBk88MY5N5CtjgLyG8dmQ0eVUBGasPSM-Pgssnn', 'JOURNAL_STREAM': '10:30771', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'SNAP_VERSION': '2a59476c', 'CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS': '1', 'XDG_DATA_DIRS_VSCODE_SNAP_ORIG': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'RUST_LOG': 'warn', 'USERNAME': 'v123456', 'TERM': 'dumb', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'SNAP_INSTANCE_NAME': 'code', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'PATH': '/usr/bin:/bin:/home/v123456/.local/bin:/home/v123456/.local/bin:/home/v123456/.codex/tmp/arg0/codex-arg0h5PkIX:/home/v123456/.local/bin:/home/v123456/.local/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/v123456/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/v123456/.local/bin:/home/v123456/.local/bin:/home/v123456/.local/bin:/home/v123456/.vscode/extensions/openai.chatgpt-26.1007.21434-linux-x64/bin/linux-x86_64:/home/v123456/.local/bin:/home/v123456/.local/bin', 'SESSION_MANAGER': 'local/v123456:@/tmp/.ICE-unix/2825,unix/v123456:/tmp/.ICE-unix/2825', 'CODEX_VERSION': '0.162.0-alpha.17.2', 'GTK_EXE_PREFIX': '/snap/code/268/usr', 'CODEX_SESSION_ID': '01a12de7-d91a-75b2-a081-031590c11869', 'INVOCATION_ID': '62b5392a56d24c4bb7995c85917dd3e7', 'VSCODE_NODE_COMPILE_CACHE_ROOT': '/snap/code/268/usr/share/code/resources/app/node-compile-cache', 'XDG_MENU_PREFIX': 'gnome-', 'SNAP_DATA': '/var/snap/code/268', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'LOCPATH': '/snap/code/268/usr/lib/locale', 'CODEX_SANDBOX_NETWORK_DISABLED': '1', 'LANG': 'C.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'GH_PAGER': 'cat', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'SNAP_USER_COMMON': '/home/v123456/snap/code/common', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'GSETTINGS_SCHEMA_DIR': '/home/v123456/snap/code/268/.local/share/glib-2.0/schemas', 'SNAP_ARCH': 'amd64', 'AMENT_PREFIX_PATH': '/home/v123456/ros2_ws/install/turtlesim:/home/v123456/ros2_ws/install/turtle_publisher_py:/home/v123456/ros2_ws/install/py_pubsub:/opt/ros/jazzy', 'SNAP_COOKIE': '6k3WDjUHfR4i_hBk88MY5N5CtjgLyG8dmQ0eVUBGasPSM-Pgssnn', 'SHELL': '/bin/bash', 'GDK_PIXBUF_MODULEDIR': '/snap/code/268/usr/lib/x86_64-linux-gnu/gdk-pixbuf-2.0/2.10.0/loaders', 'QT_ACCESSIBILITY': '1', 'ELECTRON_RUN_AS_NODE': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'FONTCONFIG_FILE': '/etc/fonts/fonts.conf', 'SNAP_NAME': 'code', 'CODEX_THREAD_ID': '01a12de7-d91a-75b2-a081-031590c11869', 'GDK_PIXBUF_MODULE_FILE': '/home/v123456/snap/code/common/.cache/gdk-pixbuf-loaders.cache', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'SNAP_LAUNCHER_ARCH_TRIPLET': 'x86_64-linux-gnu', 'GIT_PAGER': 'cat', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces', 'VSCODE_CLI': '1', 'LC_ALL': 'C.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'SNAP_REAL_HOME': '/home/v123456', 'VSCODE_CODE_CACHE_PATH': '/home/v123456/.config/Code/CachedData/2a59476c9bfcb90b3ddc372c36762471b7dfad1c', 'XDG_DATA_DIRS': '/home/v123456/snap/code/268/.local/share:/home/v123456/snap/code/268:/snap/code/268/usr/share:/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'SNAP_EUID': '1000', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/v123456/ros2_ws/install/turtlesim/lib/python3.12/site-packages:/home/v123456/ros2_ws/install/turtle_publisher_py/lib/python3.12/site-packages:/home/v123456/ros2_ws/install/py_pubsub/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'SNAP': '/snap/code/268', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'ELECTRON_NO_ATTACH_CONSOLE': '1', 'SNAP_APP_NAME': 'code', 'CMAKE_PREFIX_PATH': '/home/v123456/ros2_ws/install/turtlesim:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/v123456/ros2_ws/install/turtle_publisher_py:/home/v123456/ros2_ws/install/py_pubsub:/opt/ros/jazzy', 'VSCODE_PID': '15254'}), 'shell': False}
+[0.098034] (-) TimerEvent: {}
+[0.198337] (-) TimerEvent: {}
+[0.227516] (chassis_interfaces) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.298837] (-) TimerEvent: {}
+[0.386218] (chassis_interfaces) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.399052] (-) TimerEvent: {}
+[0.438338] (chassis_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.499248] (-) TimerEvent: {}
+[0.602300] (-) TimerEvent: {}
+[0.703810] (-) TimerEvent: {}
+[0.767318] (chassis_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.784813] (chassis_interfaces) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.785513] (chassis_interfaces) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.785682] (chassis_interfaces) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.804595] (-) TimerEvent: {}
+[0.823596] (chassis_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.904770] (-) TimerEvent: {}
+[1.005065] (-) TimerEvent: {}
+[1.105629] (-) TimerEvent: {}
+[1.207630] (-) TimerEvent: {}
+[1.217838] (chassis_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.225287] (chassis_interfaces) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.230782] (chassis_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.231004] (chassis_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.272278] (chassis_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[1.307816] (-) TimerEvent: {}
+[1.408108] (-) TimerEvent: {}
+[1.508384] (-) TimerEvent: {}
+[1.598954] (chassis_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[1.608582] (-) TimerEvent: {}
+[1.708838] (-) TimerEvent: {}
+[1.809576] (-) TimerEvent: {}
+[1.910266] (-) TimerEvent: {}
+[1.946886] (chassis_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[1.984650] (chassis_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.010577] (-) TimerEvent: {}
+[2.110982] (-) TimerEvent: {}
+[2.196552] (chassis_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.211370] (-) TimerEvent: {}
+[2.312879] (-) TimerEvent: {}
+[2.390389] (chassis_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.9 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[2.412989] (-) TimerEvent: {}
+[2.513276] (-) TimerEvent: {}
+[2.613925] (-) TimerEvent: {}
+[2.714207] (-) TimerEvent: {}
+[2.814493] (-) TimerEvent: {}
+[2.914900] (-) TimerEvent: {}
+[3.015197] (-) TimerEvent: {}
+[3.116740] (-) TimerEvent: {}
+[3.217049] (-) TimerEvent: {}
+[3.321589] (-) TimerEvent: {}
+[3.421902] (-) TimerEvent: {}
+[3.450645] (chassis_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.1 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[3.522070] (-) TimerEvent: {}
+[3.622369] (-) TimerEvent: {}
+[3.722708] (-) TimerEvent: {}
+[3.824743] (-) TimerEvent: {}
+[3.926752] (-) TimerEvent: {}
+[4.027086] (-) TimerEvent: {}
+[4.128650] (-) TimerEvent: {}
+[4.233594] (-) TimerEvent: {}
+[4.334222] (-) TimerEvent: {}
+[4.434502] (-) TimerEvent: {}
+[4.534786] (-) TimerEvent: {}
+[4.635093] (-) TimerEvent: {}
+[4.736977] (-) TimerEvent: {}
+[4.840586] (-) TimerEvent: {}
+[4.940851] (-) TimerEvent: {}
+[5.042446] (-) TimerEvent: {}
+[5.144580] (-) TimerEvent: {}
+[5.248138] (-) TimerEvent: {}
+[5.348465] (-) TimerEvent: {}
+[5.452559] (-) TimerEvent: {}
+[5.552852] (-) TimerEvent: {}
+[5.596939] (chassis_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[5.656577] (-) TimerEvent: {}
+[5.756864] (-) TimerEvent: {}
+[5.857146] (-) TimerEvent: {}
+[5.957448] (-) TimerEvent: {}
+[6.058315] (-) TimerEvent: {}
+[6.161309] (-) TimerEvent: {}
+[6.262221] (-) TimerEvent: {}
+[6.362591] (-) TimerEvent: {}
+[6.463004] (-) TimerEvent: {}
+[6.566049] (-) TimerEvent: {}
+[6.667726] (-) TimerEvent: {}
+[6.767999] (-) TimerEvent: {}
+[6.869512] (-) TimerEvent: {}
+[6.969788] (-) TimerEvent: {}
+[7.070619] (-) TimerEvent: {}
+[7.172576] (-) TimerEvent: {}
+[7.275577] (-) TimerEvent: {}
+[7.375861] (-) TimerEvent: {}
+[7.476124] (-) TimerEvent: {}
+[7.579605] (-) TimerEvent: {}
+[7.682640] (-) TimerEvent: {}
+[7.784080] (-) TimerEvent: {}
+[7.884363] (-) TimerEvent: {}
+[7.987311] (-) TimerEvent: {}
+[8.087577] (-) TimerEvent: {}
+[8.188018] (-) TimerEvent: {}
+[8.294588] (-) TimerEvent: {}
+[8.395936] (-) TimerEvent: {}
+[8.502592] (-) TimerEvent: {}
+[8.605582] (-) TimerEvent: {}
+[8.705875] (-) TimerEvent: {}
+[8.806174] (-) TimerEvent: {}
+[8.917589] (-) TimerEvent: {}
+[9.019665] (-) TimerEvent: {}
+[9.120610] (-) TimerEvent: {}
+[9.220887] (-) TimerEvent: {}
+[9.330599] (-) TimerEvent: {}
+[9.433576] (-) TimerEvent: {}
+[9.504294] (chassis_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[9.536591] (-) TimerEvent: {}
+[9.604565] (chassis_interfaces) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[9.643742] (-) TimerEvent: {}
+[9.744163] (-) TimerEvent: {}
+[9.847936] (-) TimerEvent: {}
+[9.950573] (-) TimerEvent: {}
+[10.050841] (-) TimerEvent: {}
+[10.151110] (-) TimerEvent: {}
+[10.252916] (-) TimerEvent: {}
+[10.301499] (chassis_interfaces) StdoutLine: {'line': b'-- Found PythonExtra: /usr/bin/python3  \n'}
+[10.354835] (-) TimerEvent: {}
+[10.455197] (-) TimerEvent: {}
+[10.559665] (-) TimerEvent: {}
+[10.659943] (-) TimerEvent: {}
+[10.762575] (-) TimerEvent: {}
+[10.862865] (-) TimerEvent: {}
+[10.963162] (-) TimerEvent: {}
+[11.063437] (-) TimerEvent: {}
+[11.164152] (-) TimerEvent: {}
+[11.264704] (-) TimerEvent: {}
+[11.367566] (-) TimerEvent: {}
+[11.400636] (chassis_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[11.467741] (-) TimerEvent: {}
+[11.579579] (-) TimerEvent: {}
+[11.651783] (chassis_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[11.679766] (-) TimerEvent: {}
+[11.713274] (chassis_interfaces) StdoutLine: {'line': b'-- Configuring done (11.6s)\n'}
+[11.784576] (-) TimerEvent: {}
+[11.884857] (-) TimerEvent: {}
+[11.986818] (-) TimerEvent: {}
+[12.041573] (chassis_interfaces) StdoutLine: {'line': b'-- Generating done (0.3s)\n'}
+[12.087804] (-) TimerEvent: {}
+[12.136728] (chassis_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces\n'}
+[12.187984] (-) TimerEvent: {}
+[12.217768] (chassis_interfaces) CommandEnded: {'returncode': 0}
+[12.218646] (chassis_interfaces) JobProgress: {'identifier': 'chassis_interfaces', 'progress': 'build'}
+[12.218769] (chassis_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces', '--', '-j8', '-l8'], 'cwd': '/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/v123456', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'CODEX_CI': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'v123456', 'SNAP_COMMON': '/var/snap/code/common', 'CODEX_INTERNAL_ORIGINATOR_OVERRIDE': 'codex_vscode', 'VSCODE_NLS_CONFIG': '{"userLocale":"en-us","osLocale":"zh-cn","resolvedLanguage":"en","defaultMessagesFile":"/snap/code/268/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}', 'FONTCONFIG_PATH': '/etc/fonts', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'GIO_MODULE_DIR': '/home/v123456/snap/code/common/.cache/gio-modules', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'XDG_SESSION_TYPE': 'x11', 'DEBUG': 'release', 'SNAP_UID': '1000', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/home/v123456/ros2_ws/install/turtlesim/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/v123456', 'CHROME_DESKTOP': 'code_code.desktop', 'SNAP_LIBRARY_PATH': '/var/lib/snapd/lib/gl:/var/lib/snapd/lib/gl32', 'SNAP_APP_DESKTOP_FILE': '/var/lib/snapd/desktop/applications/code_code.desktop', 'DESKTOP_SESSION': 'ubuntu', 'SNAP_USER_DATA': '/home/v123456/snap/code/268', 'GTK_PATH': '/snap/code/268/usr/lib/x86_64-linux-gnu/gtk-3.0', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-6611375e-1.14-main.sock', 'GTK_IM_MODULE_FILE': '/home/v123456/snap/code/common/.cache/immodules/immodules.cache', 'GIO_LAUNCHED_DESKTOP_FILE': '/var/lib/snapd/desktop/applications/code_code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'cat', 'MANAGERPID': '2566', 'LC_CTYPE': 'C.UTF-8', 'SYSTEMD_EXEC_PID': '2869', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'SNAP_REVISION': '268', 'COLORTERM': '', 'SNAP_APP_COMMON_ID': 'code.desktop', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '15194', '_colcon_cd_root': '/opt/ros/jazzy/', 'VSCODE_CRASH_REPORTER_PROCESS_TYPE': 'extensionHost', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'VSCODE_L10N_BUNDLE_LOCATION': '', 'COLCON_PREFIX_PATH': '/home/v123456/ros2_ws/install', 'CODEX_PERMISSION_PROFILE': ':workspace', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'v123456', 'SNAP_CONTEXT': '6k3WDjUHfR4i_hBk88MY5N5CtjgLyG8dmQ0eVUBGasPSM-Pgssnn', 'JOURNAL_STREAM': '10:30771', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'SNAP_VERSION': '2a59476c', 'CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS': '1', 'XDG_DATA_DIRS_VSCODE_SNAP_ORIG': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'RUST_LOG': 'warn', 'USERNAME': 'v123456', 'TERM': 'dumb', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'SNAP_INSTANCE_NAME': 'code', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'PATH': '/usr/bin:/bin:/home/v123456/.local/bin:/home/v123456/.local/bin:/home/v123456/.codex/tmp/arg0/codex-arg0h5PkIX:/home/v123456/.local/bin:/home/v123456/.local/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/v123456/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/v123456/.local/bin:/home/v123456/.local/bin:/home/v123456/.local/bin:/home/v123456/.vscode/extensions/openai.chatgpt-26.1007.21434-linux-x64/bin/linux-x86_64:/home/v123456/.local/bin:/home/v123456/.local/bin', 'SESSION_MANAGER': 'local/v123456:@/tmp/.ICE-unix/2825,unix/v123456:/tmp/.ICE-unix/2825', 'CODEX_VERSION': '0.162.0-alpha.17.2', 'GTK_EXE_PREFIX': '/snap/code/268/usr', 'CODEX_SESSION_ID': '01a12de7-d91a-75b2-a081-031590c11869', 'INVOCATION_ID': '62b5392a56d24c4bb7995c85917dd3e7', 'VSCODE_NODE_COMPILE_CACHE_ROOT': '/snap/code/268/usr/share/code/resources/app/node-compile-cache', 'XDG_MENU_PREFIX': 'gnome-', 'SNAP_DATA': '/var/snap/code/268', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'LOCPATH': '/snap/code/268/usr/lib/locale', 'CODEX_SANDBOX_NETWORK_DISABLED': '1', 'LANG': 'C.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'GH_PAGER': 'cat', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'SNAP_USER_COMMON': '/home/v123456/snap/code/common', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'GSETTINGS_SCHEMA_DIR': '/home/v123456/snap/code/268/.local/share/glib-2.0/schemas', 'SNAP_ARCH': 'amd64', 'AMENT_PREFIX_PATH': '/home/v123456/ros2_ws/install/turtlesim:/home/v123456/ros2_ws/install/turtle_publisher_py:/home/v123456/ros2_ws/install/py_pubsub:/opt/ros/jazzy', 'SNAP_COOKIE': '6k3WDjUHfR4i_hBk88MY5N5CtjgLyG8dmQ0eVUBGasPSM-Pgssnn', 'SHELL': '/bin/bash', 'GDK_PIXBUF_MODULEDIR': '/snap/code/268/usr/lib/x86_64-linux-gnu/gdk-pixbuf-2.0/2.10.0/loaders', 'QT_ACCESSIBILITY': '1', 'ELECTRON_RUN_AS_NODE': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'FONTCONFIG_FILE': '/etc/fonts/fonts.conf', 'SNAP_NAME': 'code', 'CODEX_THREAD_ID': '01a12de7-d91a-75b2-a081-031590c11869', 'GDK_PIXBUF_MODULE_FILE': '/home/v123456/snap/code/common/.cache/gdk-pixbuf-loaders.cache', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'SNAP_LAUNCHER_ARCH_TRIPLET': 'x86_64-linux-gnu', 'GIT_PAGER': 'cat', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces', 'VSCODE_CLI': '1', 'LC_ALL': 'C.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'SNAP_REAL_HOME': '/home/v123456', 'VSCODE_CODE_CACHE_PATH': '/home/v123456/.config/Code/CachedData/2a59476c9bfcb90b3ddc372c36762471b7dfad1c', 'XDG_DATA_DIRS': '/home/v123456/snap/code/268/.local/share:/home/v123456/snap/code/268:/snap/code/268/usr/share:/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'SNAP_EUID': '1000', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/v123456/ros2_ws/install/turtlesim/lib/python3.12/site-packages:/home/v123456/ros2_ws/install/turtle_publisher_py/lib/python3.12/site-packages:/home/v123456/ros2_ws/install/py_pubsub/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'SNAP': '/snap/code/268', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'ELECTRON_NO_ATTACH_CONSOLE': '1', 'SNAP_APP_NAME': 'code', 'CMAKE_PREFIX_PATH': '/home/v123456/ros2_ws/install/turtlesim:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/v123456/ros2_ws/install/turtle_publisher_py:/home/v123456/ros2_ws/install/py_pubsub:/opt/ros/jazzy', 'VSCODE_PID': '15254'}), 'shell': False}
+[12.299579] (-) TimerEvent: {}
+[12.399873] (-) TimerEvent: {}
+[12.501577] (-) TimerEvent: {}
+[12.605602] (-) TimerEvent: {}
+[12.705872] (-) TimerEvent: {}
+[12.809595] (-) TimerEvent: {}
+[12.837245] (chassis_interfaces) StdoutLine: {'line': b'[  1%] Generating type hashes for ROS interfaces\n'}
+[12.909769] (-) TimerEvent: {}
+[13.011752] (-) TimerEvent: {}
+[13.112014] (-) TimerEvent: {}
+[13.212275] (-) TimerEvent: {}
+[13.312560] (-) TimerEvent: {}
+[13.321073] (chassis_interfaces) StdoutLine: {'line': b'[  1%] Built target chassis_interfaces__rosidl_generator_type_description\n'}
+[13.418290] (-) TimerEvent: {}
+[13.524601] (-) TimerEvent: {}
+[13.624927] (-) TimerEvent: {}
+[13.661284] (chassis_interfaces) StdoutLine: {'line': b'[  1%] Built target ament_cmake_python_copy_chassis_interfaces\n'}
+[13.727610] (-) TimerEvent: {}
+[13.830586] (-) TimerEvent: {}
+[13.894562] (chassis_interfaces) StdoutLine: {'line': b'[  3%] Generating C++ code for ROS interfaces\n'}
+[13.935592] (-) TimerEvent: {}
+[14.035884] (-) TimerEvent: {}
+[14.136257] (-) TimerEvent: {}
+[14.241582] (-) TimerEvent: {}
+[14.346622] (-) TimerEvent: {}
+[14.446900] (-) TimerEvent: {}
+[14.560593] (-) TimerEvent: {}
+[14.662580] (-) TimerEvent: {}
+[14.762940] (-) TimerEvent: {}
+[14.865669] (-) TimerEvent: {}
+[14.972677] (-) TimerEvent: {}
+[15.075595] (-) TimerEvent: {}
+[15.175882] (-) TimerEvent: {}
+[15.284593] (-) TimerEvent: {}
+[15.389624] (-) TimerEvent: {}
+[15.492605] (-) TimerEvent: {}
+[15.593656] (-) TimerEvent: {}
+[15.700911] (-) TimerEvent: {}
+[15.801212] (-) TimerEvent: {}
+[15.901504] (-) TimerEvent: {}
+[16.002535] (-) TimerEvent: {}
+[16.102821] (-) TimerEvent: {}
+[16.203137] (-) TimerEvent: {}
+[16.303611] (-) TimerEvent: {}
+[16.404082] (-) TimerEvent: {}
+[16.504989] (-) TimerEvent: {}
+[16.606582] (-) TimerEvent: {}
+[16.652150] (chassis_interfaces) StdoutLine: {'line': b'[  3%] Built target chassis_interfaces__cpp\n'}
+[16.706926] (-) TimerEvent: {}
+[16.807314] (-) TimerEvent: {}
+[16.907885] (-) TimerEvent: {}
+[16.947159] (chassis_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[16.947681] (chassis_interfaces) StdoutLine: {'line': b'creating chassis_interfaces.egg-info\n'}
+[16.973021] (chassis_interfaces) StdoutLine: {'line': b'writing chassis_interfaces.egg-info/PKG-INFO\n'}
+[16.973640] (chassis_interfaces) StdoutLine: {'line': b'writing dependency_links to chassis_interfaces.egg-info/dependency_links.txt\n'}
+[16.974563] (chassis_interfaces) StdoutLine: {'line': b'writing top-level names to chassis_interfaces.egg-info/top_level.txt\n'}
+[16.974753] (chassis_interfaces) StdoutLine: {'line': b"writing manifest file 'chassis_interfaces.egg-info/SOURCES.txt'\n"}
+[17.008117] (-) TimerEvent: {}
+[17.045676] (chassis_interfaces) StdoutLine: {'line': b"reading manifest file 'chassis_interfaces.egg-info/SOURCES.txt'\n"}
+[17.046073] (chassis_interfaces) StdoutLine: {'line': b"writing manifest file 'chassis_interfaces.egg-info/SOURCES.txt'\n"}
+[17.081991] (chassis_interfaces) StdoutLine: {'line': b'[  3%] Built target ament_cmake_python_build_chassis_interfaces_egg\n'}
+[17.108350] (-) TimerEvent: {}
+[17.110418] (chassis_interfaces) StdoutLine: {'line': b'[  4%] Generating C code for ROS interfaces\n'}
+[17.208562] (-) TimerEvent: {}
+[17.308904] (-) TimerEvent: {}
+[17.409374] (-) TimerEvent: {}
+[17.510577] (-) TimerEvent: {}
+[17.610961] (-) TimerEvent: {}
+[17.711478] (-) TimerEvent: {}
+[17.812576] (-) TimerEvent: {}
+[17.912875] (-) TimerEvent: {}
+[18.019613] (-) TimerEvent: {}
+[18.119902] (-) TimerEvent: {}
+[18.220182] (-) TimerEvent: {}
+[18.325581] (-) TimerEvent: {}
+[18.425838] (-) TimerEvent: {}
+[18.469992] (chassis_interfaces) StdoutLine: {'line': b'[  6%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chassis_interfaces/msg/detail/relative_move__description.c.o\n'}
+[18.526082] (-) TimerEvent: {}
+[18.634683] (-) TimerEvent: {}
+[18.736917] (-) TimerEvent: {}
+[18.842663] (-) TimerEvent: {}
+[18.942952] (-) TimerEvent: {}
+[19.045686] (-) TimerEvent: {}
+[19.071727] (chassis_interfaces) StdoutLine: {'line': b'[  7%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chassis_interfaces/msg/detail/servo_command__description.c.o\n'}
+[19.146200] (-) TimerEvent: {}
+[19.250594] (-) TimerEvent: {}
+[19.354051] (-) TimerEvent: {}
+[19.460687] (-) TimerEvent: {}
+[19.567652] (-) TimerEvent: {}
+[19.667932] (-) TimerEvent: {}
+[19.770237] (-) TimerEvent: {}
+[19.816383] (chassis_interfaces) StdoutLine: {'line': b'[  9%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chassis_interfaces/msg/detail/servo_command__functions.c.o\n'}
+[19.875946] (-) TimerEvent: {}
+[19.984620] (-) TimerEvent: {}
+[20.084922] (-) TimerEvent: {}
+[20.189269] (-) TimerEvent: {}
+[20.289715] (-) TimerEvent: {}
+[20.394575] (-) TimerEvent: {}
+[20.424587] (chassis_interfaces) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chassis_interfaces/msg/detail/servo_command__type_support.c.o\n'}
+[20.494749] (-) TimerEvent: {}
+[20.595072] (-) TimerEvent: {}
+[20.661764] (chassis_interfaces) StdoutLine: {'line': b'[ 12%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chassis_interfaces/msg/detail/servo_status__description.c.o\n'}
+[20.695316] (-) TimerEvent: {}
+[20.791365] (chassis_interfaces) StdoutLine: {'line': b'[ 13%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chassis_interfaces/msg/detail/servo_status__functions.c.o\n'}
+[20.795806] (-) TimerEvent: {}
+[20.880209] (chassis_interfaces) StdoutLine: {'line': b'[ 15%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chassis_interfaces/msg/detail/servo_status__type_support.c.o\n'}
+[20.896039] (-) TimerEvent: {}
+[20.949826] (chassis_interfaces) StdoutLine: {'line': b'[ 16%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chassis_interfaces/msg/detail/chassis_status__type_support.c.o\n'}
+[20.996259] (-) TimerEvent: {}
+[21.018964] (chassis_interfaces) StdoutLine: {'line': b'[ 18%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chassis_interfaces/msg/detail/chassis_status__functions.c.o\n'}
+[21.096548] (-) TimerEvent: {}
+[21.104917] (chassis_interfaces) StdoutLine: {'line': b'[ 20%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chassis_interfaces/msg/detail/chassis_status__description.c.o\n'}
+[21.183612] (chassis_interfaces) StdoutLine: {'line': b'[ 21%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chassis_interfaces/msg/detail/relative_move__type_support.c.o\n'}
+[21.196737] (-) TimerEvent: {}
+[21.254415] (chassis_interfaces) StdoutLine: {'line': b'[ 23%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chassis_interfaces/msg/detail/relative_move__functions.c.o\n'}
+[21.296953] (-) TimerEvent: {}
+[21.344185] (chassis_interfaces) StdoutLine: {'line': b'[ 24%] Linking C shared library libchassis_interfaces__rosidl_generator_c.so\n'}
+[21.397603] (-) TimerEvent: {}
+[21.454393] (chassis_interfaces) StdoutLine: {'line': b'[ 24%] Built target chassis_interfaces__rosidl_generator_c\n'}
+[21.497835] (-) TimerEvent: {}
+[21.512798] (chassis_interfaces) StdoutLine: {'line': b'[ 26%] Generating Rust code for ROS interfaces\n'}
+[21.598024] (-) TimerEvent: {}
+[21.698362] (-) TimerEvent: {}
+[21.798739] (-) TimerEvent: {}
+[21.879764] (chassis_interfaces) StdoutLine: {'line': b'[ 26%] Built target chassis_interfaces__rs\n'}
+[21.899237] (-) TimerEvent: {}
+[21.908563] (chassis_interfaces) StdoutLine: {'line': b'[ 27%] Generating C++ type support for eProsima Fast-RTPS\n'}
+[21.999426] (-) TimerEvent: {}
+[22.100827] (-) TimerEvent: {}
+[22.201584] (-) TimerEvent: {}
+[22.302032] (-) TimerEvent: {}
+[22.394578] (chassis_interfaces) StdoutLine: {'line': b'[ 29%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/chassis_interfaces/msg/detail/dds_fastrtps/relative_move__type_support.cpp.o\n'}
+[22.402320] (-) TimerEvent: {}
+[22.503578] (-) TimerEvent: {}
+[22.603878] (-) TimerEvent: {}
+[22.704491] (-) TimerEvent: {}
+[22.805577] (-) TimerEvent: {}
+[22.905858] (-) TimerEvent: {}
+[23.007098] (-) TimerEvent: {}
+[23.019368] (chassis_interfaces) StdoutLine: {'line': b'[ 30%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/chassis_interfaces/msg/detail/dds_fastrtps/servo_command__type_support.cpp.o\n'}
+[23.107268] (-) TimerEvent: {}
+[23.207569] (-) TimerEvent: {}
+[23.308561] (-) TimerEvent: {}
+[23.408847] (-) TimerEvent: {}
+[23.509291] (-) TimerEvent: {}
+[23.569994] (chassis_interfaces) StdoutLine: {'line': b'[ 32%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/chassis_interfaces/msg/detail/dds_fastrtps/servo_status__type_support.cpp.o\n'}
+[23.609498] (-) TimerEvent: {}
+[23.710571] (-) TimerEvent: {}
+[23.810843] (-) TimerEvent: {}
+[23.914641] (-) TimerEvent: {}
+[24.015004] (-) TimerEvent: {}
+[24.115318] (-) TimerEvent: {}
+[24.118943] (chassis_interfaces) StdoutLine: {'line': b'[ 33%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/chassis_interfaces/msg/detail/dds_fastrtps/chassis_status__type_support.cpp.o\n'}
+[24.215533] (-) TimerEvent: {}
+[24.316032] (-) TimerEvent: {}
+[24.416377] (-) TimerEvent: {}
+[24.516717] (-) TimerEvent: {}
+[24.617064] (-) TimerEvent: {}
+[24.666087] (chassis_interfaces) StdoutLine: {'line': b'[ 35%] Linking CXX shared library libchassis_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[24.717277] (-) TimerEvent: {}
+[24.810610] (chassis_interfaces) StdoutLine: {'line': b'[ 35%] Built target chassis_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[24.817428] (-) TimerEvent: {}
+[24.846186] (chassis_interfaces) StdoutLine: {'line': b'[ 36%] Generating C type support for eProsima Fast-RTPS\n'}
+[24.917722] (-) TimerEvent: {}
+[25.018113] (-) TimerEvent: {}
+[25.118455] (-) TimerEvent: {}
+[25.219585] (-) TimerEvent: {}
+[25.319871] (-) TimerEvent: {}
+[25.326666] (chassis_interfaces) StdoutLine: {'line': b'[ 38%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/chassis_interfaces/msg/detail/relative_move__type_support_c.cpp.o\n'}
+[25.420119] (-) TimerEvent: {}
+[25.520571] (-) TimerEvent: {}
+[25.621157] (-) TimerEvent: {}
+[25.722241] (-) TimerEvent: {}
+[25.826690] (-) TimerEvent: {}
+[25.910554] (chassis_interfaces) StdoutLine: {'line': b'[ 40%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/chassis_interfaces/msg/detail/servo_status__type_support_c.cpp.o\n'}
+[25.926882] (-) TimerEvent: {}
+[26.028583] (-) TimerEvent: {}
+[26.128869] (-) TimerEvent: {}
+[26.229159] (-) TimerEvent: {}
+[26.329433] (-) TimerEvent: {}
+[26.429717] (-) TimerEvent: {}
+[26.470033] (chassis_interfaces) StdoutLine: {'line': b'[ 41%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/chassis_interfaces/msg/detail/servo_command__type_support_c.cpp.o\n'}
+[26.530583] (-) TimerEvent: {}
+[26.630874] (-) TimerEvent: {}
+[26.731147] (-) TimerEvent: {}
+[26.831581] (-) TimerEvent: {}
+[26.931944] (-) TimerEvent: {}
+[27.011022] (chassis_interfaces) StdoutLine: {'line': b'[ 43%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/chassis_interfaces/msg/detail/chassis_status__type_support_c.cpp.o\n'}
+[27.033629] (-) TimerEvent: {}
+[27.135592] (-) TimerEvent: {}
+[27.237080] (-) TimerEvent: {}
+[27.337434] (-) TimerEvent: {}
+[27.443602] (-) TimerEvent: {}
+[27.543905] (-) TimerEvent: {}
+[27.646594] (-) TimerEvent: {}
+[27.749009] (-) TimerEvent: {}
+[27.849336] (-) TimerEvent: {}
+[27.952792] (-) TimerEvent: {}
+[28.054600] (-) TimerEvent: {}
+[28.156369] (-) TimerEvent: {}
+[28.261610] (-) TimerEvent: {}
+[28.361926] (-) TimerEvent: {}
+[28.462220] (-) TimerEvent: {}
+[28.496699] (chassis_interfaces) StdoutLine: {'line': b'[ 44%] Linking CXX shared library libchassis_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[28.562530] (-) TimerEvent: {}
+[28.626685] (chassis_interfaces) StdoutLine: {'line': b'[ 44%] Built target chassis_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[28.652422] (chassis_interfaces) StdoutLine: {'line': b'[ 46%] Generating C++ type support dispatch for ROS interfaces\n'}
+[28.662733] (-) TimerEvent: {}
+[28.763020] (-) TimerEvent: {}
+[28.863478] (-) TimerEvent: {}
+[28.963831] (-) TimerEvent: {}
+[29.013563] (chassis_interfaces) StdoutLine: {'line': b'[ 47%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/chassis_interfaces/msg/relative_move__type_support.cpp.o\n'}
+[29.064007] (-) TimerEvent: {}
+[29.164306] (-) TimerEvent: {}
+[29.264738] (-) TimerEvent: {}
+[29.365115] (-) TimerEvent: {}
+[29.391533] (chassis_interfaces) StdoutLine: {'line': b'[ 49%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/chassis_interfaces/msg/servo_status__type_support.cpp.o\n'}
+[29.469356] (-) TimerEvent: {}
+[29.569758] (-) TimerEvent: {}
+[29.673772] (-) TimerEvent: {}
+[29.774075] (-) TimerEvent: {}
+[29.882729] (-) TimerEvent: {}
+[29.983021] (-) TimerEvent: {}
+[30.086601] (-) TimerEvent: {}
+[30.189591] (-) TimerEvent: {}
+[30.291598] (-) TimerEvent: {}
+[30.391902] (-) TimerEvent: {}
+[30.492270] (-) TimerEvent: {}
+[30.592604] (-) TimerEvent: {}
+[30.593781] (chassis_interfaces) StdoutLine: {'line': b'[ 50%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/chassis_interfaces/msg/servo_command__type_support.cpp.o\n'}
+[30.693523] (-) TimerEvent: {}
+[30.793802] (-) TimerEvent: {}
+[30.894353] (-) TimerEvent: {}
+[30.994773] (-) TimerEvent: {}
+[31.070152] (chassis_interfaces) StdoutLine: {'line': b'[ 52%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/chassis_interfaces/msg/chassis_status__type_support.cpp.o\n'}
+[31.095017] (-) TimerEvent: {}
+[31.195377] (-) TimerEvent: {}
+[31.296568] (-) TimerEvent: {}
+[31.396892] (-) TimerEvent: {}
+[31.428405] (chassis_interfaces) StdoutLine: {'line': b'[ 53%] Linking CXX shared library libchassis_interfaces__rosidl_typesupport_cpp.so\n'}
+[31.497117] (-) TimerEvent: {}
+[31.538794] (chassis_interfaces) StdoutLine: {'line': b'[ 53%] Built target chassis_interfaces__rosidl_typesupport_cpp\n'}
+[31.566423] (chassis_interfaces) StdoutLine: {'line': b'[ 55%] Generating C type support dispatch for ROS interfaces\n'}
+[31.597321] (-) TimerEvent: {}
+[31.697773] (-) TimerEvent: {}
+[31.798251] (-) TimerEvent: {}
+[31.898642] (-) TimerEvent: {}
+[31.905357] (chassis_interfaces) StdoutLine: {'line': b'[ 56%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/chassis_interfaces/msg/relative_move__type_support.cpp.o\n'}
+[31.998575] (chassis_interfaces) StdoutLine: {'line': b'[ 58%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/chassis_interfaces/msg/servo_status__type_support.cpp.o\n'}
+[31.998952] (-) TimerEvent: {}
+[32.088060] (chassis_interfaces) StdoutLine: {'line': b'[ 60%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/chassis_interfaces/msg/servo_command__type_support.cpp.o\n'}
+[32.099212] (-) TimerEvent: {}
+[32.178929] (chassis_interfaces) StdoutLine: {'line': b'[ 61%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/chassis_interfaces/msg/chassis_status__type_support.cpp.o\n'}
+[32.199400] (-) TimerEvent: {}
+[32.270124] (chassis_interfaces) StdoutLine: {'line': b'[ 63%] Linking CXX shared library libchassis_interfaces__rosidl_typesupport_c.so\n'}
+[32.299620] (-) TimerEvent: {}
+[32.369960] (chassis_interfaces) StdoutLine: {'line': b'[ 63%] Built target chassis_interfaces__rosidl_typesupport_c\n'}
+[32.396833] (chassis_interfaces) StdoutLine: {'line': b'[ 64%] Generating C introspection for ROS interfaces\n'}
+[32.399919] (-) TimerEvent: {}
+[32.500217] (-) TimerEvent: {}
+[32.600605] (-) TimerEvent: {}
+[32.700959] (-) TimerEvent: {}
+[32.801301] (-) TimerEvent: {}
+[32.836659] (chassis_interfaces) StdoutLine: {'line': b'[ 66%] Building C object CMakeFiles/chassis_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/chassis_interfaces/msg/detail/relative_move__type_support.c.o\n'}
+[32.901593] (-) TimerEvent: {}
+[32.925433] (chassis_interfaces) StdoutLine: {'line': b'[ 67%] Building C object CMakeFiles/chassis_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/chassis_interfaces/msg/detail/servo_status__type_support.c.o\n'}
+[33.001840] (-) TimerEvent: {}
+[33.002854] (chassis_interfaces) StdoutLine: {'line': b'[ 69%] Building C object CMakeFiles/chassis_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/chassis_interfaces/msg/detail/servo_command__type_support.c.o\n'}
+[33.079331] (chassis_interfaces) StdoutLine: {'line': b'[ 70%] Building C object CMakeFiles/chassis_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/chassis_interfaces/msg/detail/chassis_status__type_support.c.o\n'}
+[33.102045] (-) TimerEvent: {}
+[33.156112] (chassis_interfaces) StdoutLine: {'line': b'[ 72%] Linking C shared library libchassis_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[33.202297] (-) TimerEvent: {}
+[33.237842] (chassis_interfaces) StdoutLine: {'line': b'[ 72%] Built target chassis_interfaces__rosidl_typesupport_introspection_c\n'}
+[33.264780] (chassis_interfaces) StdoutLine: {'line': b'[ 73%] Generating C++ introspection for ROS interfaces\n'}
+[33.302547] (-) TimerEvent: {}
+[33.402896] (-) TimerEvent: {}
+[33.503211] (-) TimerEvent: {}
+[33.603611] (-) TimerEvent: {}
+[33.694021] (chassis_interfaces) StdoutLine: {'line': b'[ 75%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/chassis_interfaces/msg/detail/relative_move__type_support.cpp.o\n'}
+[33.704575] (-) TimerEvent: {}
+[33.804843] (-) TimerEvent: {}
+[33.905152] (-) TimerEvent: {}
+[34.007781] (-) TimerEvent: {}
+[34.104668] (chassis_interfaces) StdoutLine: {'line': b'[ 76%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/chassis_interfaces/msg/detail/servo_status__type_support.cpp.o\n'}
+[34.107956] (-) TimerEvent: {}
+[34.208544] (-) TimerEvent: {}
+[34.309005] (-) TimerEvent: {}
+[34.409352] (-) TimerEvent: {}
+[34.472634] (chassis_interfaces) StdoutLine: {'line': b'[ 78%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/chassis_interfaces/msg/detail/servo_command__type_support.cpp.o\n'}
+[34.509616] (-) TimerEvent: {}
+[34.610219] (-) TimerEvent: {}
+[34.710576] (-) TimerEvent: {}
+[34.810923] (-) TimerEvent: {}
+[34.840883] (chassis_interfaces) StdoutLine: {'line': b'[ 80%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/chassis_interfaces/msg/detail/chassis_status__type_support.cpp.o\n'}
+[34.911106] (-) TimerEvent: {}
+[35.011545] (-) TimerEvent: {}
+[35.112049] (-) TimerEvent: {}
+[35.206675] (chassis_interfaces) StdoutLine: {'line': b'[ 81%] Linking CXX shared library libchassis_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[35.212262] (-) TimerEvent: {}
+[35.312593] (-) TimerEvent: {}
+[35.317416] (chassis_interfaces) StdoutLine: {'line': b'[ 81%] Built target chassis_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[35.371973] (chassis_interfaces) StdoutLine: {'line': b'[ 81%] Built target chassis_interfaces\n'}
+[35.412890] (-) TimerEvent: {}
+[35.426812] (chassis_interfaces) StdoutLine: {'line': b'[ 83%] Generating Python code for ROS interfaces\n'}
+[35.513104] (-) TimerEvent: {}
+[35.613479] (-) TimerEvent: {}
+[35.713875] (-) TimerEvent: {}
+[35.814162] (-) TimerEvent: {}
+[35.914542] (-) TimerEvent: {}
+[36.014843] (-) TimerEvent: {}
+[36.074100] (chassis_interfaces) StdoutLine: {'line': b'[ 83%] Built target chassis_interfaces__py\n'}
+[36.115080] (-) TimerEvent: {}
+[36.129398] (chassis_interfaces) StdoutLine: {'line': b'[ 84%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_py.dir/rosidl_generator_py/chassis_interfaces/msg/_relative_move_s.c.o\n'}
+[36.215370] (-) TimerEvent: {}
+[36.315668] (-) TimerEvent: {}
+[36.379105] (chassis_interfaces) StdoutLine: {'line': b'[ 86%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_py.dir/rosidl_generator_py/chassis_interfaces/msg/_servo_status_s.c.o\n'}
+[36.415962] (-) TimerEvent: {}
+[36.516269] (-) TimerEvent: {}
+[36.563326] (chassis_interfaces) StdoutLine: {'line': b'[ 87%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_py.dir/rosidl_generator_py/chassis_interfaces/msg/_servo_command_s.c.o\n'}
+[36.616509] (-) TimerEvent: {}
+[36.717066] (-) TimerEvent: {}
+[36.745674] (chassis_interfaces) StdoutLine: {'line': b'[ 89%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_py.dir/rosidl_generator_py/chassis_interfaces/msg/_chassis_status_s.c.o\n'}
+[36.817295] (-) TimerEvent: {}
+[36.917636] (-) TimerEvent: {}
+[36.938150] (chassis_interfaces) StdoutLine: {'line': b'[ 90%] Linking C shared library libchassis_interfaces__rosidl_generator_py.so\n'}
+[37.018577] (-) TimerEvent: {}
+[37.044026] (chassis_interfaces) StdoutLine: {'line': b'[ 90%] Built target chassis_interfaces__rosidl_generator_py\n'}
+[37.099220] (chassis_interfaces) StdoutLine: {'line': b'[ 92%] Building C object CMakeFiles/chassis_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/chassis_interfaces/_chassis_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o\n'}
+[37.118760] (-) TimerEvent: {}
+[37.219169] (-) TimerEvent: {}
+[37.308660] (chassis_interfaces) StdoutLine: {'line': b'[ 93%] Linking C shared module rosidl_generator_py/chassis_interfaces/chassis_interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[37.319388] (-) TimerEvent: {}
+[37.393821] (chassis_interfaces) StdoutLine: {'line': b'[ 93%] Built target chassis_interfaces_s__rosidl_typesupport_fastrtps_c\n'}
+[37.419709] (-) TimerEvent: {}
+[37.450181] (chassis_interfaces) StdoutLine: {'line': b'[ 95%] Building C object CMakeFiles/chassis_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/chassis_interfaces/_chassis_interfaces_s.ep.rosidl_typesupport_c.c.o\n'}
+[37.519933] (-) TimerEvent: {}
+[37.620251] (-) TimerEvent: {}
+[37.628014] (chassis_interfaces) StdoutLine: {'line': b'[ 96%] Linking C shared module rosidl_generator_py/chassis_interfaces/chassis_interfaces_s__rosidl_typesupport_c.so\n'}
+[37.710101] (chassis_interfaces) StdoutLine: {'line': b'[ 96%] Built target chassis_interfaces_s__rosidl_typesupport_c\n'}
+[37.720456] (-) TimerEvent: {}
+[37.765901] (chassis_interfaces) StdoutLine: {'line': b'[ 98%] Building C object CMakeFiles/chassis_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/chassis_interfaces/_chassis_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o\n'}
+[37.820750] (-) TimerEvent: {}
+[37.921058] (-) TimerEvent: {}
+[37.953891] (chassis_interfaces) StdoutLine: {'line': b'[100%] Linking C shared module rosidl_generator_py/chassis_interfaces/chassis_interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[38.021295] (-) TimerEvent: {}
+[38.035263] (chassis_interfaces) StdoutLine: {'line': b'[100%] Built target chassis_interfaces_s__rosidl_typesupport_introspection_c\n'}
+[38.061208] (chassis_interfaces) CommandEnded: {'returncode': 0}
+[38.062415] (chassis_interfaces) JobProgress: {'identifier': 'chassis_interfaces', 'progress': 'install'}
+[38.083212] (chassis_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces'], 'cwd': '/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/v123456', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'CODEX_CI': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'v123456', 'SNAP_COMMON': '/var/snap/code/common', 'CODEX_INTERNAL_ORIGINATOR_OVERRIDE': 'codex_vscode', 'VSCODE_NLS_CONFIG': '{"userLocale":"en-us","osLocale":"zh-cn","resolvedLanguage":"en","defaultMessagesFile":"/snap/code/268/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}', 'FONTCONFIG_PATH': '/etc/fonts', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'GIO_MODULE_DIR': '/home/v123456/snap/code/common/.cache/gio-modules', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'XDG_SESSION_TYPE': 'x11', 'DEBUG': 'release', 'SNAP_UID': '1000', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/home/v123456/ros2_ws/install/turtlesim/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/v123456', 'CHROME_DESKTOP': 'code_code.desktop', 'SNAP_LIBRARY_PATH': '/var/lib/snapd/lib/gl:/var/lib/snapd/lib/gl32', 'SNAP_APP_DESKTOP_FILE': '/var/lib/snapd/desktop/applications/code_code.desktop', 'DESKTOP_SESSION': 'ubuntu', 'SNAP_USER_DATA': '/home/v123456/snap/code/268', 'GTK_PATH': '/snap/code/268/usr/lib/x86_64-linux-gnu/gtk-3.0', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-6611375e-1.14-main.sock', 'GTK_IM_MODULE_FILE': '/home/v123456/snap/code/common/.cache/immodules/immodules.cache', 'GIO_LAUNCHED_DESKTOP_FILE': '/var/lib/snapd/desktop/applications/code_code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'cat', 'MANAGERPID': '2566', 'LC_CTYPE': 'C.UTF-8', 'SYSTEMD_EXEC_PID': '2869', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'SNAP_REVISION': '268', 'COLORTERM': '', 'SNAP_APP_COMMON_ID': 'code.desktop', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '15194', '_colcon_cd_root': '/opt/ros/jazzy/', 'VSCODE_CRASH_REPORTER_PROCESS_TYPE': 'extensionHost', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'VSCODE_L10N_BUNDLE_LOCATION': '', 'COLCON_PREFIX_PATH': '/home/v123456/ros2_ws/install', 'CODEX_PERMISSION_PROFILE': ':workspace', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'v123456', 'SNAP_CONTEXT': '6k3WDjUHfR4i_hBk88MY5N5CtjgLyG8dmQ0eVUBGasPSM-Pgssnn', 'JOURNAL_STREAM': '10:30771', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'SNAP_VERSION': '2a59476c', 'CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS': '1', 'XDG_DATA_DIRS_VSCODE_SNAP_ORIG': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'RUST_LOG': 'warn', 'USERNAME': 'v123456', 'TERM': 'dumb', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'SNAP_INSTANCE_NAME': 'code', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'PATH': '/usr/bin:/bin:/home/v123456/.local/bin:/home/v123456/.local/bin:/home/v123456/.codex/tmp/arg0/codex-arg0h5PkIX:/home/v123456/.local/bin:/home/v123456/.local/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/v123456/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/v123456/.local/bin:/home/v123456/.local/bin:/home/v123456/.local/bin:/home/v123456/.vscode/extensions/openai.chatgpt-26.1007.21434-linux-x64/bin/linux-x86_64:/home/v123456/.local/bin:/home/v123456/.local/bin', 'SESSION_MANAGER': 'local/v123456:@/tmp/.ICE-unix/2825,unix/v123456:/tmp/.ICE-unix/2825', 'CODEX_VERSION': '0.162.0-alpha.17.2', 'GTK_EXE_PREFIX': '/snap/code/268/usr', 'CODEX_SESSION_ID': '01a12de7-d91a-75b2-a081-031590c11869', 'INVOCATION_ID': '62b5392a56d24c4bb7995c85917dd3e7', 'VSCODE_NODE_COMPILE_CACHE_ROOT': '/snap/code/268/usr/share/code/resources/app/node-compile-cache', 'XDG_MENU_PREFIX': 'gnome-', 'SNAP_DATA': '/var/snap/code/268', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'LOCPATH': '/snap/code/268/usr/lib/locale', 'CODEX_SANDBOX_NETWORK_DISABLED': '1', 'LANG': 'C.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'GH_PAGER': 'cat', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'SNAP_USER_COMMON': '/home/v123456/snap/code/common', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'GSETTINGS_SCHEMA_DIR': '/home/v123456/snap/code/268/.local/share/glib-2.0/schemas', 'SNAP_ARCH': 'amd64', 'AMENT_PREFIX_PATH': '/home/v123456/ros2_ws/install/turtlesim:/home/v123456/ros2_ws/install/turtle_publisher_py:/home/v123456/ros2_ws/install/py_pubsub:/opt/ros/jazzy', 'SNAP_COOKIE': '6k3WDjUHfR4i_hBk88MY5N5CtjgLyG8dmQ0eVUBGasPSM-Pgssnn', 'SHELL': '/bin/bash', 'GDK_PIXBUF_MODULEDIR': '/snap/code/268/usr/lib/x86_64-linux-gnu/gdk-pixbuf-2.0/2.10.0/loaders', 'QT_ACCESSIBILITY': '1', 'ELECTRON_RUN_AS_NODE': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'FONTCONFIG_FILE': '/etc/fonts/fonts.conf', 'SNAP_NAME': 'code', 'CODEX_THREAD_ID': '01a12de7-d91a-75b2-a081-031590c11869', 'GDK_PIXBUF_MODULE_FILE': '/home/v123456/snap/code/common/.cache/gdk-pixbuf-loaders.cache', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'SNAP_LAUNCHER_ARCH_TRIPLET': 'x86_64-linux-gnu', 'GIT_PAGER': 'cat', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces', 'VSCODE_CLI': '1', 'LC_ALL': 'C.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'SNAP_REAL_HOME': '/home/v123456', 'VSCODE_CODE_CACHE_PATH': '/home/v123456/.config/Code/CachedData/2a59476c9bfcb90b3ddc372c36762471b7dfad1c', 'XDG_DATA_DIRS': '/home/v123456/snap/code/268/.local/share:/home/v123456/snap/code/268:/snap/code/268/usr/share:/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'SNAP_EUID': '1000', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/v123456/ros2_ws/install/turtlesim/lib/python3.12/site-packages:/home/v123456/ros2_ws/install/turtle_publisher_py/lib/python3.12/site-packages:/home/v123456/ros2_ws/install/py_pubsub/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'SNAP': '/snap/code/268', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'ELECTRON_NO_ATTACH_CONSOLE': '1', 'SNAP_APP_NAME': 'code', 'CMAKE_PREFIX_PATH': '/home/v123456/ros2_ws/install/turtlesim:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/v123456/ros2_ws/install/turtle_publisher_py:/home/v123456/ros2_ws/install/py_pubsub:/opt/ros/jazzy', 'VSCODE_PID': '15254'}), 'shell': False}
+[38.104979] (chassis_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[38.105316] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/ament_index/resource_index/rosidl_interfaces/chassis_interfaces\n'}
+[38.105543] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/msg/RelativeMove.json\n'}
+[38.106037] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/msg/ChassisStatus.json\n'}
+[38.106458] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/msg/ServoCommand.json\n'}
+[38.106646] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/msg/ServoStatus.json\n'}
+[38.106832] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces\n'}
+[38.107092] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg\n'}
+[38.107623] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/relative_move.h\n'}
+[38.107791] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[38.107990] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail\n'}
+[38.108491] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__type_support.c\n'}
+[38.108860] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__struct.h\n'}
+[38.109025] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__description.c\n'}
+[38.109509] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__description.c\n'}
+[38.109666] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__functions.c\n'}
+[38.110171] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__type_support.c\n'}
+[38.110387] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__functions.c\n'}
+[38.110618] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__struct.h\n'}
+[38.110921] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__type_support.c\n'}
+[38.111140] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__functions.h\n'}
+[38.111894] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__description.c\n'}
+[38.112062] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__type_support.h\n'}
+[38.112334] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__type_support.h\n'}
+[38.112673] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__struct.h\n'}
+[38.112981] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__functions.c\n'}
+[38.113196] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__functions.h\n'}
+[38.113801] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__type_support.h\n'}
+[38.114060] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__functions.h\n'}
+[38.114265] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__type_support.h\n'}
+[38.114721] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__functions.c\n'}
+[38.115014] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__type_support.c\n'}
+[38.115285] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__description.c\n'}
+[38.115609] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__struct.h\n'}
+[38.116070] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__functions.h\n'}
+[38.116373] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/chassis_status.h\n'}
+[38.116617] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/servo_command.h\n'}
+[38.117040] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/servo_status.h\n'}
+[38.117187] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/environment/library_path.sh\n'}
+[38.117351] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/environment/library_path.dsv\n'}
+[38.117562] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_generator_c.so\n'}
+[38.119037] (chassis_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_generator_c.so" to ""\n'}
+[38.119275] (chassis_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces\n'}
+[38.119904] (chassis_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg\n'}
+[38.120068] (chassis_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail\n'}
+[38.120224] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__rosidl_typesupport_fastrtps_c.h\n'}
+[38.120396] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__rosidl_typesupport_fastrtps_c.h\n'}
+[38.120632] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__rosidl_typesupport_fastrtps_c.h\n'}
+[38.121039] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__rosidl_typesupport_fastrtps_c.h\n'}
+[38.121222] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[38.121368] (-) TimerEvent: {}
+[38.121422] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[38.123882] (chassis_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[38.124092] (chassis_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces\n'}
+[38.124332] (chassis_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg\n'}
+[38.125019] (chassis_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail\n'}
+[38.125183] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__type_support.c\n'}
+[38.125388] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__rosidl_typesupport_introspection_c.h\n'}
+[38.125609] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__type_support.c\n'}
+[38.125753] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__type_support.c\n'}
+[38.126217] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__rosidl_typesupport_introspection_c.h\n'}
+[38.126371] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__rosidl_typesupport_introspection_c.h\n'}
+[38.126560] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__rosidl_typesupport_introspection_c.h\n'}
+[38.126713] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__type_support.c\n'}
+[38.126893] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[38.127089] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[38.127814] (chassis_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_typesupport_introspection_c.so" to ""\n'}
+[38.128253] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_typesupport_c.so\n'}
+[38.130054] (chassis_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_typesupport_c.so" to ""\n'}
+[38.130607] (chassis_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces\n'}
+[38.130892] (chassis_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg\n'}
+[38.131369] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/servo_command.hpp\n'}
+[38.131576] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/relative_move.hpp\n'}
+[38.131751] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[38.131997] (chassis_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail\n'}
+[38.132188] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__builder.hpp\n'}
+[38.132850] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__type_support.hpp\n'}
+[38.133122] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__traits.hpp\n'}
+[38.133353] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__traits.hpp\n'}
+[38.133853] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__builder.hpp\n'}
+[38.134245] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__struct.hpp\n'}
+[38.134556] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__struct.hpp\n'}
+[38.134945] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__type_support.hpp\n'}
+[38.135112] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__builder.hpp\n'}
+[38.135863] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__traits.hpp\n'}
+[38.136049] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__type_support.hpp\n'}
+[38.136208] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__struct.hpp\n'}
+[38.136652] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__builder.hpp\n'}
+[38.136866] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__struct.hpp\n'}
+[38.137440] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__type_support.hpp\n'}
+[38.137721] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__traits.hpp\n'}
+[38.137945] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/servo_status.hpp\n'}
+[38.138123] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/chassis_status.hpp\n'}
+[38.139340] (chassis_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces\n'}
+[38.139553] (chassis_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg\n'}
+[38.139772] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[38.139933] (chassis_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail\n'}
+[38.140094] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[38.140261] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[38.140421] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[38.140624] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[38.140771] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/dds_fastrtps\n'}
+[38.140925] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[38.141855] (chassis_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[38.142061] (chassis_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces\n'}
+[38.142697] (chassis_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg\n'}
+[38.143110] (chassis_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail\n'}
+[38.143949] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[38.144110] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__type_support.cpp\n'}
+[38.144270] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[38.144511] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__rosidl_typesupport_introspection_cpp.hpp\n'}
+[38.144674] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__type_support.cpp\n'}
+[38.144932] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__type_support.cpp\n'}
+[38.145104] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__type_support.cpp\n'}
+[38.145272] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__rosidl_typesupport_introspection_cpp.hpp\n'}
+[38.145455] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[38.146008] (chassis_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[38.146217] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_typesupport_cpp.so\n'}
+[38.147698] (chassis_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_typesupport_cpp.so" to ""\n'}
+[38.148332] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/environment/pythonpath.sh\n'}
+[38.149239] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/environment/pythonpath.dsv\n'}
+[38.149560] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces-0.1.0-py3.12.egg-info\n'}
+[38.149798] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces-0.1.0-py3.12.egg-info/PKG-INFO\n'}
+[38.150044] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces-0.1.0-py3.12.egg-info/top_level.txt\n'}
+[38.150213] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces-0.1.0-py3.12.egg-info/SOURCES.txt\n'}
+[38.150769] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces-0.1.0-py3.12.egg-info/dependency_links.txt\n'}
+[38.151178] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces\n'}
+[38.151841] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/_chassis_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[38.152043] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/_chassis_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[38.152296] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/_chassis_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[38.152556] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/chassis_interfaces_s__rosidl_typesupport_c.so\n'}
+[38.152820] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/chassis_interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[38.153018] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/__init__.py\n'}
+[38.153551] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/chassis_interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[38.154158] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg\n'}
+[38.154575] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg/_servo_status_s.c\n'}
+[38.154855] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg/_chassis_status.py\n'}
+[38.155451] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg/_relative_move.py\n'}
+[38.155708] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg/_servo_status.py\n'}
+[38.155864] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg/_servo_command_s.c\n'}
+[38.156030] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg/__init__.py\n'}
+[38.156191] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg/_relative_move_s.c\n'}
+[38.156349] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg/_chassis_status_s.c\n'}
+[38.156539] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg/_servo_command.py\n'}
+[38.212905] (chassis_interfaces) StdoutLine: {'line': b"Listing '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces'...\n"}
+[38.213174] (chassis_interfaces) StdoutLine: {'line': b"Compiling '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/__init__.py'...\n"}
+[38.213343] (chassis_interfaces) StdoutLine: {'line': b"Listing '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg'...\n"}
+[38.213590] (chassis_interfaces) StdoutLine: {'line': b"Compiling '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg/__init__.py'...\n"}
+[38.213801] (chassis_interfaces) StdoutLine: {'line': b"Compiling '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg/_chassis_status.py'...\n"}
+[38.214074] (chassis_interfaces) StdoutLine: {'line': b"Compiling '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg/_relative_move.py'...\n"}
+[38.214240] (chassis_interfaces) StdoutLine: {'line': b"Compiling '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg/_servo_command.py'...\n"}
+[38.214402] (chassis_interfaces) StdoutLine: {'line': b"Compiling '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg/_servo_status.py'...\n"}
+[38.217662] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/chassis_interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[38.220139] (chassis_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/chassis_interfaces_s__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[38.220986] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/chassis_interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[38.221569] (-) TimerEvent: {}
+[38.223136] (chassis_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/chassis_interfaces_s__rosidl_typesupport_introspection_c.so" to ""\n'}
+[38.223959] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/chassis_interfaces_s__rosidl_typesupport_c.so\n'}
+[38.226122] (chassis_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/chassis_interfaces_s__rosidl_typesupport_c.so" to ""\n'}
+[38.226297] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_generator_py.so\n'}
+[38.228552] (chassis_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_generator_py.so" to ""\n'}
+[38.228725] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/ament_index/resource_index/rust_packages/chassis_interfaces\n'}
+[38.229029] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/rust\n'}
+[38.229457] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/rust/build.rs\n'}
+[38.229695] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/rust/Cargo.toml\n'}
+[38.229998] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/rust/src\n'}
+[38.230212] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/rust/src/lib.rs\n'}
+[38.230729] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/rust/src/msg.rs\n'}
+[38.230876] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/rust/src/msg\n'}
+[38.231449] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/rust/src/msg/rmw.rs\n'}
+[38.232097] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/msg/RelativeMove.idl\n'}
+[38.232579] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/msg/ChassisStatus.idl\n'}
+[38.232844] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/msg/ServoCommand.idl\n'}
+[38.233324] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/msg/ServoStatus.idl\n'}
+[38.234123] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/msg/RelativeMove.msg\n'}
+[38.234346] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/msg/ChassisStatus.msg\n'}
+[38.234582] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/msg/ServoCommand.msg\n'}
+[38.235035] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/msg/ServoStatus.msg\n'}
+[38.235293] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/ament_index/resource_index/package_run_dependencies/chassis_interfaces\n'}
+[38.235618] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/ament_index/resource_index/parent_prefix_path/chassis_interfaces\n'}
+[38.236273] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/environment/ament_prefix_path.sh\n'}
+[38.236569] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/environment/ament_prefix_path.dsv\n'}
+[38.236724] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/environment/path.sh\n'}
+[38.238267] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/environment/path.dsv\n'}
+[38.238436] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/local_setup.bash\n'}
+[38.238663] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/local_setup.sh\n'}
+[38.239851] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/local_setup.zsh\n'}
+[38.240183] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/local_setup.dsv\n'}
+[38.240641] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/package.dsv\n'}
+[38.240875] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/ament_index/resource_index/packages/chassis_interfaces\n'}
+[38.241093] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/export_chassis_interfaces__rosidl_generator_cExport.cmake\n'}
+[38.241286] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/export_chassis_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[38.241607] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/export_chassis_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[38.241886] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/export_chassis_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[38.242136] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/chassis_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[38.242533] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/chassis_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[38.243341] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/chassis_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[38.243704] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/chassis_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[38.244415] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/export_chassis_interfaces__rosidl_generator_cppExport.cmake\n'}
+[38.244749] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/export_chassis_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[38.244978] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/export_chassis_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[38.245398] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/chassis_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[38.245725] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/chassis_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[38.245953] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/chassis_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[38.246203] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/chassis_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[38.246800] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/export_chassis_interfaces__rosidl_generator_pyExport.cmake\n'}
+[38.246956] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/export_chassis_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[38.247132] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[38.247303] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[38.247489] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[38.247644] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[38.247828] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[38.248014] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[38.248174] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[38.248355] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[38.248628] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/chassis_interfacesConfig.cmake\n'}
+[38.248791] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/chassis_interfacesConfig-version.cmake\n'}
+[38.248954] (chassis_interfaces) StdoutLine: {'line': b'-- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/package.xml\n'}
+[38.250394] (chassis_interfaces) CommandEnded: {'returncode': 0}
+[38.278507] (chassis_interfaces) JobEnded: {'identifier': 'chassis_interfaces', 'rc': 0}
+[38.279834] (-) EventReactorShutdown: {}

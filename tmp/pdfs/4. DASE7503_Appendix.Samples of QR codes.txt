@@ -1,0 +1,26 @@
+Appendix: Samples of QR Codes
+                QR Code         Decoded QR Code
+
+
+
+
+ START                              START
+
+
+
+
+  RACK                          RACKA_4X6M
+   A
+
+  RACK                          RACKB_AM9L
+    B
+
+  RACK                          RACKC_K8Y3
+    C
+D     RACKD_R983
+
+
+
+
+END      END
+

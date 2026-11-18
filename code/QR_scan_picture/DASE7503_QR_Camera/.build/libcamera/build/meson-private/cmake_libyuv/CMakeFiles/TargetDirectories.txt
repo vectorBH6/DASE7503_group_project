@@ -1,0 +1,2 @@
+/home/pi/QR_scan_picture/DASE7503_QR_Camera/.build/libcamera/build/meson-private/cmake_libyuv/CMakeFiles/edit_cache.dir
+/home/pi/QR_scan_picture/DASE7503_QR_Camera/.build/libcamera/build/meson-private/cmake_libyuv/CMakeFiles/rebuild_cache.dir

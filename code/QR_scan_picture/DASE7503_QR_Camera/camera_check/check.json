@@ -1,0 +1,21 @@
+{
+  "source": {
+    "kind": "csi",
+    "device": null,
+    "width": 1280,
+    "height": 720,
+    "fps": 15,
+    "clock": "gstreamer-monotonic",
+    "timestamp_source": "buffer-pts",
+    "autofocus_requested": false
+  },
+  "frames_received": 3,
+  "image_shape": [
+    720,
+    1280,
+    3
+  ],
+  "frame_age_ms": 50.53,
+  "opencv": "4.10.0",
+  "numpy": "2.3.5"
+}

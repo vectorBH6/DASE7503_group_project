@@ -1,0 +1,341 @@
+[0.035s] Invoking command in '/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/v123456/ros2_ws/install/turtle_publisher_py:/home/v123456/ros2_ws/install/py_pubsub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/extra_ros_packages/chassis_interfaces -DCMAKE_INSTALL_PREFIX=/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces
+[0.227s] -- The C compiler identification is GNU 13.3.0
+[0.386s] -- The CXX compiler identification is GNU 13.3.0
+[0.438s] -- Detecting C compiler ABI info
+[0.768s] -- Detecting C compiler ABI info - done
+[0.785s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.785s] -- Detecting C compile features
+[0.786s] -- Detecting C compile features - done
+[0.824s] -- Detecting CXX compiler ABI info
+[1.218s] -- Detecting CXX compiler ABI info - done
+[1.225s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.231s] -- Detecting CXX compile features
+[1.231s] -- Detecting CXX compile features - done
+[1.272s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.599s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.947s] -- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[1.985s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.197s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.390s] -- Found rosidl_adapter: 4.6.9 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[3.451s] -- Found ament_cmake_ros: 0.12.1 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[5.597s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[9.504s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[9.605s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[10.302s] -- Found PythonExtra: /usr/bin/python3  
+[11.401s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[11.652s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[11.713s] -- Configuring done (11.6s)
+[12.042s] -- Generating done (0.3s)
+[12.137s] -- Build files have been written to: /home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces
+[12.218s] Invoked command in '/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/v123456/ros2_ws/install/turtle_publisher_py:/home/v123456/ros2_ws/install/py_pubsub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/extra_ros_packages/chassis_interfaces -DCMAKE_INSTALL_PREFIX=/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces
+[12.219s] Invoking command in '/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/v123456/ros2_ws/install/turtle_publisher_py:/home/v123456/ros2_ws/install/py_pubsub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces -- -j8 -l8
+[12.837s] [  1%] Generating type hashes for ROS interfaces
+[13.321s] [  1%] Built target chassis_interfaces__rosidl_generator_type_description
+[13.661s] [  1%] Built target ament_cmake_python_copy_chassis_interfaces
+[13.895s] [  3%] Generating C++ code for ROS interfaces
+[16.652s] [  3%] Built target chassis_interfaces__cpp
+[16.947s] running egg_info
+[16.948s] creating chassis_interfaces.egg-info
+[16.973s] writing chassis_interfaces.egg-info/PKG-INFO
+[16.974s] writing dependency_links to chassis_interfaces.egg-info/dependency_links.txt
+[16.974s] writing top-level names to chassis_interfaces.egg-info/top_level.txt
+[16.975s] writing manifest file 'chassis_interfaces.egg-info/SOURCES.txt'
+[17.046s] reading manifest file 'chassis_interfaces.egg-info/SOURCES.txt'
+[17.046s] writing manifest file 'chassis_interfaces.egg-info/SOURCES.txt'
+[17.082s] [  3%] Built target ament_cmake_python_build_chassis_interfaces_egg
+[17.110s] [  4%] Generating C code for ROS interfaces
+[18.470s] [  6%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chassis_interfaces/msg/detail/relative_move__description.c.o
+[19.072s] [  7%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chassis_interfaces/msg/detail/servo_command__description.c.o
+[19.816s] [  9%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chassis_interfaces/msg/detail/servo_command__functions.c.o
+[20.425s] [ 10%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chassis_interfaces/msg/detail/servo_command__type_support.c.o
+[20.662s] [ 12%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chassis_interfaces/msg/detail/servo_status__description.c.o
+[20.791s] [ 13%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chassis_interfaces/msg/detail/servo_status__functions.c.o
+[20.880s] [ 15%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chassis_interfaces/msg/detail/servo_status__type_support.c.o
+[20.950s] [ 16%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chassis_interfaces/msg/detail/chassis_status__type_support.c.o
+[21.019s] [ 18%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chassis_interfaces/msg/detail/chassis_status__functions.c.o
+[21.105s] [ 20%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chassis_interfaces/msg/detail/chassis_status__description.c.o
+[21.184s] [ 21%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chassis_interfaces/msg/detail/relative_move__type_support.c.o
+[21.254s] [ 23%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chassis_interfaces/msg/detail/relative_move__functions.c.o
+[21.344s] [ 24%] Linking C shared library libchassis_interfaces__rosidl_generator_c.so
+[21.454s] [ 24%] Built target chassis_interfaces__rosidl_generator_c
+[21.514s] [ 26%] Generating Rust code for ROS interfaces
+[21.880s] [ 26%] Built target chassis_interfaces__rs
+[21.909s] [ 27%] Generating C++ type support for eProsima Fast-RTPS
+[22.395s] [ 29%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/chassis_interfaces/msg/detail/dds_fastrtps/relative_move__type_support.cpp.o
+[23.019s] [ 30%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/chassis_interfaces/msg/detail/dds_fastrtps/servo_command__type_support.cpp.o
+[23.570s] [ 32%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/chassis_interfaces/msg/detail/dds_fastrtps/servo_status__type_support.cpp.o
+[24.119s] [ 33%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/chassis_interfaces/msg/detail/dds_fastrtps/chassis_status__type_support.cpp.o
+[24.666s] [ 35%] Linking CXX shared library libchassis_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[24.811s] [ 35%] Built target chassis_interfaces__rosidl_typesupport_fastrtps_cpp
+[24.846s] [ 36%] Generating C type support for eProsima Fast-RTPS
+[25.327s] [ 38%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/chassis_interfaces/msg/detail/relative_move__type_support_c.cpp.o
+[25.911s] [ 40%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/chassis_interfaces/msg/detail/servo_status__type_support_c.cpp.o
+[26.470s] [ 41%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/chassis_interfaces/msg/detail/servo_command__type_support_c.cpp.o
+[27.011s] [ 43%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/chassis_interfaces/msg/detail/chassis_status__type_support_c.cpp.o
+[28.497s] [ 44%] Linking CXX shared library libchassis_interfaces__rosidl_typesupport_fastrtps_c.so
+[28.627s] [ 44%] Built target chassis_interfaces__rosidl_typesupport_fastrtps_c
+[28.652s] [ 46%] Generating C++ type support dispatch for ROS interfaces
+[29.014s] [ 47%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/chassis_interfaces/msg/relative_move__type_support.cpp.o
+[29.392s] [ 49%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/chassis_interfaces/msg/servo_status__type_support.cpp.o
+[30.594s] [ 50%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/chassis_interfaces/msg/servo_command__type_support.cpp.o
+[31.070s] [ 52%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/chassis_interfaces/msg/chassis_status__type_support.cpp.o
+[31.428s] [ 53%] Linking CXX shared library libchassis_interfaces__rosidl_typesupport_cpp.so
+[31.539s] [ 53%] Built target chassis_interfaces__rosidl_typesupport_cpp
+[31.566s] [ 55%] Generating C type support dispatch for ROS interfaces
+[31.905s] [ 56%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/chassis_interfaces/msg/relative_move__type_support.cpp.o
+[31.999s] [ 58%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/chassis_interfaces/msg/servo_status__type_support.cpp.o
+[32.088s] [ 60%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/chassis_interfaces/msg/servo_command__type_support.cpp.o
+[32.179s] [ 61%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/chassis_interfaces/msg/chassis_status__type_support.cpp.o
+[32.270s] [ 63%] Linking CXX shared library libchassis_interfaces__rosidl_typesupport_c.so
+[32.370s] [ 63%] Built target chassis_interfaces__rosidl_typesupport_c
+[32.397s] [ 64%] Generating C introspection for ROS interfaces
+[32.837s] [ 66%] Building C object CMakeFiles/chassis_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/chassis_interfaces/msg/detail/relative_move__type_support.c.o
+[32.925s] [ 67%] Building C object CMakeFiles/chassis_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/chassis_interfaces/msg/detail/servo_status__type_support.c.o
+[33.003s] [ 69%] Building C object CMakeFiles/chassis_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/chassis_interfaces/msg/detail/servo_command__type_support.c.o
+[33.079s] [ 70%] Building C object CMakeFiles/chassis_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/chassis_interfaces/msg/detail/chassis_status__type_support.c.o
+[33.156s] [ 72%] Linking C shared library libchassis_interfaces__rosidl_typesupport_introspection_c.so
+[33.238s] [ 72%] Built target chassis_interfaces__rosidl_typesupport_introspection_c
+[33.265s] [ 73%] Generating C++ introspection for ROS interfaces
+[33.694s] [ 75%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/chassis_interfaces/msg/detail/relative_move__type_support.cpp.o
+[34.105s] [ 76%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/chassis_interfaces/msg/detail/servo_status__type_support.cpp.o
+[34.473s] [ 78%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/chassis_interfaces/msg/detail/servo_command__type_support.cpp.o
+[34.841s] [ 80%] Building CXX object CMakeFiles/chassis_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/chassis_interfaces/msg/detail/chassis_status__type_support.cpp.o
+[35.207s] [ 81%] Linking CXX shared library libchassis_interfaces__rosidl_typesupport_introspection_cpp.so
+[35.317s] [ 81%] Built target chassis_interfaces__rosidl_typesupport_introspection_cpp
+[35.372s] [ 81%] Built target chassis_interfaces
+[35.427s] [ 83%] Generating Python code for ROS interfaces
+[36.074s] [ 83%] Built target chassis_interfaces__py
+[36.130s] [ 84%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_py.dir/rosidl_generator_py/chassis_interfaces/msg/_relative_move_s.c.o
+[36.379s] [ 86%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_py.dir/rosidl_generator_py/chassis_interfaces/msg/_servo_status_s.c.o
+[36.563s] [ 87%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_py.dir/rosidl_generator_py/chassis_interfaces/msg/_servo_command_s.c.o
+[36.746s] [ 89%] Building C object CMakeFiles/chassis_interfaces__rosidl_generator_py.dir/rosidl_generator_py/chassis_interfaces/msg/_chassis_status_s.c.o
+[36.938s] [ 90%] Linking C shared library libchassis_interfaces__rosidl_generator_py.so
+[37.044s] [ 90%] Built target chassis_interfaces__rosidl_generator_py
+[37.099s] [ 92%] Building C object CMakeFiles/chassis_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/chassis_interfaces/_chassis_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o
+[37.309s] [ 93%] Linking C shared module rosidl_generator_py/chassis_interfaces/chassis_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[37.394s] [ 93%] Built target chassis_interfaces_s__rosidl_typesupport_fastrtps_c
+[37.450s] [ 95%] Building C object CMakeFiles/chassis_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/chassis_interfaces/_chassis_interfaces_s.ep.rosidl_typesupport_c.c.o
+[37.628s] [ 96%] Linking C shared module rosidl_generator_py/chassis_interfaces/chassis_interfaces_s__rosidl_typesupport_c.so
+[37.710s] [ 96%] Built target chassis_interfaces_s__rosidl_typesupport_c
+[37.766s] [ 98%] Building C object CMakeFiles/chassis_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/chassis_interfaces/_chassis_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o
+[37.954s] [100%] Linking C shared module rosidl_generator_py/chassis_interfaces/chassis_interfaces_s__rosidl_typesupport_introspection_c.so
+[38.035s] [100%] Built target chassis_interfaces_s__rosidl_typesupport_introspection_c
+[38.061s] Invoked command in '/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/v123456/ros2_ws/install/turtle_publisher_py:/home/v123456/ros2_ws/install/py_pubsub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces -- -j8 -l8
+[38.083s] Invoking command in '/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/v123456/ros2_ws/install/turtle_publisher_py:/home/v123456/ros2_ws/install/py_pubsub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces
+[38.105s] -- Install configuration: ""
+[38.105s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/ament_index/resource_index/rosidl_interfaces/chassis_interfaces
+[38.105s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/msg/RelativeMove.json
+[38.106s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/msg/ChassisStatus.json
+[38.106s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/msg/ServoCommand.json
+[38.107s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/msg/ServoStatus.json
+[38.107s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces
+[38.107s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg
+[38.108s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/relative_move.h
+[38.108s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/rosidl_generator_c__visibility_control.h
+[38.108s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail
+[38.108s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__type_support.c
+[38.109s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__struct.h
+[38.109s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__description.c
+[38.109s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__description.c
+[38.110s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__functions.c
+[38.110s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__type_support.c
+[38.110s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__functions.c
+[38.111s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__struct.h
+[38.111s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__type_support.c
+[38.111s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__functions.h
+[38.112s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__description.c
+[38.112s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__type_support.h
+[38.112s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__type_support.h
+[38.113s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__struct.h
+[38.113s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__functions.c
+[38.113s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__functions.h
+[38.114s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__type_support.h
+[38.114s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__functions.h
+[38.114s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__type_support.h
+[38.115s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__functions.c
+[38.115s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__type_support.c
+[38.115s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__description.c
+[38.115s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__struct.h
+[38.116s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__functions.h
+[38.116s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/chassis_status.h
+[38.117s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/servo_command.h
+[38.117s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/servo_status.h
+[38.117s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/environment/library_path.sh
+[38.117s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/environment/library_path.dsv
+[38.117s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_generator_c.so
+[38.119s] -- Set non-toolchain portion of runtime path of "/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_generator_c.so" to ""
+[38.119s] -- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces
+[38.120s] -- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg
+[38.120s] -- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail
+[38.120s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__rosidl_typesupport_fastrtps_c.h
+[38.120s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__rosidl_typesupport_fastrtps_c.h
+[38.121s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__rosidl_typesupport_fastrtps_c.h
+[38.121s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__rosidl_typesupport_fastrtps_c.h
+[38.121s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[38.121s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_typesupport_fastrtps_c.so
+[38.124s] -- Set non-toolchain portion of runtime path of "/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[38.124s] -- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces
+[38.125s] -- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg
+[38.125s] -- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail
+[38.125s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__type_support.c
+[38.125s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__rosidl_typesupport_introspection_c.h
+[38.125s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__type_support.c
+[38.126s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__type_support.c
+[38.126s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__rosidl_typesupport_introspection_c.h
+[38.126s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__rosidl_typesupport_introspection_c.h
+[38.126s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__rosidl_typesupport_introspection_c.h
+[38.127s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__type_support.c
+[38.127s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[38.127s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_typesupport_introspection_c.so
+[38.128s] -- Set non-toolchain portion of runtime path of "/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[38.128s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_typesupport_c.so
+[38.130s] -- Set non-toolchain portion of runtime path of "/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_typesupport_c.so" to ""
+[38.131s] -- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces
+[38.131s] -- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg
+[38.131s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/servo_command.hpp
+[38.131s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/relative_move.hpp
+[38.132s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[38.132s] -- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail
+[38.132s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__builder.hpp
+[38.133s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__type_support.hpp
+[38.133s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__traits.hpp
+[38.134s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__traits.hpp
+[38.134s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__builder.hpp
+[38.134s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__struct.hpp
+[38.135s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__struct.hpp
+[38.135s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__type_support.hpp
+[38.136s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__builder.hpp
+[38.136s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__traits.hpp
+[38.136s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__type_support.hpp
+[38.136s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__struct.hpp
+[38.137s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__builder.hpp
+[38.137s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__struct.hpp
+[38.137s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__type_support.hpp
+[38.138s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__traits.hpp
+[38.138s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/servo_status.hpp
+[38.138s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/chassis_status.hpp
+[38.139s] -- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces
+[38.140s] -- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg
+[38.140s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[38.140s] -- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail
+[38.140s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__rosidl_typesupport_fastrtps_cpp.hpp
+[38.140s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__rosidl_typesupport_fastrtps_cpp.hpp
+[38.140s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__rosidl_typesupport_fastrtps_cpp.hpp
+[38.141s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__rosidl_typesupport_fastrtps_cpp.hpp
+[38.141s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/dds_fastrtps
+[38.141s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[38.142s] -- Set non-toolchain portion of runtime path of "/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[38.142s] -- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces
+[38.143s] -- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg
+[38.144s] -- Up-to-date: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail
+[38.144s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__rosidl_typesupport_introspection_cpp.hpp
+[38.144s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__type_support.cpp
+[38.144s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__rosidl_typesupport_introspection_cpp.hpp
+[38.144s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__rosidl_typesupport_introspection_cpp.hpp
+[38.145s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/chassis_status__type_support.cpp
+[38.145s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_status__type_support.cpp
+[38.145s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/servo_command__type_support.cpp
+[38.145s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/include/chassis_interfaces/chassis_interfaces/msg/detail/relative_move__rosidl_typesupport_introspection_cpp.hpp
+[38.145s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_typesupport_introspection_cpp.so
+[38.146s] -- Set non-toolchain portion of runtime path of "/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[38.146s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_typesupport_cpp.so
+[38.148s] -- Set non-toolchain portion of runtime path of "/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_typesupport_cpp.so" to ""
+[38.148s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/environment/pythonpath.sh
+[38.149s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/environment/pythonpath.dsv
+[38.150s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces-0.1.0-py3.12.egg-info
+[38.150s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces-0.1.0-py3.12.egg-info/PKG-INFO
+[38.150s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces-0.1.0-py3.12.egg-info/top_level.txt
+[38.150s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces-0.1.0-py3.12.egg-info/SOURCES.txt
+[38.151s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces-0.1.0-py3.12.egg-info/dependency_links.txt
+[38.152s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces
+[38.152s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/_chassis_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[38.152s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/_chassis_interfaces_s.ep.rosidl_typesupport_c.c
+[38.152s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/_chassis_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[38.153s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/chassis_interfaces_s__rosidl_typesupport_c.so
+[38.153s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/chassis_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[38.153s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/__init__.py
+[38.154s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/chassis_interfaces_s__rosidl_typesupport_introspection_c.so
+[38.154s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg
+[38.155s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg/_servo_status_s.c
+[38.155s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg/_chassis_status.py
+[38.155s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg/_relative_move.py
+[38.156s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg/_servo_status.py
+[38.156s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg/_servo_command_s.c
+[38.156s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg/__init__.py
+[38.156s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg/_relative_move_s.c
+[38.156s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg/_chassis_status_s.c
+[38.156s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg/_servo_command.py
+[38.213s] Listing '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces'...
+[38.213s] Compiling '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/__init__.py'...
+[38.213s] Listing '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg'...
+[38.213s] Compiling '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg/__init__.py'...
+[38.214s] Compiling '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg/_chassis_status.py'...
+[38.214s] Compiling '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg/_relative_move.py'...
+[38.214s] Compiling '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg/_servo_command.py'...
+[38.214s] Compiling '/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/msg/_servo_status.py'...
+[38.218s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/chassis_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[38.220s] -- Set non-toolchain portion of runtime path of "/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/chassis_interfaces_s__rosidl_typesupport_fastrtps_c.so" to ""
+[38.221s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/chassis_interfaces_s__rosidl_typesupport_introspection_c.so
+[38.223s] -- Set non-toolchain portion of runtime path of "/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/chassis_interfaces_s__rosidl_typesupport_introspection_c.so" to ""
+[38.224s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/chassis_interfaces_s__rosidl_typesupport_c.so
+[38.226s] -- Set non-toolchain portion of runtime path of "/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/python3.12/site-packages/chassis_interfaces/chassis_interfaces_s__rosidl_typesupport_c.so" to ""
+[38.226s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_generator_py.so
+[38.228s] -- Set non-toolchain portion of runtime path of "/home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/lib/libchassis_interfaces__rosidl_generator_py.so" to ""
+[38.229s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/ament_index/resource_index/rust_packages/chassis_interfaces
+[38.229s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/rust
+[38.229s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/rust/build.rs
+[38.230s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/rust/Cargo.toml
+[38.230s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/rust/src
+[38.230s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/rust/src/lib.rs
+[38.231s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/rust/src/msg.rs
+[38.231s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/rust/src/msg
+[38.231s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/rust/src/msg/rmw.rs
+[38.232s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/msg/RelativeMove.idl
+[38.233s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/msg/ChassisStatus.idl
+[38.233s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/msg/ServoCommand.idl
+[38.234s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/msg/ServoStatus.idl
+[38.234s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/msg/RelativeMove.msg
+[38.234s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/msg/ChassisStatus.msg
+[38.235s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/msg/ServoCommand.msg
+[38.235s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/msg/ServoStatus.msg
+[38.235s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/ament_index/resource_index/package_run_dependencies/chassis_interfaces
+[38.236s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/ament_index/resource_index/parent_prefix_path/chassis_interfaces
+[38.236s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/environment/ament_prefix_path.sh
+[38.236s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/environment/ament_prefix_path.dsv
+[38.238s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/environment/path.sh
+[38.238s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/environment/path.dsv
+[38.238s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/local_setup.bash
+[38.240s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/local_setup.sh
+[38.240s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/local_setup.zsh
+[38.240s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/local_setup.dsv
+[38.241s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/package.dsv
+[38.241s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/ament_index/resource_index/packages/chassis_interfaces
+[38.241s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/export_chassis_interfaces__rosidl_generator_cExport.cmake
+[38.241s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/export_chassis_interfaces__rosidl_generator_cExport-noconfig.cmake
+[38.242s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/export_chassis_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[38.242s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/export_chassis_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[38.242s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/chassis_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[38.243s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/chassis_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[38.243s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/chassis_interfaces__rosidl_typesupport_cExport.cmake
+[38.244s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/chassis_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[38.244s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/export_chassis_interfaces__rosidl_generator_cppExport.cmake
+[38.245s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/export_chassis_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[38.245s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/export_chassis_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[38.245s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/chassis_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[38.246s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/chassis_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[38.246s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/chassis_interfaces__rosidl_typesupport_cppExport.cmake
+[38.247s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/chassis_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[38.247s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/export_chassis_interfaces__rosidl_generator_pyExport.cmake
+[38.247s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/export_chassis_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[38.247s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/rosidl_cmake-extras.cmake
+[38.247s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[38.247s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[38.248s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[38.248s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[38.248s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[38.248s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[38.248s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[38.249s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/chassis_interfacesConfig.cmake
+[38.249s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/cmake/chassis_interfacesConfig-version.cmake
+[38.249s] -- Installing: /home/v123456/DASE7503_group_project/code/microros_ws/install/chassis_interfaces/share/chassis_interfaces/package.xml
+[38.250s] Invoked command in '/home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/v123456/ros2_ws/install/turtle_publisher_py:/home/v123456/ros2_ws/install/py_pubsub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/v123456/DASE7503_group_project/code/microros_ws/build/chassis_interfaces

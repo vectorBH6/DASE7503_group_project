@@ -1,0 +1,87 @@
+
+# Consider dependencies only in project.
+set(CMAKE_DEPENDS_IN_PROJECT_ONLY OFF)
+
+# The set of languages for which implicit dependencies are needed:
+set(CMAKE_DEPENDS_LANGUAGES
+  "ASM"
+  )
+# The set of files for implicit dependencies of each language:
+set(CMAKE_DEPENDS_CHECK_ASM
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_rom/patches/esp_rom_cache_writeback_esp32s3.S" "/home/v123456/DASE7503_group_project/code/esp32_chassis/build/bootloader/esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_cache_writeback_esp32s3.S.obj"
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_rom/patches/esp_rom_longjmp.S" "/home/v123456/DASE7503_group_project/code/esp32_chassis/build/bootloader/esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_longjmp.S.obj"
+  )
+set(CMAKE_ASM_COMPILER_ID "GNU")
+
+# Preprocessor definitions for this target.
+set(CMAKE_TARGET_DEFINITIONS_ASM
+  "BOOTLOADER_BUILD=1"
+  "ESP_PLATFORM"
+  "IDF_VER=\"v5.5.5\""
+  "NON_OS_BUILD=1"
+  "SOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE"
+  "SOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ"
+  "_GLIBCXX_HAVE_POSIX_SEMAPHORE"
+  "_GLIBCXX_USE_POSIX_SEMAPHORE"
+  "_GNU_SOURCE"
+  )
+
+# The include file search paths:
+set(CMAKE_ASM_TARGET_INCLUDE_PATH
+  "config"
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_rom/include"
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/include"
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/include/esp32s3"
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3"
+  "/tmp/codex-esp-idf-v5.5.5/components/log/include"
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_common/include"
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/include"
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/include/soc"
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/include/soc/esp32s3"
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/dma/include"
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/ldo/include"
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/debug_probe/include"
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/mspi_timing_tuning/include"
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/mspi_timing_tuning/tuning_scheme_impl/include"
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/power_supply/include"
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/port/esp32s3/."
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/port/esp32s3/include"
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/mspi_timing_tuning/port/esp32s3/."
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/mspi_timing_tuning/port/esp32s3/include"
+  "/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include"
+  "/tmp/codex-esp-idf-v5.5.5/components/xtensa/esp32s3/include"
+  "/tmp/codex-esp-idf-v5.5.5/components/xtensa/include"
+  "/tmp/codex-esp-idf-v5.5.5/components/xtensa/deprecated_include"
+  "/tmp/codex-esp-idf-v5.5.5/components/soc/include"
+  "/tmp/codex-esp-idf-v5.5.5/components/soc/esp32s3"
+  "/tmp/codex-esp-idf-v5.5.5/components/soc/esp32s3/include"
+  "/tmp/codex-esp-idf-v5.5.5/components/soc/esp32s3/register"
+  "/tmp/codex-esp-idf-v5.5.5/components/hal/platform_port/include"
+  "/tmp/codex-esp-idf-v5.5.5/components/hal/esp32s3/include"
+  "/tmp/codex-esp-idf-v5.5.5/components/hal/include"
+  )
+
+# The set of dependency files which are needed:
+set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_rom/patches/esp_rom_cache_esp32s2_esp32s3.c" "esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_cache_esp32s2_esp32s3.c.obj" "gcc" "esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_cache_esp32s2_esp32s3.c.obj.d"
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_rom/patches/esp_rom_crc.c" "esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_crc.c.obj" "gcc" "esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_crc.c.obj.d"
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_rom/patches/esp_rom_efuse.c" "esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_efuse.c.obj" "gcc" "esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_efuse.c.obj.d"
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_rom/patches/esp_rom_gpio.c" "esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_gpio.c.obj" "gcc" "esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_gpio.c.obj.d"
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_rom/patches/esp_rom_print.c" "esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_print.c.obj" "gcc" "esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_print.c.obj.d"
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_rom/patches/esp_rom_spiflash.c" "esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_spiflash.c.obj" "gcc" "esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_spiflash.c.obj.d"
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_rom/patches/esp_rom_sys.c" "esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_sys.c.obj" "gcc" "esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_sys.c.obj.d"
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_rom/patches/esp_rom_systimer.c" "esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_systimer.c.obj" "gcc" "esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_systimer.c.obj.d"
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_rom/patches/esp_rom_uart.c" "esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_uart.c.obj" "gcc" "esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_uart.c.obj.d"
+  "/tmp/codex-esp-idf-v5.5.5/components/esp_rom/patches/esp_rom_wdt.c" "esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_wdt.c.obj" "gcc" "esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_wdt.c.obj.d"
+  )
+
+# Targets to which this target links which contain Fortran sources.
+set(CMAKE_Fortran_TARGET_LINKED_INFO_FILES
+  )
+
+# Targets to which this target links which contain Fortran sources.
+set(CMAKE_Fortran_TARGET_FORWARD_LINKED_INFO_FILES
+  )
+
+# Fortran module output directory.
+set(CMAKE_Fortran_TARGET_MODULE_DIR "")

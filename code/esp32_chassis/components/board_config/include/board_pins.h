@@ -1,0 +1,60 @@
+#pragma once
+
+#include "sdkconfig.h"
+#include "driver/gpio.h"
+
+#if !defined(CONFIG_IDF_TARGET_ESP32S3)
+#error "YB-ECT01-V2.0 firmware must be built for the ESP32-S3 target"
+#endif
+
+#define BOARD_MODEL "Yahboom YB-ECT01"
+#define BOARD_REVISION "V2.0"
+
+/* Four H-bridge PWM pairs. */
+#define BOARD_M1_PWM_A_GPIO GPIO_NUM_4
+#define BOARD_M1_PWM_B_GPIO GPIO_NUM_5
+#define BOARD_M2_PWM_A_GPIO GPIO_NUM_15
+#define BOARD_M2_PWM_B_GPIO GPIO_NUM_16
+#define BOARD_M3_PWM_A_GPIO GPIO_NUM_9
+#define BOARD_M3_PWM_B_GPIO GPIO_NUM_10
+#define BOARD_M4_PWM_A_GPIO GPIO_NUM_13
+#define BOARD_M4_PWM_B_GPIO GPIO_NUM_14
+
+/* Four quadrature encoder pairs. */
+#define BOARD_M1_ENCODER_A_GPIO GPIO_NUM_6
+#define BOARD_M1_ENCODER_B_GPIO GPIO_NUM_7
+#define BOARD_M2_ENCODER_A_GPIO GPIO_NUM_47
+#define BOARD_M2_ENCODER_B_GPIO GPIO_NUM_48
+#define BOARD_M3_ENCODER_A_GPIO GPIO_NUM_11
+#define BOARD_M3_ENCODER_B_GPIO GPIO_NUM_12
+#define BOARD_M4_ENCODER_A_GPIO GPIO_NUM_1
+#define BOARD_M4_ENCODER_B_GPIO GPIO_NUM_2
+
+/* Servo outputs. */
+#define BOARD_SERVO_S1_GPIO GPIO_NUM_8
+#define BOARD_SERVO_S2_GPIO GPIO_NUM_21
+
+/* Onboard IMU. */
+#define BOARD_IMU_I2C_SCL_GPIO GPIO_NUM_39
+#define BOARD_IMU_I2C_SDA_GPIO GPIO_NUM_40
+#define BOARD_IMU_INT_GPIO GPIO_NUM_41
+
+/* Board services. */
+#define BOARD_BOOT_BUTTON_GPIO GPIO_NUM_0
+#define BOARD_USER_BUTTON_GPIO GPIO_NUM_42
+#define BOARD_BATTERY_ADC_GPIO GPIO_NUM_3
+#define BOARD_STATUS_LED_GPIO GPIO_NUM_45
+#define BOARD_BUZZER_GPIO GPIO_NUM_46
+
+/* Type-C USB-to-UART bridge connected to ESP32-S3 UART0. */
+#define BOARD_UART0_TX_GPIO GPIO_NUM_43
+#define BOARD_UART0_RX_GPIO GPIO_NUM_44
+
+/* External radar/lidar UART shown in the assignment pin table. */
+#define BOARD_SENSOR_UART_RX_GPIO GPIO_NUM_17
+#define BOARD_SENSOR_UART_TX_GPIO GPIO_NUM_18
+
+/* User-accessible expansion pins. */
+#define BOARD_EXPANSION_GPIO_1 GPIO_NUM_35
+#define BOARD_EXPANSION_GPIO_2 GPIO_NUM_36
+

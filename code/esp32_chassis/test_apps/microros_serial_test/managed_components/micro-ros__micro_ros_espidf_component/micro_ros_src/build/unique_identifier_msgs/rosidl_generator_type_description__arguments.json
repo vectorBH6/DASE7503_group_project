@@ -1,0 +1,7 @@
+{
+  "package_name": "unique_identifier_msgs",
+  "output_dir": "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/unique_identifier_msgs/rosidl_generator_type_description/unique_identifier_msgs",
+  "idl_tuples": [
+    "/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/build/unique_identifier_msgs/rosidl_adapter/unique_identifier_msgs:msg/UUID.idl"
+  ]
+}

@@ -1,0 +1,390 @@
+Command: cmake -G Unix Makefiles -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/tmp/codex-espressif-tools/python_env/idf5.5_py3.12_env/bin/python -DESP_PLATFORM=1 -DCCACHE_ENABLE=0 /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test
+-- IDF_TARGET is not set, guessed 'esp32s3' from sdkconfig '/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/sdkconfig'
+-- Found Git: /usr/bin/git (found version "2.43.0") 
+-- Component directory /tmp/codex-esp-idf-v5.5.5/components/esp_blockdev does not contain a CMakeLists.txt file. No component will be added
+-- Minimal build - OFF
+-- The C compiler identification is GNU 14.2.0
+-- The CXX compiler identification is GNU 14.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/xtensa-esp32s3-elf-gcc
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/xtensa-esp32s3-elf-gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/xtensa-esp32s3-elf-g++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- git rev-parse returned 'fatal: not a git repository (or any of the parent directories): .git'
+-- Could not use 'git describe' to determine PROJECT_VER.
+-- Building ESP-IDF components for target esp32s3
+NOTICE: Skipping optional dependency: espressif/esp_hosted
+NOTICE: Skipping optional dependency: espressif/esp_wifi_remote
+NOTICE: Processing 2 dependencies:
+NOTICE: [1/2] micro-ros/micro_ros_espidf_component (24.0.0)
+NOTICE: [2/2] idf (5.5.5)
+-- ESP-TEE is currently supported only on the esp32c6;esp32h2;esp32c5 SoCs
+NOTICE: Skipping optional dependency: espressif/esp_hosted
+NOTICE: Skipping optional dependency: espressif/esp_wifi_remote
+-- Project sdkconfig file /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/sdkconfig
+Loading defaults file /home/v123456/DASE7503_group_project/code/esp32_chassis/sdkconfig.defaults...
+Loading defaults file /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/sdkconfig.defaults...
+-- Compiler supported targets: xtensa-esp-elf
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Found Python3: /tmp/codex-espressif-tools/python_env/idf5.5_py3.12_env/bin/python (found version "3.12.3") found components: Interpreter 
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Performing Test C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS
+-- Performing Test C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS - Success
+-- USING O3
+-- App "microros_serial_test" version: 1
+-- Adding linker script /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/build_s3/esp-idf/esp_system/ld/memory.ld
+-- Adding linker script /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/build_s3/esp-idf/esp_system/ld/sections.ld.in
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.ld
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.api.ld
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.bt_funcs.ld
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.libgcc.ld
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.wdt.ld
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.version.ld
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_master.ld
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_50.ld
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_smp.ld
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_dtm.ld
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_test.ld
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_scan.ld
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.libc.ld
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/ld/esp32s3.rom.newlib.ld
+-- Adding linker script /tmp/codex-esp-idf-v5.5.5/components/soc/esp32s3/ld/esp32s3.peripherals.ld
+-- Using Micro XRCE-DDS middleware
+rm -rf micro_ros_dev; \
+mkdir micro_ros_dev; cd micro_ros_dev; \
+git clone -b jazzy https://github.com/ament/ament_cmake src/ament_cmake; \
+git clone -b jazzy https://github.com/ament/ament_lint src/ament_lint; \
+git clone -b jazzy https://github.com/ament/ament_package src/ament_package; \
+git clone -b jazzy https://github.com/ament/googletest src/googletest; \
+git clone -b jazzy https://github.com/ros2/ament_cmake_ros src/ament_cmake_ros; \
+git clone -b jazzy https://github.com/ament/ament_index src/ament_index; \
+colcon build --cmake-args -DBUILD_TESTING=OFF -DCMAKE_C_COMPILER=gcc -DCMAKE_CXX_COMPILER=gcc;
+Starting >>> ament_package
+Starting >>> ament_lint
+Starting >>> ament_pycodestyle
+Starting >>> gtest_vendor
+Finished <<< gtest_vendor [0.42s]
+Starting >>> gmock_vendor
+Finished <<< gmock_vendor [0.08s]
+Finished <<< ament_lint [0.90s]
+Finished <<< ament_pycodestyle [0.90s]
+Starting >>> ament_flake8
+Starting >>> ament_pyflakes
+Finished <<< ament_package [0.92s]
+Starting >>> ament_cmake_core
+Finished <<< ament_cmake_core [0.48s]
+Starting >>> ament_cmake_python
+Starting >>> ament_cmake_libraries
+Starting >>> ament_cmake_export_libraries
+Starting >>> ament_cmake_include_directories
+Starting >>> ament_cmake_export_definitions
+Starting >>> ament_cmake_export_include_directories
+Finished <<< ament_cmake_export_definitions [0.29s]
+Starting >>> ament_cmake_export_link_flags
+Finished <<< ament_cmake_include_directories [0.30s]
+Finished <<< ament_cmake_libraries [0.31s]
+Starting >>> ament_cmake_export_dependencies
+Starting >>> ament_cmake_version
+Finished <<< ament_cmake_export_libraries [0.33s]
+Finished <<< ament_cmake_export_include_directories [0.33s]
+Starting >>> ament_cmake_export_targets
+Starting >>> ament_cmake_export_interfaces
+Finished <<< ament_flake8 [0.84s]
+Finished <<< ament_pyflakes [0.84s]
+Finished <<< ament_cmake_python [0.37s]
+Starting >>> ament_pep257
+Starting >>> ament_cmake_test
+Starting >>> ament_cmake_target_dependencies
+Finished <<< ament_cmake_export_link_flags [0.30s]
+Starting >>> ament_mypy
+Finished <<< ament_cmake_export_dependencies [0.41s]
+Finished <<< ament_cmake_export_targets [0.40s]
+Finished <<< ament_cmake_export_interfaces [0.41s]
+Finished <<< ament_cmake_version [0.44s]
+Finished <<< ament_cmake_target_dependencies [0.41s]
+Finished <<< ament_cmake_test [0.68s]
+Starting >>> ament_cmake_gtest
+Starting >>> ament_lint_auto
+Starting >>> ament_cmake_pytest
+Starting >>> ament_cmake_google_benchmark
+Starting >>> ament_cmake_vendor_package
+Finished <<< ament_pep257 [0.73s]
+Starting >>> ament_copyright
+Finished <<< ament_mypy [0.73s]
+Finished <<< ament_cmake_gtest [0.29s]
+Finished <<< ament_lint_auto [0.30s]
+Starting >>> ament_cmake_gen_version_h
+Starting >>> ament_cmake_gmock
+Finished <<< ament_cmake_pytest [0.31s]
+Finished <<< ament_cmake_vendor_package [0.32s]
+Finished <<< ament_cmake_google_benchmark [0.58s]
+Finished <<< ament_cmake_gmock [0.30s]
+Finished <<< ament_copyright [0.74s]
+Starting >>> ament_lint_cmake
+Starting >>> ament_cppcheck
+Starting >>> ament_cpplint
+Starting >>> ament_uncrustify
+Starting >>> ament_xmllint
+Starting >>> ament_clang_format
+Starting >>> ament_clang_tidy
+Finished <<< ament_cmake_gen_version_h [1.31s]
+Starting >>> ament_cmake
+Finished <<< ament_cmake [0.35s]
+Starting >>> ament_pclint
+Finished <<< ament_lint_cmake [1.42s]
+Starting >>> ament_cmake_lint_cmake
+Finished <<< ament_uncrustify [1.42s]
+Finished <<< ament_cppcheck [1.44s]
+Starting >>> domain_coordinator
+Starting >>> ament_index_python
+Finished <<< ament_clang_tidy [1.43s]
+Starting >>> ament_cmake_auto
+Finished <<< ament_xmllint [1.68s]
+Finished <<< ament_clang_format [1.69s]
+Finished <<< ament_cpplint [1.70s]
+Finished <<< ament_cmake_lint_cmake [0.34s]
+Starting >>> ament_cmake_copyright
+Finished <<< ament_cmake_auto [0.54s]
+Finished <<< ament_pclint [0.83s]
+Finished <<< ament_cmake_copyright [0.29s]
+Starting >>> ament_cmake_cppcheck
+Starting >>> ament_cmake_cpplint
+Starting >>> ament_cmake_flake8
+Starting >>> ament_cmake_pep257
+Starting >>> ament_cmake_uncrustify
+Starting >>> ament_cmake_xmllint
+Finished <<< domain_coordinator [0.86s]
+Starting >>> ament_cmake_clang_format
+Finished <<< ament_index_python [0.87s]
+Starting >>> ament_cmake_clang_tidy
+Finished <<< ament_cmake_pep257 [0.30s]
+Starting >>> ament_cmake_mypy
+Finished <<< ament_cmake_cppcheck [0.32s]
+Starting >>> ament_cmake_pclint
+Finished <<< ament_cmake_flake8 [0.33s]
+Finished <<< ament_cmake_xmllint [0.33s]
+Starting >>> ament_cmake_pycodestyle
+Starting >>> ament_cmake_pyflakes
+Finished <<< ament_cmake_cpplint [0.35s]
+Finished <<< ament_cmake_uncrustify [0.36s]
+Starting >>> ament_lint_common
+Finished <<< ament_cmake_clang_format [0.31s]
+Finished <<< ament_cmake_clang_tidy [0.30s]
+Finished <<< ament_cmake_pclint [0.31s]
+Finished <<< ament_cmake_pyflakes [0.30s]
+Finished <<< ament_cmake_mypy [0.34s]
+Finished <<< ament_cmake_pycodestyle [0.31s]
+Finished <<< ament_lint_common [0.33s]
+Starting >>> ament_cmake_ros
+Starting >>> ament_cmake_ros_core
+Starting >>> ament_index_cpp
+Finished <<< ament_cmake_ros_core [0.32s]
+Finished <<< ament_cmake_ros [0.35s]
+Finished <<< ament_index_cpp [1.06s]
+
+Summary: 61 packages finished [7.21s]
+  41 packages had stderr output: ament_cmake ament_cmake_auto ament_cmake_clang_format ament_cmake_clang_tidy ament_cmake_copyright ament_cmake_core ament_cmake_cppcheck ament_cmake_cpplint ament_cmake_export_definitions ament_cmake_export_dependencies ament_cmake_export_include_directories ament_cmake_export_interfaces ament_cmake_export_libraries ament_cmake_export_link_flags ament_cmake_export_targets ament_cmake_flake8 ament_cmake_gmock ament_cmake_google_benchmark ament_cmake_gtest ament_cmake_include_directories ament_cmake_libraries ament_cmake_lint_cmake ament_cmake_mypy ament_cmake_pclint ament_cmake_pep257 ament_cmake_pycodestyle ament_cmake_pyflakes ament_cmake_pytest ament_cmake_python ament_cmake_ros ament_cmake_ros_core ament_cmake_target_dependencies ament_cmake_test ament_cmake_uncrustify ament_cmake_vendor_package ament_cmake_version ament_cmake_xmllint ament_lint_auto ament_lint_common gmock_vendor gtest_vendor
+cd /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src; \
+unset AMENT_PREFIX_PATH; \
+PATH="/tmp/codex-esp-idf-v5.5.5/components/espcoredump:/tmp/codex-esp-idf-v5.5.5/components/partition_table:/tmp/codex-esp-idf-v5.5.5/components/app_update:/tmp/codex-espressif-tools/tools/xtensa-esp-elf-gdb/17.1_20260402/xtensa-esp-elf-gdb/bin:/tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin:/tmp/codex-espressif-tools/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin:/tmp/codex-espressif-tools/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin:/tmp/codex-espressif-tools/tools/openocd-esp32/v0.12.0-esp32-20260424/openocd-esp32/bin:/tmp/codex-espressif-tools/python_env/idf5.5_py3.12_env/bin:/tmp/codex-esp-idf-v5.5.5/tools:/home/v123456/.local/bin:/home/v123456/.codex/tmp/arg0/codex-arg0h5PkIX:/home/v123456/.local/bin:/home/v123456/.local/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin::/home/v123456/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/v123456/.local/bin:/home/v123456/.local/bin:/home/v123456/.local/bin:/home/v123456/.vscode/extensions/openai.chatgpt-26.1007.21434-linux-x64/bin/linux-x86_64:/home/v123456/.local/bin"; \
+. ../micro_ros_dev/install/local_setup.sh; \
+colcon build \
+	--merge-install \
+	--packages-ignore-regex=.*_cpp \
+	--metas /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/colcon.meta /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/app-colcon.meta \
+	--cmake-args \
+	"--no-warn-unused-cli" \
+	-DCMAKE_POSITION_INDEPENDENT_CODE:BOOL=OFF \
+	-DTHIRDPARTY=ON \
+	-DBUILD_SHARED_LIBS=OFF \
+	-DBUILD_TESTING=OFF \
+	-DCMAKE_BUILD_TYPE=Release \
+	-DCMAKE_TOOLCHAIN_FILE=/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/esp32_toolchain.cmake \
+	-DCMAKE_VERBOSE_MAKEFILE=OFF \
+        -DIDF_INCLUDES='-I/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/include_override -I/tmp/codex-esp-idf-v5.5.5/components/xtensa/esp32s3/include -I/tmp/codex-esp-idf-v5.5.5/components/xtensa/include -I/tmp/codex-esp-idf-v5.5.5/components/xtensa/deprecated_include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_gpio/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_pm/include -I/tmp/codex-esp-idf-v5.5.5/components/mbedtls/port/include -I/tmp/codex-esp-idf-v5.5.5/components/mbedtls/mbedtls/include -I/tmp/codex-esp-idf-v5.5.5/components/mbedtls/mbedtls/library -I/tmp/codex-esp-idf-v5.5.5/components/mbedtls/esp_crt_bundle/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_app_format/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_bootloader_format/include -I/tmp/codex-esp-idf-v5.5.5/components/app_update/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_partition/include -I/tmp/codex-esp-idf-v5.5.5/components/efuse/include -I/tmp/codex-esp-idf-v5.5.5/components/efuse/esp32s3/include -I/tmp/codex-esp-idf-v5.5.5/components/bootloader_support/include -I/tmp/codex-esp-idf-v5.5.5/components/bootloader_support/bootloader_flash/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_mm/include -I/tmp/codex-esp-idf-v5.5.5/components/spi_flash/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_system/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_common/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_rom/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3/include/esp32s3 -I/tmp/codex-esp-idf-v5.5.5/components/esp_rom/esp32s3 -I/tmp/codex-esp-idf-v5.5.5/components/hal/platform_port/include -I/tmp/codex-esp-idf-v5.5.5/components/hal/esp32s3/include -I/tmp/codex-esp-idf-v5.5.5/components/hal/include -I/tmp/codex-esp-idf-v5.5.5/components/log/include -I/tmp/codex-esp-idf-v5.5.5/components/heap/include -I/tmp/codex-esp-idf-v5.5.5/components/heap/tlsf -I/tmp/codex-esp-idf-v5.5.5/components/soc/include -I/tmp/codex-esp-idf-v5.5.5/components/soc/esp32s3 -I/tmp/codex-esp-idf-v5.5.5/components/soc/esp32s3/include -I/tmp/codex-esp-idf-v5.5.5/components/soc/esp32s3/register -I/tmp/codex-esp-idf-v5.5.5/components/esp_security/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/include/soc -I/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/include/soc/esp32s3 -I/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/dma/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/ldo/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/debug_probe/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/mspi_timing_tuning/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/mspi_timing_tuning/tuning_scheme_impl/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_hw_support/power_supply/include -I/tmp/codex-esp-idf-v5.5.5/components/freertos/config/include -I/tmp/codex-esp-idf-v5.5.5/components/freertos/config/include/freertos -I/tmp/codex-esp-idf-v5.5.5/components/freertos/config/xtensa/include -I/tmp/codex-esp-idf-v5.5.5/components/freertos/FreeRTOS-Kernel/include -I/tmp/codex-esp-idf-v5.5.5/components/freertos/FreeRTOS-Kernel/portable/xtensa/include -I/tmp/codex-esp-idf-v5.5.5/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos -I/tmp/codex-esp-idf-v5.5.5/components/freertos/esp_additions/include -I/tmp/codex-esp-idf-v5.5.5/components/newlib/platform_include -I/tmp/codex-esp-idf-v5.5.5/components/pthread/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_timer/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_gptimer/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_ringbuf/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_psram/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_psram/device/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_psram/xip_impl/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_uart/include -I/tmp/codex-esp-idf-v5.5.5/components/app_trace/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_event/include -I/tmp/codex-esp-idf-v5.5.5/components/nvs_flash/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_phy/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_phy/esp32s3/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_usb_serial_jtag/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_vfs_console/include -I/tmp/codex-esp-idf-v5.5.5/components/vfs/include -I/tmp/codex-esp-idf-v5.5.5/components/lwip/include -I/tmp/codex-esp-idf-v5.5.5/components/lwip/include/apps -I/tmp/codex-esp-idf-v5.5.5/components/lwip/include/apps/sntp -I/tmp/codex-esp-idf-v5.5.5/components/lwip/lwip/src/include -I/tmp/codex-esp-idf-v5.5.5/components/lwip/port/include -I/tmp/codex-esp-idf-v5.5.5/components/lwip/port/freertos/include/ -I/tmp/codex-esp-idf-v5.5.5/components/lwip/port/esp32xx/include -I/tmp/codex-esp-idf-v5.5.5/components/lwip/port/esp32xx/include/arch -I/tmp/codex-esp-idf-v5.5.5/components/lwip/port/esp32xx/include/sys -I/tmp/codex-esp-idf-v5.5.5/components/esp_netif/include -I/tmp/codex-esp-idf-v5.5.5/components/wpa_supplicant/include -I/tmp/codex-esp-idf-v5.5.5/components/wpa_supplicant/port/include -I/tmp/codex-esp-idf-v5.5.5/components/wpa_supplicant/esp_supplicant/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_coex/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_wifi/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_wifi/include/local -I/tmp/codex-esp-idf-v5.5.5/components/esp_wifi/wifi_apps/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_wifi/wifi_apps/nan_app/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_spi/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_gdbstub/include -I/tmp/codex-esp-idf-v5.5.5/components/unity/include -I/tmp/codex-esp-idf-v5.5.5/components/unity/unity/src -I/tmp/codex-esp-idf-v5.5.5/components/cmock/CMock/src -I/tmp/codex-esp-idf-v5.5.5/components/console//tmp/codex-esp-idf-v5.5.5/components/console -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_pcnt/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_mcpwm/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_ana_cmpr/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_i2s/include -I/tmp/codex-esp-idf-v5.5.5/components/sdmmc/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_sdmmc/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_sdspi/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_sdio/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_dac/./include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_bitscrambler/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_rmt/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_tsens/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_sdm/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_i2c/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_ledc/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_parlio/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_twai/include -I/tmp/codex-esp-idf-v5.5.5/components/driver/deprecated -I/tmp/codex-esp-idf-v5.5.5/components/driver/i2c/include -I/tmp/codex-esp-idf-v5.5.5/components/driver/touch_sensor/include -I/tmp/codex-esp-idf-v5.5.5/components/driver/twai/include -I/tmp/codex-esp-idf-v5.5.5/components/driver/touch_sensor/esp32s3/include -I/tmp/codex-esp-idf-v5.5.5/components/http_parser/. -I/tmp/codex-esp-idf-v5.5.5/components/esp-tls//tmp/codex-esp-idf-v5.5.5/components/esp-tls -I/tmp/codex-esp-idf-v5.5.5/components/esp-tls/esp-tls-crypto -I/tmp/codex-esp-idf-v5.5.5/components/esp_adc/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_adc/interface -I/tmp/codex-esp-idf-v5.5.5/components/esp_adc/esp32s3/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_adc/deprecated/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_isp/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_cam/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_cam/interface -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_cam/dvp/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_jpeg/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_ppa/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_touch_sens/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_driver_touch_sens/hw_ver2/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_eth/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_hal_ieee802154/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_hid/include -I/tmp/codex-esp-idf-v5.5.5/components/tcp_transport/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_http_client/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_http_server/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_https_ota/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_https_server/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_lcd/include -I/tmp/codex-esp-idf-v5.5.5/components/esp_lcd/interface -I/tmp/codex-esp-idf-v5.5.5/components/esp_lcd/rgb/include -I/tmp/codex-esp-idf-v5.5.5/components/protobuf-c/protobuf-c -I/tmp/codex-esp-idf-v5.5.5/components/protocomm/include/common -I/tmp/codex-esp-idf-v5.5.5/components/protocomm/include/security -I/tmp/codex-esp-idf-v5.5.5/components/protocomm/include/transports -I/tmp/codex-esp-idf-v5.5.5/components/protocomm/include/crypto/srp6a -I/tmp/codex-esp-idf-v5.5.5/components/protocomm/proto-c -I/tmp/codex-esp-idf-v5.5.5/components/esp_local_ctrl/include -I/tmp/codex-esp-idf-v5.5.5/components/espcoredump/include -I/tmp/codex-esp-idf-v5.5.5/components/espcoredump/include/port/xtensa -I/tmp/codex-esp-idf-v5.5.5/components/wear_levelling/include -I/tmp/codex-esp-idf-v5.5.5/components/fatfs/diskio -I/tmp/codex-esp-idf-v5.5.5/components/fatfs/src -I/tmp/codex-esp-idf-v5.5.5/components/fatfs/vfs -I/tmp/codex-esp-idf-v5.5.5/components/idf_test/include -I/tmp/codex-esp-idf-v5.5.5/components/idf_test/include/esp32s3 -I/tmp/codex-esp-idf-v5.5.5/components/ieee802154/include -I/tmp/codex-esp-idf-v5.5.5/components/json/cJSON -I/tmp/codex-esp-idf-v5.5.5/components/mqtt//tmp/codex-esp-idf-v5.5.5/components/mqtt/esp-mqtt/include -I/tmp/codex-esp-idf-v5.5.5/components/nvs_sec_provider/include -I/tmp/codex-esp-idf-v5.5.5/components/perfmon/include -I/tmp/codex-esp-idf-v5.5.5/components/rt/include -I/tmp/codex-esp-idf-v5.5.5/components/spiffs/include -I/tmp/codex-esp-idf-v5.5.5/components/touch_element/include -I/tmp/codex-esp-idf-v5.5.5/components/usb/include -I/tmp/codex-esp-idf-v5.5.5/components/wifi_provisioning/include -I/home/v123456/DASE7503_group_project/code/esp32_chassis/components/board_config/include -I/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/network_interfaces -I/home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/main/.' \
+	-DCMAKE_C_STANDARD=17 \
+	-DUCLIENT_C_STANDARD=17;
+Starting >>> rcutils
+Starting >>> rosidl_cli
+Starting >>> rosidl_typesupport_interface
+Starting >>> microcdr
+Starting >>> test_interface_files
+Starting >>> rmw_implementation_cmake
+Starting >>> tracetools
+Starting >>> tracetools_trace
+Finished <<< test_interface_files [0.56s]
+Starting >>> tracetools_read
+Finished <<< tracetools [0.58s]
+Finished <<< rmw_implementation_cmake [0.74s]
+Finished <<< rosidl_typesupport_interface [0.76s]
+Finished <<< microcdr [1.32s]
+Starting >>> microxrcedds_client
+Finished <<< rosidl_cli [1.34s]
+Starting >>> rosidl_adapter
+Finished <<< tracetools_trace [1.34s]
+Starting >>> tracetools_launch
+Starting >>> ros2trace
+Finished <<< rcutils [1.65s]
+Starting >>> rosidl_runtime_c
+Starting >>> rcl_logging_interface
+Finished <<< tracetools_read [1.43s]
+Finished <<< rosidl_adapter [0.91s]
+Starting >>> rosidl_parser
+Finished <<< microxrcedds_client [1.20s]
+Finished <<< tracetools_launch [1.27s]
+Starting >>> test_tracetools_launch
+Starting >>> tracetools_test
+Finished <<< ros2trace [1.28s]
+Finished <<< rcl_logging_interface [1.27s]
+Finished <<< rosidl_runtime_c [1.29s]
+Starting >>> rosidl_dynamic_typesupport
+Starting >>> rcl_logging_noop
+Finished <<< rosidl_parser [0.85s]
+Starting >>> rosidl_pycommon
+Starting >>> rosidl_generator_type_description
+Finished <<< test_tracetools_launch [0.98s]
+Finished <<< tracetools_test [0.99s]
+Starting >>> test_ros2trace
+Finished <<< rcl_logging_noop [0.86s]
+Finished <<< rosidl_pycommon [0.84s]
+Starting >>> rosidl_cmake
+Finished <<< rosidl_dynamic_typesupport [1.17s]
+Starting >>> rmw
+Finished <<< rosidl_generator_type_description [1.15s]
+Finished <<< test_ros2trace [0.83s]
+Finished <<< rosidl_cmake [0.67s]
+Starting >>> rosidl_generator_c
+Finished <<< rmw [0.86s]
+Finished <<< rosidl_generator_c [0.87s]
+Starting >>> rosidl_typesupport_introspection_c
+Starting >>> rosidl_typesupport_microxrcedds_c
+Finished <<< rosidl_typesupport_microxrcedds_c [0.80s]
+Finished <<< rosidl_typesupport_introspection_c [0.81s]
+Starting >>> rosidl_typesupport_c
+Starting >>> micro_ros_utilities
+Finished <<< rosidl_typesupport_c [0.96s]
+Starting >>> rosidl_core_generators
+Starting >>> rosidl_core_runtime
+Finished <<< micro_ros_utilities [1.07s]
+Finished <<< rosidl_core_generators [0.39s]
+Finished <<< rosidl_core_runtime [0.40s]
+Starting >>> builtin_interfaces
+Starting >>> unique_identifier_msgs
+Finished <<< unique_identifier_msgs [1.71s]
+Finished <<< builtin_interfaces [1.83s]
+Starting >>> service_msgs
+Finished <<< service_msgs [1.77s]
+Starting >>> action_msgs
+Starting >>> type_description_interfaces
+Starting >>> rosidl_typesupport_introspection_tests
+Finished <<< rosidl_typesupport_introspection_tests [0.65s]
+Finished <<< action_msgs [2.62s]
+Starting >>> rosidl_default_generators
+Starting >>> rosidl_default_runtime
+Finished <<< rosidl_default_runtime [0.43s]
+Finished <<< rosidl_default_generators [0.45s]
+Starting >>> std_msgs
+Starting >>> micro_ros_msgs
+Starting >>> rcl_interfaces
+Starting >>> test_msgs
+Starting >>> example_interfaces
+Starting >>> lifecycle_msgs
+Starting >>> std_srvs
+Finished <<< type_description_interfaces [3.64s]
+Starting >>> rosidl_generator_tests
+Finished <<< rosidl_generator_tests [0.76s]
+Starting >>> statistics_msgs
+Finished <<< micro_ros_msgs [2.76s]
+Starting >>> rmw_microxrcedds
+Finished <<< std_srvs [3.44s]
+Finished <<< rmw_microxrcedds [4.02s]
+Starting >>> rmw_implementation
+Starting >>> rosidl_typesupport_microxrcedds_test_msg
+Finished <<< lifecycle_msgs [6.90s]
+Finished <<< statistics_msgs [6.14s]
+Finished <<< rosidl_typesupport_microxrcedds_test_msg [3.45s]
+Starting >>> rosidl_typesupport_microxrcedds_c_tests
+Finished <<< rmw_implementation [3.58s]
+Starting >>> rosidl_typesupport_tests
+Finished <<< std_msgs [10.5s]
+Starting >>> geometry_msgs
+Starting >>> actionlib_msgs
+Finished <<< rcl_interfaces [10.8s]
+Starting >>> composition_interfaces
+Starting >>> rosgraph_msgs
+Finished <<< rosidl_typesupport_microxrcedds_c_tests [1.35s]
+Finished <<< rosidl_typesupport_tests [1.71s]
+Finished <<< example_interfaces [12.8s]
+Finished <<< test_msgs [13.9s]
+Starting >>> rcl
+Starting >>> test_rmw_implementation
+Finished <<< actionlib_msgs [4.23s]
+Finished <<< test_rmw_implementation [1.31s]
+Finished <<< composition_interfaces [4.92s]
+Finished <<< rcl [2.10s]
+Starting >>> rcl_action
+Starting >>> rcl_lifecycle
+Finished <<< rosgraph_msgs [6.11s]
+Finished <<< rcl_lifecycle [2.13s]
+Finished <<< rcl_action [2.54s]
+Starting >>> rclc
+Finished <<< geometry_msgs [8.37s]
+Starting >>> sensor_msgs
+Starting >>> diagnostic_msgs
+Starting >>> nav_msgs
+Starting >>> shape_msgs
+Starting >>> trajectory_msgs
+Finished <<< rclc [1.36s]
+Starting >>> rclc_lifecycle
+Starting >>> rclc_parameter
+Finished <<< rclc_lifecycle [1.63s]
+Finished <<< rclc_parameter [1.85s]
+Finished <<< shape_msgs [3.12s]
+Finished <<< trajectory_msgs [3.21s]
+Finished <<< diagnostic_msgs [3.77s]
+Finished <<< nav_msgs [4.77s]
+Finished <<< sensor_msgs [8.25s]
+Starting >>> stereo_msgs
+Starting >>> visualization_msgs
+Starting >>> sensor_msgs_py
+Finished <<< sensor_msgs_py [0.93s]
+Finished <<< stereo_msgs [1.97s]
+Finished <<< visualization_msgs [4.33s]
+Starting >>> common_interfaces
+Finished <<< common_interfaces [0.44s]
+
+Summary: 74 packages finished [46.4s]
+  36 packages had stderr output: action_msgs actionlib_msgs builtin_interfaces composition_interfaces diagnostic_msgs example_interfaces geometry_msgs lifecycle_msgs micro_ros_msgs micro_ros_utilities microxrcedds_client nav_msgs rcl rcl_action rcl_interfaces rcl_lifecycle rclc rclc_parameter rcutils rmw rmw_microxrcedds rosgraph_msgs rosidl_dynamic_typesupport rosidl_runtime_c sensor_msgs service_msgs shape_msgs statistics_msgs std_msgs std_srvs stereo_msgs test_msgs trajectory_msgs type_description_interfaces unique_identifier_msgs visualization_msgs
+mkdir -p /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/libmicroros; cd /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/libmicroros; \
+for file in $(find /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/lib/ -name '*.a'); do \
+	folder=$(echo $file | sed -E "s/(.+)\/(.+).a/\2/"); \
+	mkdir -p $folder; cd $folder; /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/xtensa-esp32s3-elf-ar x $file; \
+	for f in *; do \
+		mv $f ../$folder-$f; \
+	done; \
+	cd ..; rm -rf $folder; \
+done ; \
+/tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/xtensa-esp32s3-elf-ar rc -s libmicroros.a *.obj; cp libmicroros.a /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component; \
+cd ..; rm -rf libmicroros; \
+cp -R /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_src/install/include /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component/include;
+-- Components: app_trace app_update board_config bootloader bootloader_support bt cmock console cxx driver efuse esp-tls esp_adc esp_app_format esp_bootloader_format esp_coex esp_common esp_driver_ana_cmpr esp_driver_bitscrambler esp_driver_cam esp_driver_dac esp_driver_gpio esp_driver_gptimer esp_driver_i2c esp_driver_i2s esp_driver_isp esp_driver_jpeg esp_driver_ledc esp_driver_mcpwm esp_driver_parlio esp_driver_pcnt esp_driver_ppa esp_driver_rmt esp_driver_sdio esp_driver_sdm esp_driver_sdmmc esp_driver_sdspi esp_driver_spi esp_driver_touch_sens esp_driver_tsens esp_driver_twai esp_driver_uart esp_driver_usb_serial_jtag esp_eth esp_event esp_gdbstub esp_hal_ieee802154 esp_hid esp_http_client esp_http_server esp_https_ota esp_https_server esp_hw_support esp_lcd esp_local_ctrl esp_mm esp_netif esp_netif_stack esp_partition esp_phy esp_pm esp_psram esp_ringbuf esp_rom esp_security esp_system esp_timer esp_vfs_console esp_wifi espcoredump esptool_py fatfs freertos hal heap http_parser idf_test ieee802154 json log lwip main mbedtls micro-ros__micro_ros_espidf_component mqtt newlib nvs_flash nvs_sec_provider openthread partition_table perfmon protobuf-c protocomm pthread rt sdmmc soc spi_flash spiffs tcp_transport touch_element ulp unity usb vfs wear_levelling wifi_provisioning wpa_supplicant xtensa
+-- Component paths: /tmp/codex-esp-idf-v5.5.5/components/app_trace /tmp/codex-esp-idf-v5.5.5/components/app_update /home/v123456/DASE7503_group_project/code/esp32_chassis/components/board_config /tmp/codex-esp-idf-v5.5.5/components/bootloader /tmp/codex-esp-idf-v5.5.5/components/bootloader_support /tmp/codex-esp-idf-v5.5.5/components/bt /tmp/codex-esp-idf-v5.5.5/components/cmock /tmp/codex-esp-idf-v5.5.5/components/console /tmp/codex-esp-idf-v5.5.5/components/cxx /tmp/codex-esp-idf-v5.5.5/components/driver /tmp/codex-esp-idf-v5.5.5/components/efuse /tmp/codex-esp-idf-v5.5.5/components/esp-tls /tmp/codex-esp-idf-v5.5.5/components/esp_adc /tmp/codex-esp-idf-v5.5.5/components/esp_app_format /tmp/codex-esp-idf-v5.5.5/components/esp_bootloader_format /tmp/codex-esp-idf-v5.5.5/components/esp_coex /tmp/codex-esp-idf-v5.5.5/components/esp_common /tmp/codex-esp-idf-v5.5.5/components/esp_driver_ana_cmpr /tmp/codex-esp-idf-v5.5.5/components/esp_driver_bitscrambler /tmp/codex-esp-idf-v5.5.5/components/esp_driver_cam /tmp/codex-esp-idf-v5.5.5/components/esp_driver_dac /tmp/codex-esp-idf-v5.5.5/components/esp_driver_gpio /tmp/codex-esp-idf-v5.5.5/components/esp_driver_gptimer /tmp/codex-esp-idf-v5.5.5/components/esp_driver_i2c /tmp/codex-esp-idf-v5.5.5/components/esp_driver_i2s /tmp/codex-esp-idf-v5.5.5/components/esp_driver_isp /tmp/codex-esp-idf-v5.5.5/components/esp_driver_jpeg /tmp/codex-esp-idf-v5.5.5/components/esp_driver_ledc /tmp/codex-esp-idf-v5.5.5/components/esp_driver_mcpwm /tmp/codex-esp-idf-v5.5.5/components/esp_driver_parlio /tmp/codex-esp-idf-v5.5.5/components/esp_driver_pcnt /tmp/codex-esp-idf-v5.5.5/components/esp_driver_ppa /tmp/codex-esp-idf-v5.5.5/components/esp_driver_rmt /tmp/codex-esp-idf-v5.5.5/components/esp_driver_sdio /tmp/codex-esp-idf-v5.5.5/components/esp_driver_sdm /tmp/codex-esp-idf-v5.5.5/components/esp_driver_sdmmc /tmp/codex-esp-idf-v5.5.5/components/esp_driver_sdspi /tmp/codex-esp-idf-v5.5.5/components/esp_driver_spi /tmp/codex-esp-idf-v5.5.5/components/esp_driver_touch_sens /tmp/codex-esp-idf-v5.5.5/components/esp_driver_tsens /tmp/codex-esp-idf-v5.5.5/components/esp_driver_twai /tmp/codex-esp-idf-v5.5.5/components/esp_driver_uart /tmp/codex-esp-idf-v5.5.5/components/esp_driver_usb_serial_jtag /tmp/codex-esp-idf-v5.5.5/components/esp_eth /tmp/codex-esp-idf-v5.5.5/components/esp_event /tmp/codex-esp-idf-v5.5.5/components/esp_gdbstub /tmp/codex-esp-idf-v5.5.5/components/esp_hal_ieee802154 /tmp/codex-esp-idf-v5.5.5/components/esp_hid /tmp/codex-esp-idf-v5.5.5/components/esp_http_client /tmp/codex-esp-idf-v5.5.5/components/esp_http_server /tmp/codex-esp-idf-v5.5.5/components/esp_https_ota /tmp/codex-esp-idf-v5.5.5/components/esp_https_server /tmp/codex-esp-idf-v5.5.5/components/esp_hw_support /tmp/codex-esp-idf-v5.5.5/components/esp_lcd /tmp/codex-esp-idf-v5.5.5/components/esp_local_ctrl /tmp/codex-esp-idf-v5.5.5/components/esp_mm /tmp/codex-esp-idf-v5.5.5/components/esp_netif /tmp/codex-esp-idf-v5.5.5/components/esp_netif_stack /tmp/codex-esp-idf-v5.5.5/components/esp_partition /tmp/codex-esp-idf-v5.5.5/components/esp_phy /tmp/codex-esp-idf-v5.5.5/components/esp_pm /tmp/codex-esp-idf-v5.5.5/components/esp_psram /tmp/codex-esp-idf-v5.5.5/components/esp_ringbuf /tmp/codex-esp-idf-v5.5.5/components/esp_rom /tmp/codex-esp-idf-v5.5.5/components/esp_security /tmp/codex-esp-idf-v5.5.5/components/esp_system /tmp/codex-esp-idf-v5.5.5/components/esp_timer /tmp/codex-esp-idf-v5.5.5/components/esp_vfs_console /tmp/codex-esp-idf-v5.5.5/components/esp_wifi /tmp/codex-esp-idf-v5.5.5/components/espcoredump /tmp/codex-esp-idf-v5.5.5/components/esptool_py /tmp/codex-esp-idf-v5.5.5/components/fatfs /tmp/codex-esp-idf-v5.5.5/components/freertos /tmp/codex-esp-idf-v5.5.5/components/hal /tmp/codex-esp-idf-v5.5.5/components/heap /tmp/codex-esp-idf-v5.5.5/components/http_parser /tmp/codex-esp-idf-v5.5.5/components/idf_test /tmp/codex-esp-idf-v5.5.5/components/ieee802154 /tmp/codex-esp-idf-v5.5.5/components/json /tmp/codex-esp-idf-v5.5.5/components/log /tmp/codex-esp-idf-v5.5.5/components/lwip /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/main /tmp/codex-esp-idf-v5.5.5/components/mbedtls /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/managed_components/micro-ros__micro_ros_espidf_component /tmp/codex-esp-idf-v5.5.5/components/mqtt /tmp/codex-esp-idf-v5.5.5/components/newlib /tmp/codex-esp-idf-v5.5.5/components/nvs_flash /tmp/codex-esp-idf-v5.5.5/components/nvs_sec_provider /tmp/codex-esp-idf-v5.5.5/components/openthread /tmp/codex-esp-idf-v5.5.5/components/partition_table /tmp/codex-esp-idf-v5.5.5/components/perfmon /tmp/codex-esp-idf-v5.5.5/components/protobuf-c /tmp/codex-esp-idf-v5.5.5/components/protocomm /tmp/codex-esp-idf-v5.5.5/components/pthread /tmp/codex-esp-idf-v5.5.5/components/rt /tmp/codex-esp-idf-v5.5.5/components/sdmmc /tmp/codex-esp-idf-v5.5.5/components/soc /tmp/codex-esp-idf-v5.5.5/components/spi_flash /tmp/codex-esp-idf-v5.5.5/components/spiffs /tmp/codex-esp-idf-v5.5.5/components/tcp_transport /tmp/codex-esp-idf-v5.5.5/components/touch_element /tmp/codex-esp-idf-v5.5.5/components/ulp /tmp/codex-esp-idf-v5.5.5/components/unity /tmp/codex-esp-idf-v5.5.5/components/usb /tmp/codex-esp-idf-v5.5.5/components/vfs /tmp/codex-esp-idf-v5.5.5/components/wear_levelling /tmp/codex-esp-idf-v5.5.5/components/wifi_provisioning /tmp/codex-esp-idf-v5.5.5/components/wpa_supplicant /tmp/codex-esp-idf-v5.5.5/components/xtensa
+-- Configuring done (79.1s)
+-- Generating done (0.3s)
+-- Build files have been written to: /home/v123456/DASE7503_group_project/code/esp32_chassis/test_apps/microros_serial_test/build_s3

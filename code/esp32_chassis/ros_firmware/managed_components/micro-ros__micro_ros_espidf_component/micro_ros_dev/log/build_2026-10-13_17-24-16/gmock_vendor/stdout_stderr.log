@@ -1,0 +1,44 @@
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    BUILD_TESTING
+    CMAKE_CXX_COMPILER
+    CMAKE_C_COMPILER
+
+
+-- Build files have been written to: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/build/gmock_vendor
+gmake[2]: Entering directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/build/gmock_vendor'
+gmake[2]: Leaving directory '/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/build/gmock_vendor'
+-- Install configuration: ""
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/share/gmock_vendor/cmake/gmock_vendorConfig.cmake
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/share/gmock_vendor/package.xml
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/src/gmock_vendor/CMakeLists.txt
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/src/gmock_vendor/include/gmock
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/src/gmock_vendor/include/gmock/gmock-more-actions.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/src/gmock_vendor/include/gmock/gmock-cardinalities.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/src/gmock_vendor/include/gmock/gmock-more-matchers.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/src/gmock_vendor/include/gmock/internal
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/src/gmock_vendor/include/gmock/internal/gmock-pp.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/src/gmock_vendor/include/gmock/internal/gmock-internal-utils.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/src/gmock_vendor/include/gmock/internal/custom
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/src/gmock_vendor/include/gmock/internal/custom/README.md
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/src/gmock_vendor/include/gmock/internal/custom/gmock-generated-actions.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/src/gmock_vendor/include/gmock/internal/custom/gmock-matchers.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/src/gmock_vendor/include/gmock/internal/custom/gmock-port.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/src/gmock_vendor/include/gmock/internal/gmock-port.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/src/gmock_vendor/include/gmock/gmock-function-mocker.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/src/gmock_vendor/include/gmock/gmock.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/src/gmock_vendor/include/gmock/gmock-matchers.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/src/gmock_vendor/include/gmock/gmock-nice-strict.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/src/gmock_vendor/include/gmock/gmock-spec-builders.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/src/gmock_vendor/include/gmock/gmock-actions.h
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/src/gmock_vendor/src
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/src/gmock_vendor/src/gmock-all.cc
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/src/gmock_vendor/src/gmock.cc
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/src/gmock_vendor/src/gmock-spec-builders.cc
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/src/gmock_vendor/src/gmock_main.cc
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/src/gmock_vendor/src/gmock-internal-utils.cc
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/src/gmock_vendor/src/gmock-cardinalities.cc
+-- Installing: /home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/managed_components/micro-ros__micro_ros_espidf_component/micro_ros_dev/install/gmock_vendor/src/gmock_vendor/src/gmock-matchers.cc

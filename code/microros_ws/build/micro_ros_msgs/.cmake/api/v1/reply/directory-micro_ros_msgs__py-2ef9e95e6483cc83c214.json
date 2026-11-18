@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "micro_ros_msgs__py",
+		"source" : "/home/v123456/DASE7503_group_project/code/microros_ws/build/micro_ros_msgs/micro_ros_msgs__py"
+	}
+}

@@ -1,0 +1,407 @@
+[0.000000] (-) TimerEvent: {}
+[0.000237] (camera_ros) JobQueued: {'identifier': 'camera_ros', 'dependencies': OrderedDict()}
+[0.000821] (camera_ros) JobStarted: {'identifier': 'camera_ros'}
+[0.009108] (camera_ros) JobProgress: {'identifier': 'camera_ros', 'progress': 'cmake'}
+[0.009737] (camera_ros) Command: {'cmd': ['/usr/bin/cmake', '/home/pi/QR_scan_picture/camera_ws/src/camera_ros', '-DBUILD_TESTING=OFF', '-DCMAKE_INSTALL_PREFIX=/home/pi/QR_scan_picture/camera_ws/install/camera_ros'], 'cwd': '/home/pi/QR_scan_picture/camera_ws/build/camera_ros', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'CMAKE_BUILD_PARALLEL_LEVEL': '2', 'USER': 'pi', 'SSH_CLIENT': '192.168.137.1 65368 22', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/pi/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/extensions/git/dist/askpass.sh', 'SHLVL': '3', 'LD_LIBRARY_PATH': '/home/pi/QR_scan_picture/DASE7503_QR_Camera/.native/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/lib', 'BROWSER': '/home/pi/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/bin/helpers/browser.sh', 'HOME': '/home/pi', 'OLDPWD': '/home/pi/QR_scan_picture', 'TERM_PROGRAM_VERSION': '1.146.0', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-d9006600-5929-440d-b4a2-30faba898f01.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/pi/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/pi/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/node', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/home/pi/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'pi', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/pi/QR_scan_picture/DASE7503_QR_Camera/.native/lib/pkgconfig', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '3', 'PATH': '/opt/ros/jazzy/bin:/home/pi/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/pi/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/scripts/noConfigScripts', 'XDG_RUNTIME_DIR': '/run/user/1000', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/pi/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/.noConfigDebugAdapterEndpoints/endpoint-414b2bacafae4c1b.txt', 'LANG': 'en_US.UTF-8', 'PYTHONSTARTUP': '/home/pi/.vscode-server/data/User/workspaceStorage/2fb7aa9dcc3238886796863707785c13-1/ms-python.python/pythonrc.py', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-fb0ab6c717.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/pi/QR_scan_picture/camera_ws/build/camera_ros', 'SSH_CONNECTION': '192.168.137.1 65368 192.168.137.94 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy'}), 'shell': False}
+[0.099720] (-) TimerEvent: {}
+[0.109735] (camera_ros) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.199835] (-) TimerEvent: {}
+[0.208517] (camera_ros) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.235839] (camera_ros) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.299988] (-) TimerEvent: {}
+[0.400343] (-) TimerEvent: {}
+[0.400803] (camera_ros) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.415385] (camera_ros) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.415807] (camera_ros) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.416426] (camera_ros) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.431958] (camera_ros) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.500470] (-) TimerEvent: {}
+[0.600835] (-) TimerEvent: {}
+[0.614440] (camera_ros) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.630352] (camera_ros) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.631292] (camera_ros) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.631824] (camera_ros) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.635113] (camera_ros) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.700972] (-) TimerEvent: {}
+[0.801450] (-) TimerEvent: {}
+[0.818414] (camera_ros) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[0.901552] (-) TimerEvent: {}
+[0.958890] (camera_ros) StdoutLine: {'line': b'-- Found PkgConfig: /usr/bin/pkg-config (found version "1.8.1") \n'}
+[0.960761] (camera_ros) StdoutLine: {'line': b'-- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[1.001668] (-) TimerEvent: {}
+[1.003962] (camera_ros) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[1.020660] (camera_ros) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[1.041549] (camera_ros) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.064147] (camera_ros) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.101741] (-) TimerEvent: {}
+[1.158392] (camera_ros) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[1.161350] (camera_ros) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.201838] (-) TimerEvent: {}
+[1.284854] (camera_ros) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[1.301948] (-) TimerEvent: {}
+[1.310746] (camera_ros) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[1.346501] (camera_ros) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.402053] (-) TimerEvent: {}
+[1.442837] (camera_ros) StdoutLine: {'line': b'-- Found rclcpp_components: 28.1.23 (/opt/ros/jazzy/share/rclcpp_components/cmake)\n'}
+[1.484182] (camera_ros) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[1.502147] (-) TimerEvent: {}
+[1.559011] (camera_ros) StdoutLine: {'line': b'-- Found camera_info_manager: 5.1.8 (/opt/ros/jazzy/share/camera_info_manager/cmake)\n'}
+[1.565457] (camera_ros) StdoutLine: {'line': b"-- Setting yaml-cpp_DIR to: '/opt/ros/jazzy/share/yaml_cpp_vendor/cmake/../../../opt/yaml_cpp_vendor/share/cmake/yaml-cpp'\n"}
+[1.602223] (-) TimerEvent: {}
+[1.611088] (camera_ros) StdoutLine: {'line': b'-- Found cv_bridge: 4.1.0 (/opt/ros/jazzy/share/cv_bridge/cmake)\n'}
+[1.627526] (camera_ros) StdoutLine: {'line': b"-- Checking for module 'libcamera>=0.1'\n"}
+[1.650268] (camera_ros) StdoutLine: {'line': b'--   Found libcamera, version 0.5.2\n'}
+[1.702340] (-) TimerEvent: {}
+[1.802666] (-) TimerEvent: {}
+[1.865083] (camera_ros) StdoutLine: {'line': b'-- Configuring done (1.8s)\n'}
+[1.900865] (camera_ros) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[1.902737] (-) TimerEvent: {}
+[1.911335] (camera_ros) StdoutLine: {'line': b'-- Build files have been written to: /home/pi/QR_scan_picture/camera_ws/build/camera_ros\n'}
+[1.932018] (camera_ros) CommandEnded: {'returncode': 0}
+[1.950418] (camera_ros) JobProgress: {'identifier': 'camera_ros', 'progress': 'build'}
+[1.950457] (camera_ros) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/pi/QR_scan_picture/camera_ws/build/camera_ros', '--', '-j4', '-l4'], 'cwd': '/home/pi/QR_scan_picture/camera_ws/build/camera_ros', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'CMAKE_BUILD_PARALLEL_LEVEL': '2', 'USER': 'pi', 'SSH_CLIENT': '192.168.137.1 65368 22', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/pi/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/extensions/git/dist/askpass.sh', 'SHLVL': '3', 'LD_LIBRARY_PATH': '/home/pi/QR_scan_picture/DASE7503_QR_Camera/.native/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/lib', 'BROWSER': '/home/pi/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/bin/helpers/browser.sh', 'HOME': '/home/pi', 'OLDPWD': '/home/pi/QR_scan_picture', 'TERM_PROGRAM_VERSION': '1.146.0', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-d9006600-5929-440d-b4a2-30faba898f01.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/pi/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/pi/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/node', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/home/pi/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'pi', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/pi/QR_scan_picture/DASE7503_QR_Camera/.native/lib/pkgconfig', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '3', 'PATH': '/opt/ros/jazzy/bin:/home/pi/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/pi/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/scripts/noConfigScripts', 'XDG_RUNTIME_DIR': '/run/user/1000', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/pi/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/.noConfigDebugAdapterEndpoints/endpoint-414b2bacafae4c1b.txt', 'LANG': 'en_US.UTF-8', 'PYTHONSTARTUP': '/home/pi/.vscode-server/data/User/workspaceStorage/2fb7aa9dcc3238886796863707785c13-1/ms-python.python/pythonrc.py', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-fb0ab6c717.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/pi/QR_scan_picture/camera_ws/build/camera_ros', 'SSH_CONNECTION': '192.168.137.1 65368 192.168.137.94 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy'}), 'shell': False}
+[2.005358] (-) TimerEvent: {}
+[2.026005] (camera_ros) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding CXX object CMakeFiles/camera_node.dir/rclcpp_components/node_main_camera_node.cpp.o\x1b[0m\n'}
+[2.026409] (camera_ros) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding CXX object CMakeFiles/utils.dir/src/pretty_print.cpp.o\x1b[0m\n'}
+[2.027173] (camera_ros) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding CXX object CMakeFiles/param.dir/src/clamp.cpp.o\x1b[0m\n'}
+[2.027665] (camera_ros) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/utils.dir/src/format_mapping.cpp.o\x1b[0m\n'}
+[2.105471] (-) TimerEvent: {}
+[2.205822] (-) TimerEvent: {}
+[2.306198] (-) TimerEvent: {}
+[2.409745] (-) TimerEvent: {}
+[2.510476] (-) TimerEvent: {}
+[2.610927] (-) TimerEvent: {}
+[2.711367] (-) TimerEvent: {}
+[2.814362] (-) TimerEvent: {}
+[2.914798] (-) TimerEvent: {}
+[3.015281] (-) TimerEvent: {}
+[3.115692] (-) TimerEvent: {}
+[3.216320] (-) TimerEvent: {}
+[3.318507] (-) TimerEvent: {}
+[3.418940] (-) TimerEvent: {}
+[3.519398] (-) TimerEvent: {}
+[3.621390] (-) TimerEvent: {}
+[3.721853] (-) TimerEvent: {}
+[3.822429] (-) TimerEvent: {}
+[3.924359] (-) TimerEvent: {}
+[4.024744] (-) TimerEvent: {}
+[4.125174] (-) TimerEvent: {}
+[4.201462] (camera_ros) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/param.dir/src/cv_to_pv.cpp.o\x1b[0m\n'}
+[4.225339] (-) TimerEvent: {}
+[4.325885] (-) TimerEvent: {}
+[4.426453] (-) TimerEvent: {}
+[4.529504] (-) TimerEvent: {}
+[4.629905] (-) TimerEvent: {}
+[4.730308] (-) TimerEvent: {}
+[4.830719] (-) TimerEvent: {}
+[4.831829] (camera_ros) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding CXX object CMakeFiles/param.dir/src/pv_to_cv.cpp.o\x1b[0m\n'}
+[4.930851] (-) TimerEvent: {}
+[5.031238] (-) TimerEvent: {}
+[5.132013] (-) TimerEvent: {}
+[5.235522] (-) TimerEvent: {}
+[5.335970] (-) TimerEvent: {}
+[5.436444] (-) TimerEvent: {}
+[5.536903] (-) TimerEvent: {}
+[5.637351] (-) TimerEvent: {}
+[5.738496] (-) TimerEvent: {}
+[5.838969] (-) TimerEvent: {}
+[5.940381] (-) TimerEvent: {}
+[6.040820] (-) TimerEvent: {}
+[6.142374] (-) TimerEvent: {}
+[6.242842] (-) TimerEvent: {}
+[6.343353] (-) TimerEvent: {}
+[6.446387] (-) TimerEvent: {}
+[6.546802] (-) TimerEvent: {}
+[6.647299] (-) TimerEvent: {}
+[6.747734] (-) TimerEvent: {}
+[6.848191] (-) TimerEvent: {}
+[6.948693] (-) TimerEvent: {}
+[7.051365] (-) TimerEvent: {}
+[7.151805] (-) TimerEvent: {}
+[7.252226] (-) TimerEvent: {}
+[7.352639] (-) TimerEvent: {}
+[7.453039] (-) TimerEvent: {}
+[7.553470] (-) TimerEvent: {}
+[7.656410] (-) TimerEvent: {}
+[7.704804] (camera_ros) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding CXX object CMakeFiles/param.dir/src/types.cpp.o\x1b[0m\n'}
+[7.756518] (-) TimerEvent: {}
+[7.766581] (camera_ros) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object CMakeFiles/param.dir/src/type_extent.cpp.o\x1b[0m\n'}
+[7.778383] (camera_ros) StdoutLine: {'line': b'[ 61%] Built target utils\n'}
+[7.796573] (camera_ros) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding CXX object CMakeFiles/param.dir/src/ParameterHandler.cpp.o\x1b[0m\n'}
+[7.857345] (-) TimerEvent: {}
+[7.957700] (-) TimerEvent: {}
+[8.059490] (-) TimerEvent: {}
+[8.159903] (-) TimerEvent: {}
+[8.260368] (-) TimerEvent: {}
+[8.360798] (-) TimerEvent: {}
+[8.464511] (-) TimerEvent: {}
+[8.564918] (-) TimerEvent: {}
+[8.665348] (-) TimerEvent: {}
+[8.765767] (-) TimerEvent: {}
+[8.866371] (-) TimerEvent: {}
+[8.969441] (-) TimerEvent: {}
+[9.069836] (-) TimerEvent: {}
+[9.170273] (-) TimerEvent: {}
+[9.270709] (-) TimerEvent: {}
+[9.335386] (camera_ros) StdoutLine: {'line': b'[ 76%] \x1b[32mBuilding CXX object CMakeFiles/param.dir/src/ParameterConflictHandler.cpp.o\x1b[0m\n'}
+[9.370816] (-) TimerEvent: {}
+[9.471363] (-) TimerEvent: {}
+[9.572369] (-) TimerEvent: {}
+[9.672781] (-) TimerEvent: {}
+[9.773203] (-) TimerEvent: {}
+[9.873909] (-) TimerEvent: {}
+[9.974330] (-) TimerEvent: {}
+[10.074746] (-) TimerEvent: {}
+[10.175179] (-) TimerEvent: {}
+[10.275610] (-) TimerEvent: {}
+[10.376017] (-) TimerEvent: {}
+[10.476460] (-) TimerEvent: {}
+[10.576862] (-) TimerEvent: {}
+[10.677447] (-) TimerEvent: {}
+[10.777817] (-) TimerEvent: {}
+[10.878227] (-) TimerEvent: {}
+[10.978660] (-) TimerEvent: {}
+[11.079088] (-) TimerEvent: {}
+[11.180301] (-) TimerEvent: {}
+[11.280908] (-) TimerEvent: {}
+[11.381360] (-) TimerEvent: {}
+[11.481784] (-) TimerEvent: {}
+[11.582329] (-) TimerEvent: {}
+[11.683095] (-) TimerEvent: {}
+[11.783548] (-) TimerEvent: {}
+[11.883981] (-) TimerEvent: {}
+[11.985348] (-) TimerEvent: {}
+[12.085739] (-) TimerEvent: {}
+[12.186144] (-) TimerEvent: {}
+[12.220056] (camera_ros) StdoutLine: {'line': b'[ 84%] \x1b[32m\x1b[1mLinking CXX executable camera_node\x1b[0m\n'}
+[12.286283] (-) TimerEvent: {}
+[12.386763] (-) TimerEvent: {}
+[12.480637] (camera_ros) StdoutLine: {'line': b'[ 84%] Built target camera_node\n'}
+[12.486856] (-) TimerEvent: {}
+[12.587170] (-) TimerEvent: {}
+[12.687497] (-) TimerEvent: {}
+[12.787813] (-) TimerEvent: {}
+[12.888124] (-) TimerEvent: {}
+[12.988451] (-) TimerEvent: {}
+[13.088768] (-) TimerEvent: {}
+[13.189084] (-) TimerEvent: {}
+[13.289426] (-) TimerEvent: {}
+[13.389742] (-) TimerEvent: {}
+[13.490058] (-) TimerEvent: {}
+[13.590411] (-) TimerEvent: {}
+[13.690728] (-) TimerEvent: {}
+[13.791045] (-) TimerEvent: {}
+[13.891351] (-) TimerEvent: {}
+[13.991668] (-) TimerEvent: {}
+[14.091968] (-) TimerEvent: {}
+[14.192302] (-) TimerEvent: {}
+[14.292626] (-) TimerEvent: {}
+[14.392930] (-) TimerEvent: {}
+[14.493232] (-) TimerEvent: {}
+[14.593549] (-) TimerEvent: {}
+[14.693889] (-) TimerEvent: {}
+[14.794295] (-) TimerEvent: {}
+[14.894637] (-) TimerEvent: {}
+[14.967538] (camera_ros) StdoutLine: {'line': b'[ 84%] Built target param\n'}
+[14.994744] (-) TimerEvent: {}
+[15.006196] (camera_ros) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding CXX object CMakeFiles/camera_component.dir/src/CameraNode.cpp.o\x1b[0m\n'}
+[15.094853] (-) TimerEvent: {}
+[15.195166] (-) TimerEvent: {}
+[15.295494] (-) TimerEvent: {}
+[15.395819] (-) TimerEvent: {}
+[15.496129] (-) TimerEvent: {}
+[15.596481] (-) TimerEvent: {}
+[15.696822] (-) TimerEvent: {}
+[15.797144] (-) TimerEvent: {}
+[15.897479] (-) TimerEvent: {}
+[15.997797] (-) TimerEvent: {}
+[16.098143] (-) TimerEvent: {}
+[16.198471] (-) TimerEvent: {}
+[16.298792] (-) TimerEvent: {}
+[16.399110] (-) TimerEvent: {}
+[16.499430] (-) TimerEvent: {}
+[16.599764] (-) TimerEvent: {}
+[16.700083] (-) TimerEvent: {}
+[16.800420] (-) TimerEvent: {}
+[16.900731] (-) TimerEvent: {}
+[17.001066] (-) TimerEvent: {}
+[17.101419] (-) TimerEvent: {}
+[17.201743] (-) TimerEvent: {}
+[17.302068] (-) TimerEvent: {}
+[17.402386] (-) TimerEvent: {}
+[17.502698] (-) TimerEvent: {}
+[17.603014] (-) TimerEvent: {}
+[17.703351] (-) TimerEvent: {}
+[17.803659] (-) TimerEvent: {}
+[17.903967] (-) TimerEvent: {}
+[18.004289] (-) TimerEvent: {}
+[18.104608] (-) TimerEvent: {}
+[18.204928] (-) TimerEvent: {}
+[18.305251] (-) TimerEvent: {}
+[18.405604] (-) TimerEvent: {}
+[18.505928] (-) TimerEvent: {}
+[18.606269] (-) TimerEvent: {}
+[18.706583] (-) TimerEvent: {}
+[18.806892] (-) TimerEvent: {}
+[18.907203] (-) TimerEvent: {}
+[19.007529] (-) TimerEvent: {}
+[19.107845] (-) TimerEvent: {}
+[19.208176] (-) TimerEvent: {}
+[19.308539] (-) TimerEvent: {}
+[19.408849] (-) TimerEvent: {}
+[19.509157] (-) TimerEvent: {}
+[19.609494] (-) TimerEvent: {}
+[19.709806] (-) TimerEvent: {}
+[19.810125] (-) TimerEvent: {}
+[19.910452] (-) TimerEvent: {}
+[20.010770] (-) TimerEvent: {}
+[20.111083] (-) TimerEvent: {}
+[20.211414] (-) TimerEvent: {}
+[20.311729] (-) TimerEvent: {}
+[20.412050] (-) TimerEvent: {}
+[20.512405] (-) TimerEvent: {}
+[20.612716] (-) TimerEvent: {}
+[20.713025] (-) TimerEvent: {}
+[20.813331] (-) TimerEvent: {}
+[20.913649] (-) TimerEvent: {}
+[21.013972] (-) TimerEvent: {}
+[21.114313] (-) TimerEvent: {}
+[21.214635] (-) TimerEvent: {}
+[21.314954] (-) TimerEvent: {}
+[21.415287] (-) TimerEvent: {}
+[21.515605] (-) TimerEvent: {}
+[21.615930] (-) TimerEvent: {}
+[21.716247] (-) TimerEvent: {}
+[21.816570] (-) TimerEvent: {}
+[21.916886] (-) TimerEvent: {}
+[22.017207] (-) TimerEvent: {}
+[22.117541] (-) TimerEvent: {}
+[22.217870] (-) TimerEvent: {}
+[22.318195] (-) TimerEvent: {}
+[22.418524] (-) TimerEvent: {}
+[22.518854] (-) TimerEvent: {}
+[22.619187] (-) TimerEvent: {}
+[22.719526] (-) TimerEvent: {}
+[22.819839] (-) TimerEvent: {}
+[22.920158] (-) TimerEvent: {}
+[23.020478] (-) TimerEvent: {}
+[23.120787] (-) TimerEvent: {}
+[23.221110] (-) TimerEvent: {}
+[23.321451] (-) TimerEvent: {}
+[23.421779] (-) TimerEvent: {}
+[23.522159] (-) TimerEvent: {}
+[23.622554] (-) TimerEvent: {}
+[23.722877] (-) TimerEvent: {}
+[23.823184] (-) TimerEvent: {}
+[23.923512] (-) TimerEvent: {}
+[24.023843] (-) TimerEvent: {}
+[24.124156] (-) TimerEvent: {}
+[24.224484] (-) TimerEvent: {}
+[24.324800] (-) TimerEvent: {}
+[24.425115] (-) TimerEvent: {}
+[24.525436] (-) TimerEvent: {}
+[24.625751] (-) TimerEvent: {}
+[24.726076] (-) TimerEvent: {}
+[24.826396] (-) TimerEvent: {}
+[24.926705] (-) TimerEvent: {}
+[25.027014] (-) TimerEvent: {}
+[25.127324] (-) TimerEvent: {}
+[25.227636] (-) TimerEvent: {}
+[25.327938] (-) TimerEvent: {}
+[25.428288] (-) TimerEvent: {}
+[25.528590] (-) TimerEvent: {}
+[25.628898] (-) TimerEvent: {}
+[25.729203] (-) TimerEvent: {}
+[25.829522] (-) TimerEvent: {}
+[25.929835] (-) TimerEvent: {}
+[26.030164] (-) TimerEvent: {}
+[26.130551] (-) TimerEvent: {}
+[26.230877] (-) TimerEvent: {}
+[26.331191] (-) TimerEvent: {}
+[26.431515] (-) TimerEvent: {}
+[26.531842] (-) TimerEvent: {}
+[26.632156] (-) TimerEvent: {}
+[26.732503] (-) TimerEvent: {}
+[26.832809] (-) TimerEvent: {}
+[26.933119] (-) TimerEvent: {}
+[27.033450] (-) TimerEvent: {}
+[27.133775] (-) TimerEvent: {}
+[27.234083] (-) TimerEvent: {}
+[27.334401] (-) TimerEvent: {}
+[27.434709] (-) TimerEvent: {}
+[27.535012] (-) TimerEvent: {}
+[27.635321] (-) TimerEvent: {}
+[27.735625] (-) TimerEvent: {}
+[27.835924] (-) TimerEvent: {}
+[27.936231] (-) TimerEvent: {}
+[28.036550] (-) TimerEvent: {}
+[28.136854] (-) TimerEvent: {}
+[28.237148] (-) TimerEvent: {}
+[28.337467] (-) TimerEvent: {}
+[28.437778] (-) TimerEvent: {}
+[28.538067] (-) TimerEvent: {}
+[28.638427] (-) TimerEvent: {}
+[28.738825] (-) TimerEvent: {}
+[28.839169] (-) TimerEvent: {}
+[28.939547] (-) TimerEvent: {}
+[29.039920] (-) TimerEvent: {}
+[29.140240] (-) TimerEvent: {}
+[29.240610] (-) TimerEvent: {}
+[29.340938] (-) TimerEvent: {}
+[29.441251] (-) TimerEvent: {}
+[29.541589] (-) TimerEvent: {}
+[29.641926] (-) TimerEvent: {}
+[29.742321] (-) TimerEvent: {}
+[29.842726] (-) TimerEvent: {}
+[29.943128] (-) TimerEvent: {}
+[30.029997] (camera_ros) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX shared library libcamera_component.so\x1b[0m\n'}
+[30.043224] (-) TimerEvent: {}
+[30.143573] (-) TimerEvent: {}
+[30.243965] (-) TimerEvent: {}
+[30.344358] (-) TimerEvent: {}
+[30.444846] (-) TimerEvent: {}
+[30.545534] (-) TimerEvent: {}
+[30.645905] (-) TimerEvent: {}
+[30.746337] (-) TimerEvent: {}
+[30.846826] (-) TimerEvent: {}
+[30.947535] (-) TimerEvent: {}
+[31.047908] (-) TimerEvent: {}
+[31.148273] (-) TimerEvent: {}
+[31.248613] (-) TimerEvent: {}
+[31.268683] (camera_ros) StdoutLine: {'line': b'[100%] Built target camera_component\n'}
+[31.291069] (camera_ros) CommandEnded: {'returncode': 0}
+[31.291898] (camera_ros) JobProgress: {'identifier': 'camera_ros', 'progress': 'install'}
+[31.307558] (camera_ros) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/pi/QR_scan_picture/camera_ws/build/camera_ros'], 'cwd': '/home/pi/QR_scan_picture/camera_ws/build/camera_ros', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'CMAKE_BUILD_PARALLEL_LEVEL': '2', 'USER': 'pi', 'SSH_CLIENT': '192.168.137.1 65368 22', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/pi/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/extensions/git/dist/askpass.sh', 'SHLVL': '3', 'LD_LIBRARY_PATH': '/home/pi/QR_scan_picture/DASE7503_QR_Camera/.native/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/lib', 'BROWSER': '/home/pi/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/bin/helpers/browser.sh', 'HOME': '/home/pi', 'OLDPWD': '/home/pi/QR_scan_picture', 'TERM_PROGRAM_VERSION': '1.146.0', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-d9006600-5929-440d-b4a2-30faba898f01.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/pi/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/pi/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/node', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/home/pi/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'pi', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/pi/QR_scan_picture/DASE7503_QR_Camera/.native/lib/pkgconfig', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '3', 'PATH': '/opt/ros/jazzy/bin:/home/pi/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/pi/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/scripts/noConfigScripts', 'XDG_RUNTIME_DIR': '/run/user/1000', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/pi/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/.noConfigDebugAdapterEndpoints/endpoint-414b2bacafae4c1b.txt', 'LANG': 'en_US.UTF-8', 'PYTHONSTARTUP': '/home/pi/.vscode-server/data/User/workspaceStorage/2fb7aa9dcc3238886796863707785c13-1/ms-python.python/pythonrc.py', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-fb0ab6c717.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/pi/QR_scan_picture/camera_ws/build/camera_ros', 'SSH_CONNECTION': '192.168.137.1 65368 192.168.137.94 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy'}), 'shell': False}
+[31.322029] (camera_ros) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[31.322352] (camera_ros) StdoutLine: {'line': b'-- Installing: /home/pi/QR_scan_picture/camera_ws/install/camera_ros/lib/camera_ros/camera_node\n'}
+[31.323525] (camera_ros) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/pi/QR_scan_picture/camera_ws/install/camera_ros/lib/camera_ros/camera_node" to ""\n'}
+[31.323789] (camera_ros) StdoutLine: {'line': b'-- Installing: /home/pi/QR_scan_picture/camera_ws/install/camera_ros/share/camera_ros/environment/library_path.sh\n'}
+[31.324013] (camera_ros) StdoutLine: {'line': b'-- Installing: /home/pi/QR_scan_picture/camera_ws/install/camera_ros/share/camera_ros/environment/library_path.dsv\n'}
+[31.324225] (camera_ros) StdoutLine: {'line': b'-- Installing: /home/pi/QR_scan_picture/camera_ws/install/camera_ros/lib/libcamera_component.so\n'}
+[31.333982] (camera_ros) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/pi/QR_scan_picture/camera_ws/install/camera_ros/lib/libcamera_component.so" to ""\n'}
+[31.334186] (camera_ros) StdoutLine: {'line': b'-- Installing: /home/pi/QR_scan_picture/camera_ws/install/camera_ros/share/camera_ros//launch\n'}
+[31.334305] (camera_ros) StdoutLine: {'line': b'-- Installing: /home/pi/QR_scan_picture/camera_ws/install/camera_ros/share/camera_ros//launch/camera.launch.py\n'}
+[31.334559] (camera_ros) StdoutLine: {'line': b'-- Installing: /home/pi/QR_scan_picture/camera_ws/install/camera_ros/share/ament_index/resource_index/package_run_dependencies/camera_ros\n'}
+[31.334787] (camera_ros) StdoutLine: {'line': b'-- Installing: /home/pi/QR_scan_picture/camera_ws/install/camera_ros/share/ament_index/resource_index/parent_prefix_path/camera_ros\n'}
+[31.334973] (camera_ros) StdoutLine: {'line': b'-- Installing: /home/pi/QR_scan_picture/camera_ws/install/camera_ros/share/camera_ros/environment/ament_prefix_path.sh\n'}
+[31.335133] (camera_ros) StdoutLine: {'line': b'-- Installing: /home/pi/QR_scan_picture/camera_ws/install/camera_ros/share/camera_ros/environment/ament_prefix_path.dsv\n'}
+[31.335308] (camera_ros) StdoutLine: {'line': b'-- Installing: /home/pi/QR_scan_picture/camera_ws/install/camera_ros/share/camera_ros/environment/path.sh\n'}
+[31.335470] (camera_ros) StdoutLine: {'line': b'-- Installing: /home/pi/QR_scan_picture/camera_ws/install/camera_ros/share/camera_ros/environment/path.dsv\n'}
+[31.335635] (camera_ros) StdoutLine: {'line': b'-- Installing: /home/pi/QR_scan_picture/camera_ws/install/camera_ros/share/camera_ros/local_setup.bash\n'}
+[31.335798] (camera_ros) StdoutLine: {'line': b'-- Installing: /home/pi/QR_scan_picture/camera_ws/install/camera_ros/share/camera_ros/local_setup.sh\n'}
+[31.335967] (camera_ros) StdoutLine: {'line': b'-- Installing: /home/pi/QR_scan_picture/camera_ws/install/camera_ros/share/camera_ros/local_setup.zsh\n'}
+[31.336124] (camera_ros) StdoutLine: {'line': b'-- Installing: /home/pi/QR_scan_picture/camera_ws/install/camera_ros/share/camera_ros/local_setup.dsv\n'}
+[31.336326] (camera_ros) StdoutLine: {'line': b'-- Installing: /home/pi/QR_scan_picture/camera_ws/install/camera_ros/share/camera_ros/package.dsv\n'}
+[31.336522] (camera_ros) StdoutLine: {'line': b'-- Installing: /home/pi/QR_scan_picture/camera_ws/install/camera_ros/share/ament_index/resource_index/packages/camera_ros\n'}
+[31.336728] (camera_ros) StdoutLine: {'line': b'-- Installing: /home/pi/QR_scan_picture/camera_ws/install/camera_ros/share/ament_index/resource_index/rclcpp_components/camera_ros\n'}
+[31.336960] (camera_ros) StdoutLine: {'line': b'-- Installing: /home/pi/QR_scan_picture/camera_ws/install/camera_ros/share/camera_ros/cmake/camera_componentTargetsExport.cmake\n'}
+[31.337151] (camera_ros) StdoutLine: {'line': b'-- Installing: /home/pi/QR_scan_picture/camera_ws/install/camera_ros/share/camera_ros/cmake/camera_componentTargetsExport-noconfig.cmake\n'}
+[31.337333] (camera_ros) StdoutLine: {'line': b'-- Installing: /home/pi/QR_scan_picture/camera_ws/install/camera_ros/share/camera_ros/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[31.337506] (camera_ros) StdoutLine: {'line': b'-- Installing: /home/pi/QR_scan_picture/camera_ws/install/camera_ros/share/camera_ros/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[31.337675] (camera_ros) StdoutLine: {'line': b'-- Installing: /home/pi/QR_scan_picture/camera_ws/install/camera_ros/share/camera_ros/cmake/camera_rosConfig.cmake\n'}
+[31.337806] (camera_ros) StdoutLine: {'line': b'-- Installing: /home/pi/QR_scan_picture/camera_ws/install/camera_ros/share/camera_ros/cmake/camera_rosConfig-version.cmake\n'}
+[31.337962] (camera_ros) StdoutLine: {'line': b'-- Installing: /home/pi/QR_scan_picture/camera_ws/install/camera_ros/share/camera_ros/package.xml\n'}
+[31.340835] (camera_ros) CommandEnded: {'returncode': 0}
+[31.348674] (-) TimerEvent: {}
+[31.373147] (camera_ros) JobEnded: {'identifier': 'camera_ros', 'rc': 0}
+[31.374050] (-) EventReactorShutdown: {}

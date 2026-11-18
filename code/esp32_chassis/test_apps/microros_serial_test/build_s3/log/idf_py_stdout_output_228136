@@ -1,0 +1,174 @@
+Command: make -j 10 flash
+[  0%] Built target custom_bundle
+[  0%] Built target partition_table_bin
+[  0%] Built target _project_elf_src
+[  0%] Built target sections.ld.in
+[  0%] Built target memory.ld
+[  1%] Performing build step for 'bootloader'
+[  1%] Built target __idf_esp_https_ota
+[  2%] Built target __idf_esp_http_server
+[  1%] Built target _project_elf_src
+[  9%] Built target __idf_log
+[  2%] Built target __idf_esp_http_client
+[ 19%] Built target __idf_esp_rom
+[ 21%] Built target __idf_esp_common
+[  2%] Built target __idf_tcp_transport
+[ 30%] Built target __idf_esp_hw_support
+[  3%] Built target __idf_esp_adc
+[ 32%] Built target __idf_esp_system
+[  3%] Built target __idf_esp-tls
+[ 40%] Built target __idf_efuse
+[  3%] Built target __idf_http_parser
+[  5%] Built target __idf_driver
+[ 59%] Built target __idf_bootloader_support
+[  5%] Built target __idf_esp_driver_twai
+[ 60%] Built target __idf_esp_bootloader_format
+[  6%] Built target __idf_esp_driver_ledc
+[ 62%] Built target __idf_spi_flash
+[  7%] Built target __idf_esp_driver_i2c
+[ 68%] Built target __idf_hal
+[ 69%] Built target __idf_micro-ecc
+[  8%] Built target __idf_esp_driver_sdm
+[  8%] Built target __idf_esp_driver_tsens
+[ 92%] Built target __idf_soc
+[  8%] Built target __idf_esp_driver_rmt
+[ 94%] Built target __idf_xtensa
+[  8%] Built target __idf_esp_driver_sdspi
+[ 96%] Built target __idf_main
+[ 98%] Built target bootloader.elf
+[  8%] Built target __idf_esp_driver_sdmmc
+[100%] Built target gen_project_binary
+[  8%] Built target __idf_sdmmc
+[  8%] Built target __idf_esp_driver_i2s
+Bootloader binary size 0x56f0 bytes. 0x2910 bytes (32%) free.
+[100%] Built target bootloader_check_size
+[  8%] Built target __idf_esp_driver_mcpwm
+[100%] Built target app
+[  8%] No install step for 'bootloader'
+[  9%] Built target __idf_esp_driver_pcnt
+[  9%] Completed 'bootloader'
+[ 10%] Built target __idf_esp_gdbstub
+[ 10%] Built target bootloader
+[ 11%] Built target __idf_esp_driver_spi
+[ 12%] Built target __idf_esp_wifi
+[ 12%] Built target __idf_esp_coex
+[ 20%] Built target __idf_wpa_supplicant
+[ 20%] Built target __idf_esp_netif
+[ 29%] Built target __idf_lwip
+[ 30%] Built target __idf_vfs
+[ 30%] Built target __idf_esp_vfs_console
+[ 30%] Built target __idf_esp_driver_usb_serial_jtag
+[ 30%] Built target __idf_esp_phy
+[ 32%] Built target __idf_nvs_flash
+[ 32%] Built target __idf_esp_event
+[ 33%] Built target __idf_esp_driver_uart
+[ 33%] Built target __idf_esp_psram
+[ 33%] Built target __idf_esp_ringbuf
+[ 33%] Built target __idf_esp_driver_gptimer
+[ 33%] Built target __idf_esp_timer
+[ 33%] Built target __idf_cxx
+[ 33%] Built target __idf_pthread
+[ 35%] Built target __idf_newlib
+[ 37%] Built target __idf_freertos
+[ 41%] Built target __idf_esp_hw_support
+[ 41%] Built target __idf_esp_security
+[ 44%] Built target __idf_soc
+[ 45%] Built target __idf_heap
+[ 46%] Built target __idf_log
+[ 51%] Built target __idf_hal
+[ 53%] Built target __idf_esp_rom
+[ 53%] Built target __idf_esp_common
+[ 57%] Built target __idf_esp_system
+[ 59%] Built target __idf_spi_flash
+[ 60%] Built target __idf_esp_mm
+[ 62%] Built target __idf_bootloader_support
+[ 63%] Built target __idf_efuse
+[ 64%] Built target __idf_esp_partition
+[ 64%] Built target __idf_app_update
+[ 65%] Built target __idf_esp_bootloader_format
+[ 65%] Built target __idf_esp_app_format
+[ 66%] Built target mbedtls
+[ 67%] Built target mbedx509
+[ 77%] Built target mbedcrypto
+[ 77%] Built target p256m
+[ 78%] Built target everest
+[ 78%] Built target __idf_mbedtls
+[ 79%] Built target __idf_esp_pm
+[ 79%] Built target __idf_esp_driver_gpio
+[ 79%] Built target __idf_xtensa
+[ 79%] Built target __idf_esp_driver_touch_sens
+[ 79%] Built target __idf_esp_hid
+[ 79%] Built target __idf_app_trace
+[ 80%] Built target __idf_esp_https_server
+[ 81%] Built target __idf_protobuf-c
+[ 82%] Built target __idf_esp_eth
+[ 83%] Built target __idf_unity
+[ 84%] Built target __idf_esp_driver_cam
+[ 86%] Built target __idf_esp_lcd
+[ 88%] Built target __idf_console
+[ 89%] Built target __idf_json
+[ 90%] Built target __idf_wear_levelling
+[ 91%] Built target __idf_rt
+[ 91%] Built target __idf_nvs_sec_provider
+[ 91%] Built target __idf_perfmon
+[ 91%] Built target __idf_mqtt
+[ 92%] Built target __idf_espcoredump
+[ 93%] Built target __idf_usb
+[ 93%] Built target __idf_spiffs
+[ 94%] Built target __idf_touch_element
+[ 94%] Built target __idf_cmock
+[ 95%] Built target __idf_micro-ros__micro_ros_espidf_component
+[ 96%] Built target __idf_fatfs
+[ 97%] Built target __idf_protocomm
+[ 97%] Built target __idf_main
+[ 97%] Built target __idf_esp_local_ctrl
+[ 98%] Built target __idf_wifi_provisioning
+[ 98%] Built target __ldgen_output_sections.ld
+[100%] Built target microros_serial_test.elf
+[100%] Built target gen_project_binary
+microros_serial_test.bin binary size 0x43c10 bytes. Smallest app partition is 0x100000 bytes. 0xbc3f0 bytes (74%) free.
+[100%] Built target app_check_size
+[100%] Built target app
+esptool.py --chip esp32s3 -p /dev/ttyUSB0 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 4MB 0x0 bootloader/bootloader.bin 0x10000 microros_serial_test.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.12.0
+Serial port /dev/ttyUSB0
+Connecting....
+Chip is ESP32-S3 (QFN56) (revision v0.2)
+Features: WiFi, BLE, Embedded PSRAM 2MB (AP_3v3)
+Crystal is 40MHz
+MAC: 98:3d:ae:8d:2c:c4
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00005fff...
+Flash will be erased from 0x00010000 to 0x00053fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+SHA digest in image updated
+Compressed 22256 bytes to 14216...
+Writing at 0x00000000... (100 %)
+Wrote 22256 bytes (14216 compressed) at 0x00000000 in 0.6 seconds (effective 297.2 kbit/s)...
+Hash of data verified.
+Compressed 277520 bytes to 154691...
+Writing at 0x00010000... (10 %)
+Writing at 0x0001b9c4... (20 %)
+Writing at 0x00023868... (30 %)
+Writing at 0x00029c75... (40 %)
+Writing at 0x00030037... (50 %)
+Writing at 0x00035ce0... (60 %)
+Writing at 0x0003bd51... (70 %)
+Writing at 0x00044882... (80 %)
+Writing at 0x0004a666... (90 %)
+Writing at 0x00050b82... (100 %)
+Wrote 277520 bytes (154691 compressed) at 0x00010000 in 3.5 seconds (effective 633.6 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 103...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (103 compressed) at 0x00008000 in 0.0 seconds (effective 546.1 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...
+[100%] Built target flash
