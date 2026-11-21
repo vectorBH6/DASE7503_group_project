@@ -1,0 +1,95 @@
+[0:42:03.570446025] [13538] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:330 [0mlibcamera v0.0.0+1-bfd68f78
+[0:42:03.594115356] [13555] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:720 [0mlibpisp version v1.2.1 981977ff21f3 18-11-2026 (16:32:03)
+[0:42:03.701424201] [13555] [1;32m INFO [1;37mIPAProxy [1;34mipa_proxy.cpp:180 [0mUsing tuning file /home/pi/QR_scan_picture/DASE7503_QR_Camera/.native/share/libcamera/ipa/rpi/pisp/imx708.json
+[0:42:03.712102849] [13555] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:220 [0mAdding camera '/base/axi/pcie@120000/rp1/i2c@80000/imx708@1a' for pipeline handler rpi/pisp
+[0:42:03.712163904] [13555] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1179 [0mRegistered camera /base/axi/pcie@120000/rp1/i2c@80000/imx708@1a to CFE device /dev/media2 and ISP device /dev/media0 using PiSP variant BCM2712_D0
+[0:42:03.712665177] [13555] [1;33m WARN [1;37mV4L2 [1;34mv4l2_pixelformat.cpp:346 [0mUnsupported V4L2 pixel format RPBP
+[INFO] [1795229667.523181390] [camera]: 
+>> stream formats:
+   - R8 (32x32 - 4608x2592)
+   - R16 (32x32 - 4608x2592)
+   - MONO_PISP_COMP1 (32x32 - 4608x2592)
+   - NV21 (32x32 - 4608x2592)
+   - SBGGR8 (32x32 - 4608x2592)
+   - SBGGR16 (32x32 - 4608x2592)
+   - BGGR_PISP_COMP1 (32x32 - 4608x2592)
+   - XBGR8888 (32x32 - 4608x2592)
+   - BGR888 (32x32 - 4608x2592)
+   - RGB888 (32x32 - 4608x2592)
+   - XRGB8888 (32x32 - 4608x2592)
+   - SGBRG16 (32x32 - 4608x2592)
+   - GBRG_PISP_COMP1 (32x32 - 4608x2592)
+   - SGRBG16 (32x32 - 4608x2592)
+   - GRBG_PISP_COMP1 (32x32 - 4608x2592)
+   - SRGGB16 (32x32 - 4608x2592)
+   - RGGB_PISP_COMP1 (32x32 - 4608x2592)
+   - BGR161616 (32x32 - 4608x2592)
+   - RGB161616 (32x32 - 4608x2592)
+   - SRGGB8 (32x32 - 4608x2592)
+   - SGRBG8 (32x32 - 4608x2592)
+   - SGBRG8 (32x32 - 4608x2592)
+   - YUYV (32x32 - 4608x2592)
+   - UYVY (32x32 - 4608x2592)
+[INFO] [1795229667.523492202] [camera]: 
+>> RGB888 format sizes:
+   - 160x120
+   - 240x160
+   - 320x240
+   - 400x240
+   - 480x320
+   - 640x360
+   - 640x480
+   - 720x480
+   - 768x480
+   - 854x480
+   - 720x576
+   - 800x600
+   - 960x540
+   - 1024x576
+   - 960x640
+   - 1024x600
+   - 1024x768
+   - 1280x720
+   - 1152x864
+   - 1280x800
+   - 1360x768
+   - 1366x768
+   - 1440x900
+   - 1280x1024
+   - 1536x864
+   - 1280x1080
+   - 1600x900
+   - 1400x1050
+   - 1680x1050
+   - 1600x1200
+   - 1920x1080
+   - 2048x1080
+   - 1920x1200
+   - 2160x1080
+   - 2048x1152
+   - 2560x1080
+   - 2048x1536
+   - 2560x1440
+   - 2560x1600
+   - 3840x1080
+   - 2960x1440
+   - 3440x1440
+   - 2560x2048
+   - 3200x1800
+   - 3840x1600
+   - 3200x2048
+   - 3200x2400
+   - 3840x2160
+   - 4096x2160
+   - 3840x2400
+[0:42:03.713769630] [13538] [1;32m INFO [1;37mCamera [1;34mcamera.cpp:1215 [0mconfiguring streams: (0) 640x360-RGB888/sRGB
+[0:42:03.713997184] [13555] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1483 [0mSensor: /base/axi/pcie@120000/rp1/i2c@80000/imx708@1a - Selected sensor format: 1536x864-SBGGR10_1X10/RAW - Selected CFE format: 1536x864-PC1B/RAW
+[INFO] [1795229667.524636932] [camera]: camera "/base/axi/pcie@120000/rp1/i2c@80000/imx708@1a" configured with 640x360-RGB888/sRGB stream
+[INFO] [1795229667.524928023] [camera]: using default calibration URL
+[INFO] [1795229667.524968170] [camera]: camera calibration URL: file:///home/pi/.ros/camera_info/imx708__base_axi_pcie_120000_rp1_i2c_80000_imx708_1a_640x360.yaml
+[ERROR] [1795229667.525044522] [camera_calibration_parsers]: Unable to open camera calibration file [/home/pi/.ros/camera_info/imx708__base_axi_pcie_120000_rp1_i2c_80000_imx708_1a_640x360.yaml]
+[WARN] [1795229667.525135780] [camera]: Camera calibration file /home/pi/.ros/camera_info/imx708__base_axi_pcie_120000_rp1_i2c_80000_imx708_1a_640x360.yaml not found
+[WARN] [1795229667.525976458] [camera]: unsupported control: AfWindows (37)
+[WARN] [1795229667.526269270] [camera]: FrameDurationLimits: cannot set default scalar value '33333' on span control (extend: 2), default will be ignored
+[0:42:03.719775486] [13563] [1;33m WARN [1;37mIPARPI [1;34mipa_base.cpp:1399 [0mCould not set AF_TRIGGER - no AF algorithm or not Auto
+[0:42:04.002867728] [13563] [1;33m WARN [1;37mIPARPI [1;34mipa_base.cpp:1399 [0mCould not set AF_TRIGGER - no AF algorithm or not Auto

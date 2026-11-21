@@ -1,0 +1,13 @@
+[INFO] [1795229667.936151928] [qr_scan]: 等待 /vision/scan，结果目录 /home/pi/QR_scan_picture/debug_runs/20261121_105426_ecdtyV/results
+[INFO] [1795229773.707551735] [qr_scan]: 开始扫码，最多等待 10 秒
+[INFO] [1795229773.785427419] [qr_scan]: 识别成功 RACKD_R983，截图 /home/pi/QR_scan_picture/debug_runs/20261121_105426_ecdtyV/results/20261121_105613_762253_RACKD_R983_b0daea82.png
+[INFO] [1795229782.953432676] [qr_scan]: 开始扫码，最多等待 10 秒
+[INFO] [1795229782.995662498] [qr_scan]: 识别成功 RACKD_R983，截图 /home/pi/QR_scan_picture/debug_runs/20261121_105426_ecdtyV/results/20261121_105622_975785_RACKD_R983_251d72f5.png
+[INFO] [1795229790.947741107] [qr_scan]: 开始扫码，最多等待 10 秒
+[INFO] [1795229791.003009209] [qr_scan]: 识别成功 RACKD_R983，截图 /home/pi/QR_scan_picture/debug_runs/20261121_105426_ecdtyV/results/20261121_105630_981228_RACKD_R983_db92f9fb.png
+[INFO] [1795229795.308137204] [qr_scan]: 开始扫码，最多等待 10 秒
+[INFO] [1795229795.366583805] [qr_scan]: 识别成功 RACKD_R983，截图 /home/pi/QR_scan_picture/debug_runs/20261121_105426_ecdtyV/results/20261121_105635_345447_RACKD_R983_cc604126.png
+[INFO] [1795229798.776041979] [qr_scan]: 开始扫码，最多等待 10 秒
+[INFO] [1795229798.832432614] [qr_scan]: 识别成功 RACKD_R983，截图 /home/pi/QR_scan_picture/debug_runs/20261121_105426_ecdtyV/results/20261121_105638_811278_RACKD_R983_c7bcf98f.png
+[INFO] [1795229802.972013598] [qr_scan]: 开始扫码，最多等待 10 秒
+[INFO] [1795229803.030038836] [qr_scan]: 识别成功 RACKD_R983，截图 /home/pi/QR_scan_picture/debug_runs/20261121_105426_ecdtyV/results/20261121_105643_009159_RACKD_R983_f2b8366b.png

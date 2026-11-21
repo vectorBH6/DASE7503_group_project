@@ -70,8 +70,8 @@ def read_keys(fd):
 
 
 class KeyboardTeleop(Node):
-    def __init__(self):
-        super().__init__("esp32_keyboard_teleop")
+    def __init__(self, node_name="esp32_keyboard_teleop"):
+        super().__init__(node_name)
         self.velocity_pub = self.create_publisher(Twist, "/cmd_vel", 10)
         self.estop_pub = self.create_publisher(Bool, "/chassis/estop", 10)
         self.create_subscription(ChassisStatus, "/chassis/status", self._on_status, 10)
@@ -173,7 +173,7 @@ class KeyboardTeleop(Node):
             self.estop_pub.publish(Bool(data=False))
             print("已请求解除急停，等待 ESP32 状态确认", flush=True)
         elif key == "?":
-            print_help()
+            self.print_help()
 
     def publish_current(self, now):
         if self.direction is not None and now - self.direction_at >= KEY_LEASE_S:
@@ -189,23 +189,22 @@ class KeyboardTeleop(Node):
                 self.velocity_pub.publish(Twist())
                 rclpy.spin_once(self, timeout_sec=0.02)
 
+    def print_help(self):
+        print("w/s 前进/后退，a/d 左/右旋转，q/e 左/右平移；"
+              "g/h 平移加/减速，t/y 旋转加/减速；"
+              "x或空格 停止，z 急停，c 解除手动急停，? 帮助，Ctrl+C 退出", flush=True)
 
-def print_help():
-    print("w/s 前进/后退，a/d 左/右旋转，q/e 左/右平移；"
-          "g/h 平移加/减速，t/y 旋转加/减速；"
-          "x或空格 停止，z 急停，c 解除手动急停，? 帮助，Ctrl+C 退出", flush=True)
 
-
-def main():
+def main(node_class=KeyboardTeleop, **node_options):
     if not sys.stdin.isatty():
         raise SystemExit("键盘控制需要交互式终端")
     # Let Python raise KeyboardInterrupt so the finally block can publish zero.
     rclpy.init(signal_handler_options=rclpy.SignalHandlerOptions.NO)
-    node = KeyboardTeleop()
+    node = node_class(**node_options)
     failure = None
     try:
         node.wait_ready()
-        print_help()
+        node.print_help()
         print("初始平移 8 cm/s（2～25），旋转 30 °/s（10～80）；请先架空四轮", flush=True)
         next_publish = time.monotonic()
         with keyboard_input() as fd:

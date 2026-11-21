@@ -140,8 +140,51 @@ ros2 topic echo /chassis/status chassis_interfaces/msg/ChassisStatus --once
 | 逆时针旋转 45° | `python3 exmaple/esp32_control.py move --yaw-deg 45 --angular-deg-s 30` |
 | 连续前进 1 秒 | `python3 exmaple/esp32_control.py velocity --vx-cm-s 5 --seconds 1` |
 | 键盘遥控 | `python3 exmaple/keyboard_teleop.py` |
+| 键盘遥控、举升与扫码 | `python3 exmaple/keyboard_lift_scan.py` |
 
 `move` 的距离或旋转角参数取负值即可反向。键盘必须在交互式终端运行：`w/s` 前后、`a/d` 旋转、`q/e` 平移、`x/空格` 停止、`z/c` 急停/解除、Ctrl+C 退出；`g/h` 调平移速度，`t/y` 调旋转速度。按键重复维持运动，700 ms 无方向键会发零速度。
+
+### 用同一个键盘举升和扫码
+
+在开发电脑的仓库根目录执行以下命令，把两个脚本一起传到树莓派已有的 `~/microros_ws/exmaple/`。已部署 Agent、消息包和视觉节点的 Pi 可直接运行。
+
+```bash
+scp code/microros_ws/exmaple/{keyboard_teleop,keyboard_lift_scan}.py pi@pi:microros_ws/exmaple/
+```
+
+保持上文的 Agent 运行。树莓派各终端使用相同的 `ROS_DOMAIN_ID` 和 `RMW_IMPLEMENTATION`。如果相机和扫码节点已经在运行，可以直接启动遥控。首次启动时分别在两个终端执行以下命令。
+
+```bash
+# 相机终端
+export ROS_DOMAIN_ID=0 RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+bash ~/QR_scan_picture/vision.sh camera
+```
+
+```bash
+# 扫码终端
+export ROS_DOMAIN_ID=0 RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+bash ~/QR_scan_picture/vision.sh scan
+```
+
+在另一个树莓派终端启动遥控。
+
+```bash
+source /opt/ros/jazzy/setup.bash
+cd ~/microros_ws
+source install/local_setup.bash
+export ROS_DOMAIN_ID=0 RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+python3 exmaple/keyboard_lift_scan.py
+```
+
+| 按键 | 操作 |
+|---|---|
+| `j` / `k` | 举升 / 放下。默认向 S1 发送 100° / 80° 目标，限速 20°/s。终端显示固件是否接受目标。 |
+| `n` | 对准一个作业二维码后按一次。终端会显示识别原文和截图路径，超时会显示原因。识别期间仍可驾驶和停车。 |
+| `?` | 显示所有驾驶按键和当前舵机设置。 |
+
+100° 和 80° 是在 90° 中位附近空载试方向的初始值。首次平滑指令从假定的 90° 起步。实车上先确认机构允许这段行程，再按实测行程修改 `exmaple/keyboard_lift_scan.py` 顶部的 `LIFT_UP_ANGLE_DEG`（j 举升）和 `LIFT_DOWN_ANGLE_DEG`（k 放下），保存后重启遥控脚本即可生效。单次试调也可用 `python3 exmaple/keyboard_lift_scan.py --up-angle 80 --down-angle 100` 覆盖默认值。接在 S2 时加 `--servo-id 2`，调整限速用 `--servo-speed`。底盘急停后遥控器会拦住新的举升指令，舵机仍会执行此前已接受的目标。
+
+默认扫码证据保存在 `~/QR_scan_picture/DASE7503_QR_Vision_single/results/`。首次配置相机和解码依赖见[视觉部署说明](../QR_scan_picture/README.md)。
 
 ### 舵机操作（S1 / S2）
 
