@@ -1,19 +1,25 @@
 #include <stdbool.h>
 #include <stdint.h>
 #include <math.h>
+#include <stdio.h>
+#include <string.h>
 
 #include "chassis_control.h"
+#include "imu.h"
 #include "microros_bridge.h"
 #include "servo.h"
 
 #include "esp_err.h"
+#include "esp_log.h"
 #include "esp_timer.h"
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
 #include "rcl/rcl.h"
 #include "rclc/executor.h"
 #include "rclc/rclc.h"
+#include "rmw/qos_profiles.h"
 #include "rmw_microros/rmw_microros.h"
+#include "rmw_microxrcedds_c/config.h"
 
 #include "chassis_interfaces/msg/chassis_status.h"
 #include "chassis_interfaces/msg/relative_move.h"
@@ -22,6 +28,7 @@
 #include "geometry_msgs/msg/twist.h"
 #include "std_msgs/msg/bool.h"
 #include "std_msgs/msg/u_int32.h"
+#include "std_srvs/srv/set_bool.h"
 
 #define ROS_TASK_STACK_BYTES 16000
 #define ROS_TASK_PRIORITY 5
@@ -31,6 +38,10 @@
 #define PING_PERIOD_US 1000000LL
 #define AGENT_PING_TIMEOUT_MS 100
 
+/* Five subscriptions and one service share the micro-ROS input history. */
+_Static_assert(RMW_UXRCE_MAX_HISTORY >= 6,
+               "Rebuild the cached micro-ROS library with this project's app-colcon.meta");
+
 /* All ROS entities and these message instances belong to the one ROS task. */
 static rcl_publisher_t s_chassis_status_publisher;
 static rcl_publisher_t s_servo_status_publisher;
@@ -39,6 +50,12 @@ static rcl_subscription_t s_velocity_subscription;
 static rcl_subscription_t s_cancel_subscription;
 static rcl_subscription_t s_estop_subscription;
 static rcl_subscription_t s_servo_subscription;
+static rcl_service_t s_imu_heading_service;
+static std_srvs__srv__SetBool_Request s_imu_request;
+static char s_imu_reply_text[256];
+static std_srvs__srv__SetBool_Response s_imu_reply = {
+    .message = {.data = s_imu_reply_text, .capacity = sizeof(s_imu_reply_text)},
+};
 
 static chassis_interfaces__msg__RelativeMove s_move_rx;
 static chassis_interfaces__msg__ChassisStatus s_chassis_status_tx;
@@ -128,31 +145,27 @@ static void on_move(const void *message)
     s_last_move_request_id = move->request_id;
     s_chassis_status_tx.last_command_id = move->request_id;
 
-    /* Single-axis commands use the same tested path as chassis_control_test.
-     * Combined translation/rotation retains the generic API. */
-    esp_err_t err;
-    if (move->dy_m == 0.0f && move->dyaw_rad == 0.0f && move->dx_m != 0.0f) {
-        const float distance_cm = fabsf(move->dx_m) * 100.0f;
-        const float speed_cm_s = move->max_linear_speed_mps * 100.0f;
-        err = move->dx_m > 0.0f
-                  ? chassis_forward_cm(distance_cm, speed_cm_s, move->timeout_ms)
-                  : chassis_backward_cm(distance_cm, speed_cm_s, move->timeout_ms);
-    } else if (move->dx_m == 0.0f && move->dyaw_rad == 0.0f && move->dy_m != 0.0f) {
-        const float distance_cm = fabsf(move->dy_m) * 100.0f;
-        const float speed_cm_s = move->max_linear_speed_mps * 100.0f;
-        err = move->dy_m > 0.0f
-                  ? chassis_strafe_left_cm(distance_cm, speed_cm_s, move->timeout_ms)
-                  : chassis_strafe_right_cm(distance_cm, speed_cm_s, move->timeout_ms);
+    float angular_limit = move->max_angular_speed_rad_s;
+    float linear_limit = move->max_linear_speed_mps;
+    const bool axial_translation = move->dyaw_rad == 0.0f &&
+        ((move->dx_m != 0.0f) != (move->dy_m != 0.0f));
+    if (axial_translation) {
+        const float encoder_yaw_limit = 0.1f;
+        chassis_heading_status_t heading;
+        chassis_get_heading_status(&heading);
+        if (!isfinite(angular_limit) || angular_limit <= 0.0f) {
+            /* Legacy single-axis publishers omitted the secondary speed. */
+            angular_limit = encoder_yaw_limit;
+        } else if (!heading.enabled) {
+            angular_limit = fminf(angular_limit, encoder_yaw_limit);
+        }
     } else if (move->dx_m == 0.0f && move->dy_m == 0.0f && move->dyaw_rad != 0.0f) {
-        err = chassis_rotate_deg(move->dyaw_rad * 180.0f / 3.14159265f,
-                                 move->max_angular_speed_rad_s * 180.0f / 3.14159265f,
-                                 move->timeout_ms);
-    } else {
-        err = chassis_move_relative(
-            move->dx_m, move->dy_m, move->dyaw_rad,
-            move->max_linear_speed_mps, move->max_angular_speed_rad_s,
-            move->timeout_ms);
+        /* Preserve the in-place rotation helper's translation limit. */
+        linear_limit = 0.1f;
     }
+    const esp_err_t err = chassis_move_relative(
+        move->dx_m, move->dy_m, move->dyaw_rad,
+        linear_limit, angular_limit, move->timeout_ms);
     s_chassis_status_tx.last_command_error = (int32_t)err;
     if (err == ESP_OK) {
         s_action_request_id = move->request_id;
@@ -187,6 +200,39 @@ static void on_cancel(const void *message)
         (void)chassis_cancel_action();
         publish_chassis_status();
     }
+}
+
+static void on_imu_heading(const void *request, void *response)
+{
+    const std_srvs__srv__SetBool_Request *command = request;
+    std_srvs__srv__SetBool_Response *reply = response;
+    const esp_err_t err = s_publish_error ? ESP_FAIL : chassis_set_imu_correction(command->data);
+    reply->success = err == ESP_OK;
+    const char *text;
+    if (err == ESP_OK) {
+        text = command->data ? "IMU heading correction enabled" : "IMU heading correction disabled";
+    } else if (err == ESP_ERR_NOT_FOUND) {
+        text = "IMU unavailable or calibrating; keep the chassis still and retry";
+    } else if (err == ESP_ERR_INVALID_STATE) {
+        text = "Stop the chassis before enabling IMU heading correction";
+    } else {
+        text = esp_err_to_name(err);
+    }
+    chassis_heading_status_t heading;
+    chassis_get_heading_status(&heading);
+    const float deg_per_rad = 57.2957795f;
+    double gyro_yaw;
+    float gyro_rate;
+    uint32_t epoch;
+    const bool fresh = imu_heading_read(&gyro_yaw, &gyro_rate, &epoch);
+    snprintf(reply->message.data, reply->message.capacity,
+             "%s | enabled=%d active=%d deviation_deg=%+.1f correction_deg_s=%+.1f "
+             "gyro_yaw_deg=%+.1f epoch=%lu losses=%lu last_imu_err=%s",
+             text, heading.enabled, heading.active, heading.deviation_rad * deg_per_rad,
+             heading.correction_rad_s * deg_per_rad, fresh ? gyro_yaw * deg_per_rad : NAN,
+             (unsigned long)epoch, (unsigned long)heading.loss_count,
+             esp_err_to_name(imu_heading_last_error()));
+    reply->message.size = strlen(reply->message.data);
 }
 
 static void on_estop(const void *message)
@@ -265,10 +311,13 @@ static void ros_task(void *argument)
         &s_move_subscription, &node,
         ROSIDL_GET_MSG_TYPE_SUPPORT(chassis_interfaces, msg, RelativeMove),
         "/chassis/move"));
-    CHECK_RCL(rclc_subscription_init_default(
+    /* A newer Twist supersedes the old one. Leave slots for the other commands. */
+    rmw_qos_profile_t velocity_qos = rmw_qos_profile_default;
+    velocity_qos.depth = 1;
+    CHECK_RCL(rclc_subscription_init(
         &s_velocity_subscription, &node,
         ROSIDL_GET_MSG_TYPE_SUPPORT(geometry_msgs, msg, Twist),
-        "/cmd_vel"));
+        "/cmd_vel", &velocity_qos));
     CHECK_RCL(rclc_subscription_init_default(
         &s_cancel_subscription, &node,
         ROSIDL_GET_MSG_TYPE_SUPPORT(std_msgs, msg, UInt32),
@@ -282,7 +331,10 @@ static void ros_task(void *argument)
         ROSIDL_GET_MSG_TYPE_SUPPORT(chassis_interfaces, msg, ServoCommand),
         "/servo/command"));
 
-    CHECK_RCL(rclc_executor_init(&executor, &support.context, 5, &allocator));
+    CHECK_RCL(rclc_service_init_default(
+        &s_imu_heading_service, &node, ROSIDL_GET_SRV_TYPE_SUPPORT(std_srvs, srv, SetBool),
+        "/chassis/imu_heading"));
+    CHECK_RCL(rclc_executor_init(&executor, &support.context, 6, &allocator));
     CHECK_RCL(rclc_executor_add_subscription(
         &executor, &s_move_subscription, &s_move_rx, on_move, ON_NEW_DATA));
     CHECK_RCL(rclc_executor_add_subscription(
@@ -293,6 +345,8 @@ static void ros_task(void *argument)
         &executor, &s_estop_subscription, &s_estop_rx, on_estop, ON_NEW_DATA));
     CHECK_RCL(rclc_executor_add_subscription(
         &executor, &s_servo_subscription, &s_servo_rx, on_servo, ON_NEW_DATA));
+    CHECK_RCL(rclc_executor_add_service(
+        &executor, &s_imu_heading_service, &s_imu_request, &s_imu_reply, on_imu_heading));
 
     int64_t last_status_us = 0;
     int64_t last_ping_us = esp_timer_get_time();
@@ -328,6 +382,10 @@ ros_failure:
 void app_main(void)
 {
     if (chassis_control_init(NULL) != ESP_OK) return;
+    const esp_err_t imu_err = imu_heading_start();
+    if (imu_err != ESP_OK) {
+        ESP_LOGW("chassis_ros", "IMU heading unavailable: %s", esp_err_to_name(imu_err));
+    }
     if (servo_init() != ESP_OK || microros_bridge_init_serial_transport() != ESP_OK) {
         (void)chassis_emergency_stop();
         (void)servo_disable_all();

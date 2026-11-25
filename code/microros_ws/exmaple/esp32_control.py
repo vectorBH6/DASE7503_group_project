@@ -6,6 +6,7 @@ import math
 import time
 
 import rclpy
+from rclpy.executors import ExternalShutdownException
 from rclpy.node import Node
 
 from chassis_interfaces.msg import ChassisStatus, RelativeMove, ServoCommand, ServoStatus
@@ -21,12 +22,15 @@ def request_id():
 
 
 class ChassisClient(Node):
-    def __init__(self):
-        super().__init__("esp32_control_cli")
+    def __init__(self, *, status_only=False):
+        super().__init__("esp32_heading_watch" if status_only else "esp32_control_cli")
         self.chassis_status = None
         self.chassis_status_at = 0.0
         self.servo_status = None
-        self.create_subscription(ChassisStatus, "/chassis/status", self._on_chassis, 10)
+        self.create_subscription(ChassisStatus, "/chassis/status", self._on_chassis,
+                                 1 if status_only else 10)
+        if status_only:
+            return
         self.create_subscription(ServoStatus, "/servo/status", self._on_servo, 10)
         self.move_pub = self.create_publisher(RelativeMove, "/chassis/move", 10)
         self.velocity_pub = self.create_publisher(Twist, "/cmd_vel", 10)
@@ -54,6 +58,13 @@ class ChassisClient(Node):
             raise RuntimeError("ESP32 订阅者未出现；检查 Agent、串口和固件")
 
 
+def steering_feedback(status):
+    left_front, left_rear, right_front, right_rear = status.wheel_target_mps
+    right_minus_left_cm_s = 50.0 * ((right_front + right_rear) - (left_front + left_rear))
+    return (f"实测角速度={math.degrees(status.wz_rad_s):+.1f}°/s，"
+            f"目标轮速差(右−左)={right_minus_left_cm_s:+.1f} cm/s")
+
+
 def move(client, args):
     message = RelativeMove()
     message.request_id = request_id()
@@ -75,6 +86,8 @@ def move(client, args):
         raise RuntimeError("未收到命令接收回报")
     status = client.chassis_status
     if status.last_command_result != ChassisStatus.COMMAND_ACCEPTED:
+        if status.last_command_error == 0x105 and args.yaw_deg == 0:
+            raise RuntimeError("ESP32 拒绝平移（261）：IMU 航向暂不可用。请停车等待静止标定。")
         raise RuntimeError(f"命令被拒绝，ESP 错误码={status.last_command_error}")
 
     end = time.monotonic() + message.timeout_ms / 1000.0 + 5.0
@@ -96,13 +109,17 @@ def move(client, args):
                     for i in range(4)
                 )
                 print(f"运行中 剩余=({status.remaining_x_m * 100:+.1f}, "
-                      f"{status.remaining_y_m * 100:+.1f}) cm, "
-                      f"{math.degrees(status.remaining_yaw_rad):+.1f}°; {wheels}")
+                      f"{status.remaining_y_m * 100:+.1f}) cm，"
+                      f"航向误差(目标−估计)={math.degrees(status.remaining_yaw_rad):+.1f}°，"
+                      f"{steering_feedback(status)}；{wheels}")
                 last_progress_print = now
             continue
         print(f"动作结果 state={status.action_state}, fault={status.fault}, "
               f"剩余=({status.remaining_x_m:.3f}, {status.remaining_y_m:.3f}) m, "
               f"{math.degrees(status.remaining_yaw_rad):.1f}°")
+        if (status.action_state == ChassisStatus.ACTION_FAULT and
+                status.fault == ChassisStatus.FAULT_NONE and args.yaw_deg == 0):
+            raise RuntimeError("本次平移已中止：IMU 航向失去连续性。请停车等待静止标定，再发新指令。")
         if status.action_state != ChassisStatus.ACTION_SUCCEEDED:
             raise RuntimeError("动作未成功完成；请查看 /chassis/status")
         return
@@ -126,6 +143,39 @@ def servo(client, args):
           f"target_pulse={status.pulse_us} us, error={status.error_code}")
     if not status.accepted:
         raise RuntimeError("舵机命令被拒绝")
+
+
+def set_imu_heading(node, enabled):
+    from std_srvs.srv import SetBool
+
+    service = node.create_client(SetBool, "/chassis/imu_heading")
+    if not service.wait_for_service(timeout_sec=5.0):
+        raise RuntimeError("未发现 /chassis/imu_heading 服务，请检查 Agent 和 ESP32 固件版本")
+    future = service.call_async(SetBool.Request(data=enabled))
+    rclpy.spin_until_future_complete(node, future, timeout_sec=5.0)
+    if not future.done():
+        raise RuntimeError("等待 ESP32 确认超时，IMU 航向校正的开关状态未知")
+    response = future.result()
+    if not response.success:
+        raise RuntimeError(f"ESP32 拒绝切换 IMU 航向校正：{response.message}")
+    print("ESP32 已确认 IMU 航向校正" + ("开启" if enabled else "关闭"))
+    if response.message:
+        print(response.message)
+
+
+def watch_imu_heading(node):
+    if not node.wait_for(lambda: node.chassis_status is not None, 5.0):
+        raise RuntimeError("未收到 /chassis/status，请检查 Agent 和 ESP32 连接")
+    last_print = None
+    while rclpy.ok():
+        if time.monotonic() - node.chassis_status_at > 2.0:
+            raise RuntimeError("超过 2 秒未收到 /chassis/status，航向观测中断")
+        if last_print is None or node.chassis_status_at - last_print >= 0.25:
+            status = node.chassis_status
+            print(f"里程计航向={math.degrees(status.yaw_rad):+.1f}°，"
+                  f"{steering_feedback(status)}", flush=True)
+            last_print = node.chassis_status_at
+        rclpy.spin_once(node, timeout_sec=0.1)
 
 
 def velocity(client, args):
@@ -175,6 +225,9 @@ def main():
     p.add_argument("--wz-deg-s", type=float, default=0.0)
     p.add_argument("--seconds", type=float, default=1.0)
 
+    p = commands.add_parser("imu", help="切换平移航向校正，或监看底盘航向与轮速目标")
+    p.add_argument("state", choices=("on", "off", "watch"))
+
     commands.add_parser("estop", help="锁存软件急停")
     commands.add_parser("clear", help="仅解除手动软件急停")
     p = commands.add_parser("cancel", help="取消指定动作")
@@ -198,7 +251,8 @@ def main():
         parser.error("请求号必须在 1～4294967295")
 
     rclpy.init()
-    client = ChassisClient()
+    watching = args.command == "imu" and args.state == "watch"
+    client = ChassisClient(status_only=watching)
     try:
         if args.command == "move":
             move(client, args)
@@ -206,6 +260,10 @@ def main():
             servo(client, args)
         elif args.command == "velocity":
             velocity(client, args)
+        elif watching:
+            watch_imu_heading(client)
+        elif args.command == "imu":
+            set_imu_heading(client, args.state == "on")
         elif args.command == "estop":
             client.wait_for_subscriber(client.estop_pub)
             client.estop_pub.publish(Bool(data=True))
@@ -224,11 +282,14 @@ def main():
             client.wait_for_subscriber(client.cancel_pub)
             client.cancel_pub.publish(UInt32(data=args.id))
             print(f"已发送取消动作 id={args.id}；请核对 /chassis/status")
+    except (KeyboardInterrupt, ExternalShutdownException):
+        if not watching:
+            raise
     except RuntimeError as exc:
         raise SystemExit(str(exc)) from None
     finally:
         client.destroy_node()
-        rclpy.shutdown()
+        rclpy.try_shutdown()
 
 
 if __name__ == "__main__":

@@ -103,6 +103,22 @@ typedef struct {
 void chassis_control_get_default_config(chassis_control_config_t *config);
 esp_err_t chassis_control_init(const chassis_control_config_t *config);
 
+/* Opt-in relative IMU heading for zero-yaw translations. Enable while idle;
+ * ESP_ERR_NOT_FOUND means the gyro is not ready. A later sensor outage stops
+ * the active translation and leaves the setting enabled for new commands.
+ * Disabling takes effect immediately. Explicit turns use wheel odometry. */
+esp_err_t chassis_set_imu_correction(bool enabled);
+
+typedef struct {
+    bool enabled;           /* User preference for this boot. */
+    bool active;            /* A translation currently has a valid reference. */
+    float deviation_rad;    /* Actual yaw minus segment start; positive is CCW. */
+    float correction_rad_s; /* Slew-limited body yaw command while holding heading. */
+    uint32_t loss_count;    /* Active translations interrupted by loss of heading. */
+} chassis_heading_status_t;
+
+void chassis_get_heading_status(chassis_heading_status_t *status);
+
 /* Velocity commands are leased: refresh by calling periodically, otherwise the
  * chassis ramps to zero after velocity_command_timeout_ms. Positive X is
  * forward, positive Y is left, positive yaw is counter-clockwise. A relative
@@ -124,6 +140,8 @@ esp_err_t chassis_strafe_left_cm(float distance_cm, float speed_cm_s, uint32_t t
 esp_err_t chassis_strafe_right_cm(float distance_cm, float speed_cm_s, uint32_t timeout_ms);
 esp_err_t chassis_rotate_deg(float angle_deg, float speed_deg_s, uint32_t timeout_ms);
 
+/* Translation always comes from the encoders. During a heading hold, yaw and
+ * yaw rate use the gyro, referenced to the odometry frame at command start. */
 esp_err_t chassis_get_odometry(chassis_odometry_t *odometry);
 esp_err_t chassis_get_wheel_states(chassis_wheel_state_t states[CHASSIS_WHEEL_COUNT]);
 esp_err_t chassis_get_action_status(chassis_action_status_t *status);

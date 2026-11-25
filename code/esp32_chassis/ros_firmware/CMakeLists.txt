@@ -5,6 +5,7 @@ set(SDKCONFIG_DEFAULTS
 set(EXTRA_COMPONENT_DIRS
     "${CMAKE_CURRENT_LIST_DIR}/../components/board_config"
     "${CMAKE_CURRENT_LIST_DIR}/../components/encoder"
+    "${CMAKE_CURRENT_LIST_DIR}/../components/imu"
     "${CMAKE_CURRENT_LIST_DIR}/../components/pwm_motor"
     "${CMAKE_CURRENT_LIST_DIR}/../components/chassis_control"
     "${CMAKE_CURRENT_LIST_DIR}/../components/servo"

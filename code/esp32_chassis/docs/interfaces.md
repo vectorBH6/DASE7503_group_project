@@ -8,7 +8,7 @@
 | `encoder` | PCNT 对 AB 两相双边沿计数，毛刺滤波为 1000 ns。`encoder_get_count()` / `encoder_get_counts()` 读取原始累计值，`encoder_clear()` / `encoder_clear_all()` 清零。 |
 | `chassis_control` | `chassis_set_velocity(vx, vy, wz)` 使用 m/s 和 rad/s。`chassis_move_relative()` 以 m、rad 为单位启动异步动作；名称含 `_cm`、`_deg` 的封装使用厘米和度。`chassis_get_wheel_states()` 可读四轮的目标、实测速度、带符号的 PWM 和编码器计数。 |
 | `servo` | S1/S2 使用 50 Hz MCPWM。`servo_set_angle_deg()` 和 `servo_set_pulse_us()` 直接设置目标并取消插值。`servo_move_smooth_deg_at_speed()` 以 1～180 °/s 为上限、180 °/s² 加减速；`servo_move_smooth_deg()` 默认 90 °/s。 |
-| `imu` | `imu_init()` 识别 ICM-42670-P，`imu_read()` 返回原始读数、g 和 °/s。量程 ±4 g、±2000 °/s，采样率 400 Hz。轴向映射和偏置标定留给整机。 |
+| `imu` | `imu_init()` 识别 ICM-42670-P，`imu_read()` 返回原始读数、g 和 °/s。量程 ±4 g、±2000 °/s，芯片输出 400 Hz。正式固件用 `imu_heading_start()` 启动独立采样与静止标定，`imu_heading_read()` 提供相对航向（rad）、角速度（rad/s）及采样连续性编号。 |
 | `microros_bridge` | `microros_bridge_init_serial_transport()` 配置 UART0 的 micro-ROS 自定义传输，115200 baud、8-N-1。应用通过组件清单引入 micro-ROS ESP-IDF 24.x。 |
 
 ## 轮序与标定

@@ -20,7 +20,9 @@ source ~/esp/esp-idf-v5.5.5/export.sh
 cd ~/DASE7503_group_project/code/esp32_chassis/ros_firmware
 ```
 
-首次配置此工程时运行 `idf.py set-target esp32s3`，再运行 `idf.py build`。已经看到 `Project build complete` 可直接烧录。把板卡的 USB 转串口接口接到电脑，使用 VMware 时将该 USB 设备连接到 Ubuntu。查询插入板子后新增的端口：
+首次配置此工程时运行 `idf.py set-target esp32s3`，再运行 `idf.py build`。如果更新已有工程后提示 `Rebuild the cached micro-ROS library`，请运行 `idf.py clean-microros`，再运行 `idf.py reconfigure build`。这会重新下载并按本项目的 `app-colcon.meta` 构建 micro-ROS 库，让速度和舵机等指令有足够的接收空间。
+
+看到 `Project build complete` 后可烧录。把板卡的 USB 转串口接口接到电脑，使用 VMware 时将该 USB 设备连接到 Ubuntu。查询插入板子后新增的端口：
 
 ```bash
 ls -1 /dev/ttyUSB* /dev/ttyACM* 2>/dev/null
@@ -87,14 +89,16 @@ ros2 topic echo /chassis/status chassis_interfaces/msg/ChassisStatus --once --ti
 | 键 | 动作 |
 |---|---|
 | `w` / `s` | 前进 / 后退 |
-| `a` / `d` | 原地逆时针 / 顺时针旋转 |
+| `a` / `d` | 轻点原地向左 / 右微转，长按连续转向 |
 | `q` / `e` | 向左 / 向右平移 |
-| `g` / `h`，`t` / `y` | 增减平移速度，增减旋转速度；初始为 8 cm/s、30 °/s |
+| `g` / `h`，`t` / `y` | 增减平移速度、旋转速度。初始为 5 cm/s、15 °/s，旋转每档 5 °/s，范围 5～80 °/s。 |
 | 空格或 `x` | 发零速度停车，保留里程计 |
 | `z` / `c` | 锁存急停 / 解除手动急停 |
 | `?`，Ctrl+C | 显示帮助，退出遥控 |
 
-按住方向键持续运动；700 ms 收不到重复方向键时脚本发零速度。**切换到下面的指令控制前，先按空格停车，再按 Ctrl+C 退出键盘。** 终端 A 继续运行。
+在普通终端中，六个方向键单击后约 80 ms 自动发零速度，长按时最后一次重复后约 120 ms 发零速度。使用开发电脑的遥控窗口可在释放方向键时直接发零速度。[松键停车的操作步骤](../../microros_ws/README.md#松键即发停车指令)
+
+**切换到下面的指令控制前，先按空格停车，再按 Ctrl+C 退出键盘。** 终端 A 继续运行。
 
 ## 5. 终端 B · 发送单条指令
 
@@ -102,6 +106,7 @@ ros2 topic echo /chassis/status chassis_interfaces/msg/ChassisStatus --once --ti
 
 | 想做什么 | 在终端 B 执行 |
 |---|---|
+| 开启 / 关闭单次平移的 IMU 航向校正（上电静止约 2 秒后可开启，重启默认关闭） | `/usr/bin/python3 exmaple/esp32_control.py imu on` / `/usr/bin/python3 exmaple/esp32_control.py imu off` |
 | 前进 150 mm | `/usr/bin/python3 exmaple/esp32_control.py move --dx-mm 150 --linear-cm-s 8` |
 | 后退 150 mm | `/usr/bin/python3 exmaple/esp32_control.py move --dx-mm -150 --linear-cm-s 8` |
 | 左移 130 mm | `/usr/bin/python3 exmaple/esp32_control.py move --dy-mm 130 --linear-cm-s 8` |

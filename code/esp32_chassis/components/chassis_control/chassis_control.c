@@ -11,6 +11,7 @@
 #include "freertos/FreeRTOS.h"
 #include "freertos/semphr.h"
 #include "freertos/task.h"
+#include "imu.h"
 #include "pwm_motor.h"
 
 #define PI_F 3.14159265358979323846f
@@ -22,8 +23,13 @@
 #define SETTLED_SPEED_MPS 0.012f
 #define SETTLED_YAW_RAD_S 0.06f
 #define REQUIRED_SETTLED_MS 60U
+/* At 100 Hz allow two missed gyro updates at a segment boundary. A short
+ * dropout during motion can be bridged without certifying a stale endpoint. */
+#define HEADING_BOUNDARY_MAX_AGE_US 30000
 #define ACTION_POSITION_GAIN 1.8f
 #define ACTION_YAW_GAIN 2.0f
+/* A pure Twist carries no correction limit. Match the teleop's default turn speed. */
+#define VELOCITY_HOLD_MAX_YAW_RAD_S (30.0f * PI_F / 180.0f)
 #define OPPOSITE_FEEDBACK_CUTOFF_MPS 0.04f
 #define OVERSPEED_FLOOR_MPS 0.15f
 #define OVERSPEED_TARGET_FACTOR 2.0f
@@ -38,7 +44,7 @@ static const pwm_motor_id_t s_motor_ids[CHASSIS_WHEEL_COUNT] = {
     PWM_MOTOR_M1, PWM_MOTOR_M2, PWM_MOTOR_M3, PWM_MOTOR_M4,
 };
 
-typedef enum { MODE_STOP, MODE_VELOCITY, MODE_ACTION, MODE_ESTOP } control_mode_t;
+typedef enum { MODE_STOP, MODE_VELOCITY, MODE_VELOCITY_BLOCKED, MODE_ACTION, MODE_ESTOP } control_mode_t;
 
 typedef struct {
     float kp, ki, kd;
@@ -62,6 +68,15 @@ static int64_t s_action_started_us;
 static uint32_t s_action_timeout_ms;
 static int s_settled_cycles;
 static int64_t s_last_velocity_command_us;
+static bool s_imu_enabled;
+/* Only valid during a single translation. All fields are protected by s_lock. */
+static struct {
+    bool active;
+    uint32_t epoch;
+    double gyro_start;
+    double odom_start;
+    uint32_t loss_count;
+} s_heading;
 static bool s_initialized;
 static portMUX_TYPE s_lock = portMUX_INITIALIZER_UNLOCKED;
 /* Serialize all post-init PWM writes with emergency stop. Never hold s_lock
@@ -78,6 +93,49 @@ static float maxf_local(float a, float b) { return a > b ? a : b; }
 static bool finite_nonnegative(float value)
 {
     return isfinite(value) && value >= 0.0f;
+}
+
+static bool is_translation(float x, float y, float yaw)
+{
+    return (x != 0.0f || y != 0.0f) && yaw == 0.0f;
+}
+
+/* Called under s_lock on command acceptance. A failed request leaves an
+ * already-running command's reference intact. The IMU read copies cached
+ * values under a separate short lock; it never touches the I2C bus. */
+static esp_err_t begin_heading(bool translation)
+{
+    if (s_imu_enabled && translation) {
+        double yaw;
+        float rate;
+        uint32_t epoch;
+        int64_t age_us;
+        if (!imu_heading_read_with_age(&yaw, &rate, &epoch, &age_us) ||
+            age_us > HEADING_BOUNDARY_MAX_AGE_US) return ESP_ERR_NOT_FOUND;
+        s_heading.gyro_start = yaw;
+        s_heading.odom_start = s_odometry.yaw_rad;
+        s_heading.epoch = epoch;
+        s_heading.active = true;
+    } else {
+        s_heading.active = false;
+    }
+    return ESP_OK;
+}
+
+static bool velocity_expired(int64_t now_us)
+{
+    return now_us - s_last_velocity_command_us >
+           (int64_t)s_config.velocity_command_timeout_ms * 1000;
+}
+
+/* A speed change in the same direction is still the same key/velocity burst. */
+static bool continues_translation(float vx, float vy, int64_t now_us)
+{
+    if ((s_mode != MODE_VELOCITY && s_mode != MODE_VELOCITY_BLOCKED) ||
+        velocity_expired(now_us) || s_command_wz != 0.0f) return false;
+    const float dot = vx * s_command_vx + vy * s_command_vy;
+    const float cross = vx * s_command_vy - vy * s_command_vx;
+    return dot > 0.0f && fabsf(cross) <= 1.0e-4f * dot;
 }
 
 void chassis_control_get_default_config(chassis_control_config_t *config)
@@ -249,6 +307,7 @@ static void latch_fault(chassis_fault_t fault)
 {
     portENTER_CRITICAL(&s_lock);
     s_mode = MODE_ESTOP;
+    s_heading.active = false;
     if (s_fault == CHASSIS_FAULT_NONE) s_fault = fault;
     s_command_vx = s_command_vy = s_command_wz = 0.0f;
     s_current_vx = s_current_vy = s_current_wz = 0.0f;
@@ -345,10 +404,41 @@ static void control_task(void *arg)
         mecanum_forward(measured_wheel, &measured_vx, &measured_vy, &measured_wz);
 
         portENTER_CRITICAL(&s_lock);
+        if ((s_mode == MODE_VELOCITY || s_mode == MODE_VELOCITY_BLOCKED) &&
+            velocity_expired(now_us)) {
+            s_mode = MODE_STOP;
+            s_heading.active = false;
+            s_command_vx = s_command_vy = s_command_wz = 0.0f;
+        }
         const float old_yaw = (float)s_odometry.yaw_rad;
         s_odometry.x_m += (instant_vx * cosf(old_yaw) - instant_vy * sinf(old_yaw)) * actual_dt;
         s_odometry.y_m += (instant_vx * sinf(old_yaw) + instant_vy * cosf(old_yaw)) * actual_dt;
         s_odometry.yaw_rad += (double)instant_wz * actual_dt;
+        bool heading_lost = false;
+        bool heading_recent_for_arrival = true;
+        if (s_heading.active) {
+            double yaw;
+            float rate;
+            uint32_t epoch;
+            int64_t age_us;
+            if (imu_heading_read_with_age(&yaw, &rate, &epoch, &age_us) && epoch == s_heading.epoch) {
+                s_odometry.yaw_rad = s_heading.odom_start + (yaw - s_heading.gyro_start);
+                measured_wz = rate;
+                heading_recent_for_arrival = age_us <= HEADING_BOUNDARY_MAX_AGE_US;
+            } else {
+                /* A new epoch has an unrelated gyro origin. Stop this motion
+                 * and require a new segment before taking a fresh reference. */
+                s_heading.active = false;
+                heading_lost = true;
+                ++s_heading.loss_count;
+                if (s_mode == MODE_ACTION) {
+                    s_action_status.state = CHASSIS_ACTION_FAULT;
+                    s_mode = MODE_STOP;
+                } else {
+                    s_mode = MODE_VELOCITY_BLOCKED;
+                }
+            }
+        }
         s_odometry.vx_mps = measured_vx;
         s_odometry.vy_mps = measured_vy;
         s_odometry.wz_rad_s = measured_wz;
@@ -356,15 +446,13 @@ static void control_task(void *arg)
         control_mode_t mode = s_mode;
         float requested_vx = 0.0f, requested_vy = 0.0f, requested_wz = 0.0f;
         if (mode == MODE_VELOCITY) {
-            if ((uint64_t)(now_us - s_last_velocity_command_us) >
-                (uint64_t)s_config.velocity_command_timeout_ms * 1000ULL) {
-                s_mode = MODE_STOP;
-                s_command_vx = s_command_vy = s_command_wz = 0.0f;
-                mode = MODE_STOP;
-            } else {
-                requested_vx = s_command_vx;
-                requested_vy = s_command_vy;
-                requested_wz = s_command_wz;
+            requested_vx = s_command_vx;
+            requested_vy = s_command_vy;
+            requested_wz = s_command_wz;
+            if (s_heading.active) {
+                const float dyaw = (float)(s_heading.odom_start - s_odometry.yaw_rad);
+                const float limit = fminf(VELOCITY_HOLD_MAX_YAW_RAD_S, s_config.maximum_angular_speed_rad_s);
+                requested_wz = clampf_local(ACTION_YAW_GAIN * dyaw, -limit, limit);
             }
         } else if (mode == MODE_ACTION) {
             const double dx_world = s_goal_x - s_odometry.x_m;
@@ -391,13 +479,15 @@ static void control_task(void *arg)
             const bool within_goal = remaining <= POSITION_TOLERANCE_M &&
                                      fabsf(dyaw) <= YAW_TOLERANCE_RAD;
             if (within_goal) requested_vx = requested_vy = requested_wz = 0.0f;
-            if (within_goal && hypotf(measured_vx, measured_vy) <= SETTLED_SPEED_MPS &&
+            if (within_goal && heading_recent_for_arrival &&
+                hypotf(measured_vx, measured_vy) <= SETTLED_SPEED_MPS &&
                 fabsf(measured_wz) <= SETTLED_YAW_RAD_S) {
                 if (++s_settled_cycles >=
                     (int)((REQUIRED_SETTLED_MS + s_config.control_period_ms - 1U) /
                           s_config.control_period_ms)) {
                     s_action_status.state = CHASSIS_ACTION_SUCCEEDED;
                     s_mode = MODE_STOP;
+                    s_heading.active = false;
                     mode = MODE_STOP;
                     requested_vx = requested_vy = requested_wz = 0.0f;
                 }
@@ -405,14 +495,16 @@ static void control_task(void *arg)
                 s_settled_cycles = 0;
             }
             if (mode == MODE_ACTION && s_action_timeout_ms > 0 &&
-                (uint64_t)(now_us - s_action_started_us) > (uint64_t)s_action_timeout_ms * 1000ULL) {
+                now_us - s_action_started_us > (int64_t)s_action_timeout_ms * 1000) {
                 s_action_status.state = CHASSIS_ACTION_TIMED_OUT;
                 s_mode = MODE_STOP;
+                s_heading.active = false;
                 mode = MODE_STOP;
                 requested_vx = requested_vy = requested_wz = 0.0f;
             }
         }
         portEXIT_CRITICAL(&s_lock);
+        if (heading_lost) ESP_LOGW(TAG, "IMU heading lost; stopping translation");
 
         if (mode == MODE_ESTOP) {
             (void)stop_motor_outputs();
@@ -566,6 +658,46 @@ esp_err_t chassis_control_init(const chassis_control_config_t *config)
 
 static esp_err_t ensure_initialized(void) { return s_initialized ? ESP_OK : ESP_ERR_INVALID_STATE; }
 
+esp_err_t chassis_set_imu_correction(bool enabled)
+{
+    if (ensure_initialized() != ESP_OK) return ESP_ERR_INVALID_STATE;
+    portENTER_CRITICAL(&s_lock);
+    if (enabled) {
+        const bool moving = s_mode == MODE_ACTION || (s_mode == MODE_VELOCITY &&
+            (s_command_vx != 0.0f || s_command_vy != 0.0f || s_command_wz != 0.0f));
+        if (!s_imu_enabled && moving) {
+            portEXIT_CRITICAL(&s_lock);
+            return ESP_ERR_INVALID_STATE;
+        }
+        double yaw;
+        float rate;
+        uint32_t epoch;
+        if (!imu_heading_read(&yaw, &rate, &epoch)) {
+            portEXIT_CRITICAL(&s_lock);
+            return ESP_ERR_NOT_FOUND;
+        }
+    }
+    s_imu_enabled = enabled;
+    if (!enabled) {
+        s_heading.active = false;
+        if (s_mode == MODE_VELOCITY_BLOCKED) s_mode = MODE_STOP;
+    }
+    portEXIT_CRITICAL(&s_lock);
+    return ESP_OK;
+}
+
+void chassis_get_heading_status(chassis_heading_status_t *status)
+{
+    if (status == NULL) return;
+    portENTER_CRITICAL(&s_lock);
+    status->enabled = s_imu_enabled;
+    status->active = s_heading.active;
+    status->deviation_rad = s_heading.active ? (float)(s_odometry.yaw_rad - s_heading.odom_start) : 0.0f;
+    status->correction_rad_s = s_heading.active ? s_current_wz : 0.0f;
+    status->loss_count = s_heading.loss_count;
+    portEXIT_CRITICAL(&s_lock);
+}
+
 esp_err_t chassis_set_velocity(float vx_mps, float vy_mps, float wz_rad_s)
 {
     if (ensure_initialized() != ESP_OK) return ESP_ERR_INVALID_STATE;
@@ -583,13 +715,24 @@ esp_err_t chassis_set_velocity(float vx_mps, float vy_mps, float wz_rad_s)
         portEXIT_CRITICAL(&s_lock);
         return ESP_ERR_INVALID_STATE;
     }
-    s_mode = MODE_VELOCITY;
+    const int64_t now_us = esp_timer_get_time();
+    esp_err_t err = ESP_OK;
+    const bool translation = is_translation(vx_mps, vy_mps, wz_rad_s);
+    if (s_imu_enabled && translation && continues_translation(vx_mps, vy_mps, now_us)) {
+        /* Replayed or refreshed packets may renew a lease, never re-zero yaw
+         * or resume a burst that lost its IMU reference. */
+        if (s_mode == MODE_VELOCITY_BLOCKED) err = ESP_ERR_NOT_FOUND;
+    } else {
+        err = begin_heading(translation);
+    }
+    if (err != ESP_OK) s_heading.active = false;
+    s_mode = err == ESP_OK ? MODE_VELOCITY : MODE_VELOCITY_BLOCKED;
     s_command_vx = vx_mps;
     s_command_vy = vy_mps;
     s_command_wz = wz_rad_s;
-    s_last_velocity_command_us = esp_timer_get_time();
+    s_last_velocity_command_us = now_us;
     portEXIT_CRITICAL(&s_lock);
-    return ESP_OK;
+    return err;
 }
 
 esp_err_t chassis_move_relative(float dx_m, float dy_m, float dyaw_rad,
@@ -609,6 +752,11 @@ esp_err_t chassis_move_relative(float dx_m, float dy_m, float dyaw_rad,
     if (s_mode == MODE_ESTOP || s_action_status.state == CHASSIS_ACTION_RUNNING) {
         portEXIT_CRITICAL(&s_lock);
         return ESP_ERR_INVALID_STATE;
+    }
+    esp_err_t err = begin_heading(is_translation(dx_m, dy_m, dyaw_rad));
+    if (err != ESP_OK) {
+        portEXIT_CRITICAL(&s_lock);
+        return err;
     }
     const double x0 = s_odometry.x_m, y0 = s_odometry.y_m, yaw0 = s_odometry.yaw_rad;
     s_goal_x = x0 + dx_m * cos(yaw0) - dy_m * sin(yaw0);
@@ -693,6 +841,7 @@ esp_err_t chassis_reset_odometry(void)
         portEXIT_CRITICAL(&s_lock);
         return ESP_ERR_INVALID_STATE;
     }
+    if (s_heading.active) s_heading.odom_start -= s_odometry.yaw_rad;
     memset(&s_odometry, 0, sizeof(s_odometry));
     portEXIT_CRITICAL(&s_lock);
     return ESP_OK;
@@ -704,6 +853,7 @@ esp_err_t chassis_cancel_action(void)
     portENTER_CRITICAL(&s_lock);
     if (s_mode == MODE_ACTION) {
         s_mode = MODE_STOP;
+        s_heading.active = false;
         s_action_status.state = CHASSIS_ACTION_CANCELLED;
     }
     portEXIT_CRITICAL(&s_lock);
@@ -720,6 +870,7 @@ esp_err_t chassis_stop(void)
     }
     if (s_mode == MODE_ACTION) s_action_status.state = CHASSIS_ACTION_CANCELLED;
     s_mode = MODE_STOP;
+    s_heading.active = false;
     s_command_vx = s_command_vy = s_command_wz = 0.0f;
     portEXIT_CRITICAL(&s_lock);
     return ESP_OK;
@@ -734,6 +885,7 @@ esp_err_t chassis_emergency_stop(void)
         s_action_status.state = CHASSIS_ACTION_CANCELLED;
     }
     s_mode = MODE_ESTOP;
+    s_heading.active = false;
     s_command_vx = s_command_vy = s_command_wz = 0.0f;
     s_current_vx = s_current_vy = s_current_wz = 0.0f;
     for (int i = 0; i < CHASSIS_WHEEL_COUNT; ++i) {
