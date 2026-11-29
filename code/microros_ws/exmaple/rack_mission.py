@@ -546,13 +546,15 @@ class Field:
                     and self._travel_clear(back_on_line, goal, geometry)):
                 return self._compress(start, [*approach, back_on_line, goal])
             return self._compress(start, [*approach, *self._clear_path(past_c, goal, geometry)])
-        if carrying and rack in ("C", "D"):
-            # Align C with slot 4 before advancing and D with its turning
-            # lane before reversing. Avoid a long two-axis loaded approach.
+        if carrying and rack in ("A", "C", "D"):
+            # Clear END on the pickup side before transporting A. A diagonal
+            # skimming END can split into two consecutive strafes on the robot.
+            # C advances along its unload line; D reverses along its turning lane.
             aligned = (start[0], goal[1])
             if self._travel_clear(start, aligned, geometry) and self._travel_clear(aligned, goal, geometry):
                 return self._compress(start, (aligned, goal))
-            return self._clear_path(start, goal, geometry)
+            if rack != "A":
+                return self._clear_path(start, goal, geometry)
         if carrying:
             return self._transit_path(start, goal, geometry)
         # A clear shallow approach can bypass the two stops at the centre aisle.
@@ -574,7 +576,8 @@ DEFAULT_ROBOT = {
     "loaded_echo_boxes_m": [],  # measured payload returns [xmin, xmax, ymin, ymax] in body frame
     "clearance_m": 0.025, "linear_mps": 0.34, "angular_deg_s": 50.0,
     "turnaround_deg_s": 65.0,
-    "precision_mps": 0.16, "dock_mps": 0.14, "dock_max_m": 0.45,
+    "precision_mps": 0.16, "dock_mps": 0.18, "dock_max_m": 0.45,
+    "withdrawal_mps": 0.22, "loaded_turn_mps": 0.22,
     "translation_scale_x": 1.05, "translation_scale_y": 1.1,  # encoder metres per floor metre in body axes
     "dock_half_width_m": 0.065, "dock_tolerance_m": 0.025,
     "servo_id": 2, "up_angle_deg": 0, "down_angle_deg": 145,
@@ -589,10 +592,14 @@ def servo_speed(settings, up):
     return max(1., min(speed, 180.))  # ESP32 smooth-motion command limits, degrees/s.
 
 
-def move_limits(settings, *, docking, precision, turnaround, carrying):
+def move_limits(settings, *, docking, precision, turnaround, carrying, withdrawal=False):
     if docking:
         linear = settings["dock_mps"]
-    elif precision or (turnaround and carrying):
+    elif turnaround and carrying:
+        linear = min(settings["loaded_turn_mps"], settings["linear_mps"])
+    elif withdrawal:
+        linear = min(settings["withdrawal_mps"], settings["linear_mps"])
+    elif precision:
         linear = settings["precision_mps"]
     else:
         linear = settings["linear_mps"]
@@ -632,7 +639,8 @@ def validate_robot(settings):
             or settings["up_angle_deg"] == settings["down_angle_deg"]):
         raise ValueError("请检查舵机接口、升降角度与限速")
     if not (settings["imu_max_disagreement_deg"] <= 90
-            and settings["dock_mps"] <= settings["precision_mps"] <= settings["linear_mps"] <= 1.0
+            and max(settings["dock_mps"], settings["precision_mps"]) <= settings["linear_mps"] <= 1.0
+            and max(settings["withdrawal_mps"], settings["loaded_turn_mps"]) <= 1.0
             and math.radians(settings["angular_deg_s"]) <= CHASSIS_MAX_YAW_RAD_S
             and math.radians(settings["turnaround_deg_s"]) <= CHASSIS_MAX_YAW_RAD_S
             and settings["laser_max_gap_deg"] <= 90
@@ -1056,7 +1064,7 @@ class Robot:
                 continue
             raise RuntimeError(f"雷达检测到运动路径内的障碍，车体坐标 ({px:.2f}, {py:.2f}) m")
 
-    def move(self, dx, dy, dyaw, *, docking=False, precision=False, turnaround=False, verify_heading=False):
+    def move(self, dx, dy, dyaw, *, docking=False, precision=False, turnaround=False, verify_heading=False, withdrawal=False):
         check_move(dx, dy, dyaw, docking=docking, turnaround=turnaround)
         self.wait(0)
         if not any((dx, dy, dyaw)):
@@ -1068,7 +1076,8 @@ class Robot:
         start = s.x_m, s.y_m, s.yaw_rad
         wheel_dx = dx * c["translation_scale_x"]
         wheel_dy = dy * c["translation_scale_y"]
-        speed, angular = move_limits(c, docking=docking, precision=precision, turnaround=turnaround, carrying=self.carrying)
+        speed, angular = move_limits(c, docking=docking, precision=precision, turnaround=turnaround,
+                                     carrying=self.carrying, withdrawal=withdrawal)
         self._guard(dx, dy, dyaw, start, speed, docking)
         request = max(self._last_id, s.last_command_id, s.action_id) + 1
         if request > 0xFFFFFFFF:
@@ -2145,6 +2154,24 @@ def combined_withdrawal(field, key, released, withdrawal, obstacles):
     return None
 
 
+def c_approach_withdrawal(field, released, c_view, obstacles):
+    """Continue B's straight withdrawal to the cross aisle serving C, when clear."""
+    forward, _ = rotated(c_view[0]-released[0], c_view[1]-released[1], -released[2])
+    if -forward <= field.drop_withdrawal:
+        return None
+    fork_exit = _field_shift(released, -field.drop_withdrawal)
+    bend = _field_shift(released, forward)
+    axis = field.start[2]
+    to_c = rotated(c_view[0]-bend[0], c_view[1]-bend[1], -axis)
+    if (shallow_translation(*to_c)
+            and field.withdrawal_clear(released, fork_exit, obstacles, "B")
+            and field.segment_clear(fork_exit, bend, obstacles, yaw=released[2], extra_m=field.corner_margin)
+            and field.turn_clear(bend, axis, obstacles)
+            and field.segment_clear(bend, c_view, obstacles, yaw=axis, extra_m=field.corner_margin)):
+        return -forward
+    return None
+
+
 def end_withdrawal(field, cfg, key, drop, pre, obstacles, sidestep):
     # Search back along the fork axis. Among clear views prefer the target
     # QR distance; at equal distance error prefer the shorter withdrawal.
@@ -2187,6 +2214,7 @@ def delivery_plan(field, order, end_views, *, start_view, cfg, legs=None):
     itinerary = []
     pos = field.start
     final_withdrawal = None
+    next_scan = None
     field.end_turn_pose = None
 
     def leg(name, points, *, rack=None, carrying=False, yaw_to=None, **details):
@@ -2211,9 +2239,11 @@ def delivery_plan(field, order, end_views, *, start_view, cfg, legs=None):
     leg("停车识别 START", [])
     leg("原地右转 50° 回正", [], yaw_to=field.start[2])
     pos = field.start
-    for key in order:
+    for step, key in enumerate(order):
         index = drop_index(field, key, order)
-        pre, pick = select_rack_scan_pose(cfg, field, key, obstacles, pos), field.pickup(key)
+        pre = next_scan or select_rack_scan_pose(cfg, field, key, obstacles, pos)
+        next_scan = None
+        pick = field.pickup(key)
         drop_pre, drop = field.drop_approach(index), field.drop(index)
         turn = d_turnaround_pose(field, key)
         if turn is not None:
@@ -2273,8 +2303,9 @@ def delivery_plan(field, order, end_views, *, start_view, cfg, legs=None):
                 turn_goal = loaded_diagonal_turn(cfg, field, pos, drop, obstacles)
         if turn_goal is not None:
             arrival = turn_goal
+            speed, angular = move_limits(cfg["robot"], docking=False, precision=False, turnaround=True, carrying=True)
             leg("D 架斜移掉头至卸货线", [arrival], rack=key, carrying=True, yaw_to=arrival[2],
-                action="turnaround", linear_mps=cfg["robot"]["precision_mps"], angular_deg_s=cfg["robot"]["angular_deg_s"])
+                action="turnaround", linear_mps=speed, angular_deg_s=math.degrees(angular))
         else:
             if reverse_yaw is not None:
                 arrival = loaded_turn_position(field, drop_pre, drop, reverse_yaw, obstacles)
@@ -2307,6 +2338,11 @@ def delivery_plan(field, order, end_views, *, start_view, cfg, legs=None):
         combined = combined_withdrawal(field, key, drop, final_withdrawal, obstacles)
         if combined is not None:
             exit_pose = final_withdrawal
+        elif key == "B" and step+1 < len(order) and order[step+1] == "C":
+            next_scan = select_rack_scan_pose(cfg, field, "C", obstacles, exit_pose)
+            retreat = c_approach_withdrawal(field, drop, next_scan, obstacles)
+            if retreat is not None:
+                exit_pose = _field_shift(drop, -retreat)
         leg(f"{key} 架退叉", [exit_pose], rack=key)
         pos = exit_pose
         if final_withdrawal is not None and final_withdrawal != exit_pose:
@@ -2410,10 +2446,11 @@ class Mission:
         self._decision(reason, action, retry=True)
 
     def translate(self, forward, left, *, tolerance_m=PRECISION_TOLERANCE_M,
-                  precision=False, verify_heading=False):
+                  precision=False, verify_heading=False, withdrawal=False):
         """Return false when the operator explicitly ends a translation off target."""
         try:
-            self.robot.move(forward, left, 0., precision=precision, verify_heading=verify_heading)
+            self.robot.move(forward, left, 0., precision=precision, verify_heading=verify_heading,
+                            withdrawal=withdrawal)
             return True
         except StoppedTranslationTimeout as stopped:
             # Small visual offsets must make measurable progress before they
@@ -2531,7 +2568,8 @@ class Mission:
                 dx, dy = rotated(*step, yaw)
                 if not self.field.segment_clear((x,y), (x+dx,y+dy), self.obstacles, self.robot.carrying, yaw=yaw):
                     self.confirm_override("载货对齐通道后的直线路径净空不足", "按当前车身轴单向平移")
-                if not self.translate(*step, tolerance_m=tolerance, precision=precision):
+                fine_adjustment = not transit and (step[1] != 0. or abs(step[0]) < self.field.drop_staging)
+                if not self.translate(*step, tolerance_m=tolerance, precision=precision or fine_adjustment):
                     return
                 continue
             # Small body components compensate a measured yaw offset on a long
@@ -2622,15 +2660,25 @@ class Mission:
             except NoRouteError as exc:
                 self.confirm_retry(str(exc), "按当前里程计位置重新规划到本段终点的路线")
         self.face(axis)
+        start = self.pose()
+        previous = path[-2] if len(path) > 1 else start
+        _, final_left = rotated(goal[0]-previous[0], goal[1]-previous[1], -axis)
+        straight_finish = rack in ("C", "D") and self.robot.carrying and abs(final_left) < 1e-8
+        if rack == "C" and straight_finish and len(path) == 2:
+            # End the strafe on the line through slot 4 parallel to the actual
+            # chassis. A 1° yaw offset over 76 cm shifts this bend by 1.3 cm.
+            yaw = start[2]
+            forward, _ = rotated(goal[0]-path[0][0], goal[1]-path[0][1], -yaw)
+            bend = _field_shift((*goal[:2], yaw), -forward)[:2]
+            to_bend = rotated(bend[0]-start[0], bend[1]-start[1], -yaw)
+            if (shallow_translation(*to_bend)
+                    and self.field.segment_clear(start, bend, self.obstacles, True, yaw=yaw)
+                    and self.field.segment_clear(bend, goal, self.obstacles, True, yaw=yaw)):
+                path = [bend, path[-1]]
         self.log("path", stage=self.stage, rack=rack, start=self.pose(), waypoints=path,
                  carrying=self.robot.carrying, hold_yaw_rad=axis)
-        previous = self.pose()[:2]
         for i, point in enumerate(path):
-            _, lateral = rotated(point[0]-previous[0], point[1]-previous[1], -axis)
-            straight_finish = (rack in ("C", "D") and self.robot.carrying and i == len(path)-1
-                               and abs(lateral) < 1e-8)
-            self.move_to(point, hold_yaw=axis, transit=True, straight_finish=straight_finish)
-            previous = point
+            self.move_to(point, hold_yaw=axis, transit=True, straight_finish=straight_finish and i == len(path)-1)
         self.face(goal[2])
 
     def transfer_after_scan(self, key, pinned):
@@ -2790,7 +2838,7 @@ class Mission:
         self.robot.servo(True)
         del self.obstacles[key]
 
-    def deliver(self, key, index, withdrawal=None):
+    def deliver(self, key, index, withdrawal=None, *, next_key=None):
         pre, drop = self.field.drop_approach(index), self.field.drop(index)
         start = self.pose()
         exit_pose = reverse_delivery_exit(self.field, key, start)
@@ -2822,7 +2870,7 @@ class Mission:
             self.stage_at("进入卸货位", rack=key, slot=index+1)
         if transport_goal[:2] != drop[:2] or self.cfg["wall_fix"]["enabled"]:
             self.fix_from_walls()
-            self.move_to(drop, precision=True, hold_yaw=drop[2], straight_finish=turn_goal is not None)
+            self.move_to(drop, precision=turn_goal is None, hold_yaw=drop[2], straight_finish=turn_goal is not None)
         self.stage_at("放下", rack=key, slot=index+1)
         placed = self.field.dropped_obstacle(key, index, self.pose(), confirm_override=self.confirm_override)
         self.robot.servo(False)
@@ -2833,12 +2881,20 @@ class Mission:
         released = self.pose()
         combined = combined_withdrawal(self.field, key, released, withdrawal, self.obstacles)
         retreat = self.field.drop_withdrawal if combined is None else combined
+        c_transfer = None
+        if key == "B" and next_key == "C" and withdrawal is None:
+            c_transfer = c_approach_withdrawal(self.field, released, self.field.approach("C"), self.obstacles)
+            if c_transfer is not None:
+                retreat = c_transfer
         self.stage_at("退叉", rack=key, reverse_m=retreat)
         exit_pose = _field_shift(released, -retreat)
         if not self.field.withdrawal_clear(released, exit_pose, self.obstacles, key):
             self.confirm_override(f"{key} 架直退通道或退出位置净空不足",
                                   f"沿当前车身方向直退 {100*retreat:.1f} cm")
-        self.translate(-retreat, 0., tolerance_m=TRANSIT_TOLERANCE_M, precision=True)
+        if c_transfer is not None:
+            self.translate(-retreat, 0., tolerance_m=TRANSIT_TOLERANCE_M)
+        else:
+            self.translate(-retreat, 0., tolerance_m=TRANSIT_TOLERANCE_M, withdrawal=True)
         parked = self.pose()
         if not self.field.segment_clear(parked, parked, self.obstacles, yaw=parked[2]):
             self.confirm_override(f"{key} 架退叉后里程计仍在障碍物范围内", "接受当前停车位置为已退出，结束退叉")
@@ -2868,9 +2924,11 @@ class Mission:
         self.log("started", order=order)
         self.stage_at("原地右转 50° 回正")
         self.face(self.field.start[2])
-        for key in order:
+        for step, key in enumerate(order):
             self.pickup(key)
-            self.deliver(key, drop_index(self.field, key, order), final_withdrawal if key == order[-1] else None)
+            next_key = order[step+1] if step+1 < len(order) else None
+            self.deliver(key, drop_index(self.field, key, order), final_withdrawal if next_key is None else None,
+                         next_key=next_key)
         self.vision.evidence(self.scan_end(end_views, order[-1] if final_withdrawal is not None else None))
         self.robot.wait(0)
         self.stage_at("完成")
@@ -2906,9 +2964,10 @@ class SimRobot:
                 points.append(rotated(a-x,b-y,-yaw))
         return points
 
-    def move(self, dx, dy, dyaw, *, docking=False, precision=False, turnaround=False, verify_heading=False):
+    def move(self, dx, dy, dyaw, *, docking=False, precision=False, turnaround=False, verify_heading=False, withdrawal=False):
         check_move(dx, dy, dyaw, docking=docking, turnaround=turnaround)
-        speed, angular = move_limits(self.cfg, docking=docking, precision=precision, turnaround=turnaround, carrying=self.carrying)
+        speed, angular = move_limits(self.cfg, docking=docking, precision=precision, turnaround=turnaround,
+                                     carrying=self.carrying, withdrawal=withdrawal)
         wheel_dx = dx*self.cfg["translation_scale_x"]
         wheel_dy = dy*self.cfg["translation_scale_y"]
         self.log("move_sent", dx_m=wheel_dx, dy_m=wheel_dy, target_forward_m=dx, target_left_m=dy, dyaw_rad=dyaw, docking=docking,

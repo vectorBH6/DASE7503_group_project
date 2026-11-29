@@ -105,7 +105,7 @@ class RackOffsetTest(unittest.TestCase):
               patch.object(robot, "move", wraps=robot.move) as move,
               contextlib.redirect_stdout(io.StringIO())):
             mission.manual_offset("D")
-        move.assert_called_once_with(0., -0.08, 0., precision=True, verify_heading=False)
+        move.assert_called_once_with(0., -0.08, 0., precision=True, verify_heading=False, withdrawal=False)
         decision, = [row for row in records if row["event"] == "operator_decision"]
         self.assertEqual(decision["decision"], "continue")
         applied, = [row for row in records if row["event"] == "manual_offset_applied"]

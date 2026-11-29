@@ -248,7 +248,7 @@ class RobotOdometryTest(unittest.TestCase):
         self.assertAlmostEqual(end[0], robot.start[0] + .50 * math.cos(robot.start[2]))
         self.assertAlmostEqual(end[1], robot.start[1] + .50 * math.sin(robot.start[2]))
         self.assertAlmostEqual(end[2], robot.start[2])
-        self.assertEqual(robot.move_pub.publish.call_args.args[0].max_linear_speed_mps, .14)
+        self.assertEqual(robot.move_pub.publish.call_args.args[0].max_linear_speed_mps, .18)
 
         robot.servo_type = SimpleNamespace
         robot._servo_id, robot._last_angle = 1, robot.cfg["down_angle_deg"]
@@ -332,7 +332,7 @@ class RobotOdometryTest(unittest.TestCase):
         self.assertAlmostEqual(msg.dx_m, -.75 * robot.cfg["translation_scale_x"])
         self.assertAlmostEqual(msg.dy_m, .415 * robot.cfg["translation_scale_y"])
         self.assertAlmostEqual(msg.dyaw_rad, math.pi)
-        self.assertAlmostEqual(msg.max_linear_speed_mps, robot.cfg["precision_mps"])
+        self.assertAlmostEqual(msg.max_linear_speed_mps, robot.cfg["loaded_turn_mps"])
         self.assertAlmostEqual(msg.max_angular_speed_rad_s, math.radians(robot.cfg["angular_deg_s"]))
         robot.sync_heading.assert_called_with(force=True)
 
@@ -481,6 +481,8 @@ class DefaultRackMissionTest(unittest.TestCase):
         for row in self.events:
             if row["event"] == "stage":
                 target_rack = row.get("rack") if row["stage"] == "前往货架" else None
+                if row["stage"] == "退叉" and row["rack"] == "B":
+                    target_rack = "C"
             elif (row["event"] == "move_sent" and target_rack in ("B", "C")
                   and row["target_forward_m"] < -1.0):
                 long_returns.append(target_rack)
@@ -531,12 +533,17 @@ class DefaultRackMissionTest(unittest.TestCase):
                 self.assertTrue(approach["carrying"])
                 self.assertEqual(start, parked)
                 self.assertEqual(start[0], end[0])
-                reverse_target = .55 if rack == "D" else .34
+                reverse_target = {"B": 2.75-1.2058, "D": .55}.get(rack, .34)
                 self.assertAlmostEqual(start[1] - end[1], reverse_target)
                 self.assertEqual(following["points"][0], end)
 
                 commands = (row for row in self.events[i+1:] if row["event"] == "move_sent")
                 first = next(commands)
+                if rack == "B":
+                    c_view = next(row["waypoints"][-1] for row in self.events[i+1:]
+                                  if row["event"] == "path" and row["rack"] == "C" and not row["carrying"])
+                    x, y, yaw = release["pose"]
+                    reverse_target = -rack_mission.rotated(c_view[0]-x, c_view[1]-y, -yaw)[0]
                 self.assertFalse(first["carrying"])
                 self.assertEqual((first["target_left_m"], first["dyaw_rad"]), (0., 0.))
                 self.assertAlmostEqual(first["target_forward_m"], -reverse_target, places=4)
@@ -549,7 +556,10 @@ class DefaultRackMissionTest(unittest.TestCase):
                     reverse -= maneuver["target_forward_m"]
                 else:
                     self.fail("Missing a lateral move or turn after release")
-                self.assertAlmostEqual(reverse, 0.55 if rack == "D" else 0.34, places=4)
+                self.assertAlmostEqual(reverse, reverse_target, places=4)
+                if rack == "B":
+                    self.assertLess(abs(maneuver["target_forward_m"]), .005)
+                    self.assertLess(maneuver["target_left_m"], -.35)
                 if rack == "D":
                     self.assertAlmostEqual(maneuver["target_left_m"], 0.235)
                     self.assertAlmostEqual(next(commands)["dyaw_rad"], math.radians(45))
@@ -573,6 +583,52 @@ class DefaultRackMissionTest(unittest.TestCase):
                 self.assertGreater(advance[0], .70)
                 self.assertEqual(advance[1], 0.)
                 self.assertLessEqual(math.dist(robot.pose()[:2], field.drop(3)[:2]), .020)
+
+    def test_c_uses_first_strafe_to_compensate_heading_and_stopping_error(self):
+        cfg = rack_mission.load_config(WORKSPACE/"field.json", no_lidar=True)
+        field = rack_mission.Field(cfg["field"], cfg["robot"])
+        robot = rack_mission.SimRobot(cfg, Mock())
+        mission = rack_mission.Mission(cfg, field, robot, None, Mock())
+        robot.actual[:] = robot.odom[:] = (1.70, .315, math.radians(-.7))
+        robot.carrying = True
+        del mission.obstacles["C"]
+        for index, key in enumerate("AB"):
+            mission.obstacles[key] = field.dropped_obstacle(key, index)
+        move = robot.move
+
+        def with_measured_error(forward, left, turn, **kw):
+            if left > .30:
+                move(forward, left-.006, turn, **kw)
+                robot.actual[2] = robot.odom[2] = math.radians(-1.2)
+            else:
+                move(forward, left, turn, **kw)
+
+        with patch.object(robot, "move", side_effect=with_measured_error) as commands:
+            mission.navigate(field.drop(3), rack="C")
+        strafe, advance = [cmd.args for cmd in commands.call_args_list]
+        self.assertGreater(strafe[1], .405)
+        self.assertGreater(advance[0], .70)
+        self.assertEqual(advance[1:], (0., 0.))
+        self.assertLess(math.dist(robot.pose()[:2], field.drop(3)[:2]), .020)
+
+    def test_b_to_c_extended_reverse_falls_back_when_the_aisle_is_blocked(self):
+        field = rack_mission.Field(self.cfg["field"], self.cfg["robot"])
+        obstacles = dict(field.racks)
+        for index, key in enumerate("AB"):
+            obstacles[key] = field.dropped_obstacle(key, index)
+        # Actual B release heading and position on the 181.175 s run.
+        released = (2.747, .725, math.radians(-.3))
+        view = (1.2058, .315, 0.)
+        reverse = rack_mission.c_approach_withdrawal(field, released, view, obstacles)
+        self.assertGreater(reverse, 1.50)
+        bend = rack_mission._field_shift(released, -reverse)
+        self.assertTrue(field.segment_clear(bend, view, obstacles, extra_m=.05))
+        for blocked in ((1.85, .73), (1.22, .51)):
+            with self.subTest(blocked=blocked):
+                obstacles["D"] = blocked
+                self.assertTrue(field.withdrawal_clear(
+                    released, rack_mission._field_shift(released, -field.drop_withdrawal), obstacles, "B"))
+                self.assertIsNone(rack_mission.c_approach_withdrawal(field, released, view, obstacles))
 
     def test_simulated_translation_gains_can_be_tuned_separately(self):
         cfg = rack_mission.load_config(WORKSPACE / "field.json", no_lidar=True)
@@ -651,7 +707,7 @@ class DefaultRackMissionTest(unittest.TestCase):
             mission.deliver("A", 0)
         reader.assert_called_once_with(robot)
         servo.assert_called_once_with(False)
-        move.assert_called_once_with(-field.drop_withdrawal, 0., 0., precision=True, verify_heading=False)
+        move.assert_called_once_with(-field.drop_withdrawal, 0., 0., precision=False, verify_heading=False, withdrawal=True)
 
     def test_real_preflight_accepts_stock_pixel_configuration(self):
         cfg = rack_mission.load_config(WORKSPACE / "field.json", no_lidar=True)
@@ -1162,7 +1218,7 @@ class DefaultRackMissionTest(unittest.TestCase):
             self.assertAlmostEqual(empty["max_angular_rad_s"], math.radians(rack_mission.DEFAULT_ROBOT["turnaround_deg_s"]))
             self.assertLess(loaded["target_forward_m"], -.3)
             self.assertGreater(loaded["target_left_m"], .3)
-            self.assertAlmostEqual(loaded["max_linear_mps"], self.cfg["robot"]["precision_mps"])
+            self.assertAlmostEqual(loaded["max_linear_mps"], self.cfg["robot"]["loaded_turn_mps"])
             self.assertAlmostEqual(loaded["max_angular_rad_s"], math.radians(self.cfg["robot"]["angular_deg_s"]))
             scan = next(i for i, e in enumerate(trace) if e["event"] == "simulated_qr"
                         and e["text"].startswith("RACKD_"))
@@ -1362,17 +1418,23 @@ class DefaultRackMissionTest(unittest.TestCase):
                 final = path["waypoints"][-1]
                 previous = path["waypoints"][-2]
                 self.assertGreater(abs(final[0]-previous[0]), .26)
+                self.assertAlmostEqual(previous[0], path["start"][0], delta=.002)
                 if rack == "C":
-                    self.assertEqual(previous[0], path["start"][0])
-                    self.assertEqual(previous[1], final[1])
-                    at_path = events.index(path)
-                    entry = next(i for i in range(at_path, len(events)) if events[i]["event"] == "stage"
-                                 and events[i]["stage"] == "放下")
-                    last = next(e for e in reversed(events[at_path:entry]) if e["event"] == "move_sent")
-                    self.assertGreater(last["target_forward_m"], .7)
-                    self.assertEqual(last["target_left_m"], 0.)
+                    _, side = rack_mission.rotated(final[0]-previous[0], final[1]-previous[1], -path["start"][2])
+                    self.assertAlmostEqual(side, 0.)
                 else:
-                    self.assertGreater(abs(final[1]-previous[1]), .02)
+                    self.assertAlmostEqual(previous[1], final[1])
+                at_path = events.index(path)
+                entry = next(i for i in range(at_path, len(events)) if events[i]["event"] == "stage"
+                             and events[i]["stage"] == "放下")
+                lateral, longitudinal = [e for e in events[at_path:entry] if e["event"] == "move_sent"]
+                self.assertLess(abs(lateral["target_forward_m"]), .01)
+                self.assertGreater(abs(lateral["target_left_m"]), .20)
+                self.assertGreater(longitudinal["target_forward_m"], .7)
+                if rack == "C":
+                    self.assertEqual(longitudinal["target_left_m"], 0.)
+                else:
+                    self.assertLess(abs(longitudinal["target_left_m"]), .01)
             leg, = [l for l in replay["legs"] if l["name"] == "前往 C 架"]
             p = leg["points"]
             self.assertTrue(all(b[0] >= a[0] for a, b in zip(p, p[1:])))
