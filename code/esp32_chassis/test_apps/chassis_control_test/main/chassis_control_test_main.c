@@ -13,12 +13,12 @@
 #define KEY_REPEAT_TIMEOUT_MS 700U
 #define ACTION_REPEAT_GAP_MS 700U
 #define ACTION_TIMEOUT_MARGIN_MS 8000U
-#define LINEAR_SPEED_MIN_MPS 0.02f
-#define LINEAR_SPEED_MAX_MPS 0.25f
-#define LINEAR_SPEED_STEP_MPS 0.01f
-#define LINEAR_SPEED_INITIAL_MPS 0.08f
-#define ANGULAR_SPEED_MIN_DEG_S 10.0f
-#define ANGULAR_SPEED_MAX_DEG_S 80.0f
+#define LINEAR_SPEED_MIN_CM_S 0.0f
+#define LINEAR_SPEED_MAX_CM_S 100.0f
+#define LINEAR_SPEED_STEP_CM_S 1.0f
+#define LINEAR_SPEED_INITIAL_CM_S 8.0f
+#define ANGULAR_SPEED_MIN_DEG_S 0.0f
+#define ANGULAR_SPEED_MAX_DEG_S 180.0f
 #define ANGULAR_SPEED_STEP_DEG_S 10.0f
 #define ANGULAR_SPEED_INITIAL_DEG_S 30.0f
 
@@ -36,7 +36,7 @@ typedef enum {
 
 static portMUX_TYPE s_input_lock = portMUX_INITIALIZER_UNLOCKED;
 static drive_key_t s_latest_drive_key = DRIVE_NONE;
-static float s_linear_speed_mps = LINEAR_SPEED_INITIAL_MPS;
+static float s_linear_speed_cm_s = LINEAR_SPEED_INITIAL_CM_S;
 static float s_angular_speed_deg_s = ANGULAR_SPEED_INITIAL_DEG_S;
 static int64_t s_last_movement_key_us;
 static bool s_estop_latched;
@@ -124,7 +124,7 @@ static void teleop_task(void *arg)
 
         portENTER_CRITICAL(&s_input_lock);
         key = s_latest_drive_key;
-        linear_speed = s_linear_speed_mps;
+        linear_speed = s_linear_speed_cm_s / 100.0f;
         angular_speed_deg_s = s_angular_speed_deg_s;
         estop = s_estop_latched;
         action_active = s_action_active;
@@ -211,7 +211,7 @@ static void status_task(void *arg)
             drive_key_t key;
             int64_t key_age_ms;
             portENTER_CRITICAL(&s_input_lock);
-            linear_cm_s = s_linear_speed_mps * 100.0f;
+            linear_cm_s = s_linear_speed_cm_s;
             angular_deg_s = s_angular_speed_deg_s;
             key = s_latest_drive_key;
             key_age_ms = (esp_timer_get_time() - s_last_movement_key_us) / 1000;
@@ -248,7 +248,9 @@ static void print_help(void)
     ESP_LOGI(TAG, "I/K=forward/back 150 mm, J/L=CCW/CW 45 deg, U/O=left/right 130 mm (one-shot)");
     ESP_LOGW(TAG, "Z=immediate latched stop; C=clear manual stop only. Movement key expires after %u ms without repeat.",
              KEY_REPEAT_TIMEOUT_MS);
-    ESP_LOGI(TAG, "Linear speed range 2-25 cm/s; turn speed range 10-80 deg/s; ?=help.");
+    ESP_LOGI(TAG, "Speed settings: %.0f-%.0f cm/s, %.0f-%.0f deg/s; ?=help.",
+             LINEAR_SPEED_MIN_CM_S, LINEAR_SPEED_MAX_CM_S,
+             ANGULAR_SPEED_MIN_DEG_S, ANGULAR_SPEED_MAX_DEG_S);
 }
 
 static void start_relative_action(char key)
@@ -263,7 +265,7 @@ static void start_relative_action(char key)
                    (uint64_t)ACTION_REPEAT_GAP_MS * 1000ULL;
     s_last_action_key = key;
     s_last_action_key_us = now_us;
-    linear_cm_s = s_linear_speed_mps * 100.0f;
+    linear_cm_s = s_linear_speed_cm_s;
     turn_deg_s = s_angular_speed_deg_s;
     estop = s_estop_latched;
     busy = s_action_active;
@@ -282,6 +284,11 @@ static void start_relative_action(char key)
     const bool turn = key == 'j' || key == 'l';
     const float amount = turn ? 45.0f : (key == 'u' || key == 'o' ? 13.0f : 15.0f);
     const float speed = turn ? turn_deg_s : linear_cm_s;
+    if (speed <= 0.0f) {
+        ESP_LOGW(TAG, "RX %c ignored: set a positive speed for this action", key);
+        xSemaphoreGive(s_command_mutex);
+        return;
+    }
     const uint32_t timeout_ms = (uint32_t)ceilf(1000.0f * amount / speed) +
                                 ACTION_TIMEOUT_MARGIN_MS;
     portENTER_CRITICAL(&s_input_lock);
@@ -325,10 +332,10 @@ static void handle_key(int key)
     case 'g':
     case 'h': {
         portENTER_CRITICAL(&s_input_lock);
-        const float delta = key == 'g' ? LINEAR_SPEED_STEP_MPS : -LINEAR_SPEED_STEP_MPS;
-        s_linear_speed_mps = clamp_speed(s_linear_speed_mps + delta,
-                                         LINEAR_SPEED_MIN_MPS, LINEAR_SPEED_MAX_MPS);
-        const float speed_cm_s = s_linear_speed_mps * 100.0f;
+        const float delta = key == 'g' ? LINEAR_SPEED_STEP_CM_S : -LINEAR_SPEED_STEP_CM_S;
+        s_linear_speed_cm_s = clamp_speed(s_linear_speed_cm_s + delta,
+                                          LINEAR_SPEED_MIN_CM_S, LINEAR_SPEED_MAX_CM_S);
+        const float speed_cm_s = s_linear_speed_cm_s;
         portEXIT_CRITICAL(&s_input_lock);
         ESP_LOGI(TAG, "Translation speed: %.0f cm/s", speed_cm_s);
         break;
@@ -415,7 +422,7 @@ void app_main(void)
     }
 
     ESP_LOGW(TAG, "Wheels must be lifted clear of the floor for initial polarity checks.");
-    ESP_LOGW(TAG, "Wheelbase 164x159 mm is provisional; 1040 counts/rev is Yahboom 310 nominal (1:20, 13-line, x4).");
+    ESP_LOGI(TAG, "1040 counts/rev is Yahboom 310 nominal (1:20, 13-line, x4).");
     print_help();
 
     if (xTaskCreate(teleop_task, "chassis_teleop", 3072, NULL, 6, NULL) != pdPASS ||

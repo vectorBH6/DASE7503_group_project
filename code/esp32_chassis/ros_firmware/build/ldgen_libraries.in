@@ -163,9 +163,11 @@ $<TARGET_FILE:idf::wifi_provisioning>
 $<TARGET_FILE:__idf_json>
 $<TARGET_FILE:idf::encoder>
 $<TARGET_FILE:idf::pwm_motor>
+$<TARGET_FILE:idf::imu>
 $<TARGET_FILE:idf::chassis_control>
 $<TARGET_FILE:__idf_encoder>
 $<TARGET_FILE:__idf_pwm_motor>
+$<TARGET_FILE:__idf_imu>
 $<TARGET_FILE:idf::servo>
 $<TARGET_FILE:idf::micro-ros__micro_ros_espidf_component>
 $<TARGET_FILE:__idf_esp_eth>

@@ -27,7 +27,7 @@ float32 remaining_x_m
 float32 remaining_y_m
 float32 remaining_yaw_rad
 
-# Encoder-derived pose and body velocity; yaw is unwrapped.
+# Wheel-derived translation; unwrapped yaw and yaw rate use gyro during assisted translation.
 float64 x_m
 float64 y_m
 float64 yaw_rad
@@ -35,7 +35,7 @@ float32 vx_mps
 float32 vy_mps
 float32 wz_rad_s
 
-# M1 front-left, M2 rear-left, M3 front-right, M4 rear-right.
+# M1 rear-left, M2 rear-right, M3 front-left, M4 front-right.
 float32[4] wheel_target_mps
 float32[4] wheel_measured_mps
 float32[4] wheel_duty

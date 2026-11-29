@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>货架搬运导航</title>
+<style>
+:root {
+  --ink:#182431; --muted:#526475; --line:#dce3e8; --paper:#fff;
+  --navy:#183c5d; --blue:#1769ac; --orange:#a75616; --live:#8b308b;
+  font:15px/1.55 "Inter","Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;
+  color:var(--ink); background:#f1f4f6; font-synthesis:none;
+}
+*{box-sizing:border-box}
+body{margin:0} button,select,input{font:inherit} button,select{cursor:pointer}
+button{color:inherit} button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #008cce;outline-offset:2px}
+[hidden]{display:none!important}
+header{background:#142c43;color:white}
+.shell{max-width:1216px;margin:auto;padding:0 clamp(14px,2.7vw,38px)}
+.mast{min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:13px}
+.mark{width:36px;height:36px;display:grid;place-items:center;border:1px solid #6993ae;border-radius:10px;background:#23415a;color:#b8e9ff}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(19px,2vw,24px);line-height:1.2;letter-spacing:.035em}
+.mast-label{font-size:13px;display:flex;align-items:center;gap:8px;color:#d2e6f2}
+.mast-label:before{content:"";width:8px;height:8px;border:2px solid #84bddf;border-radius:100%}
+.summary{display:flex;align-items:center;gap:clamp(15px,4vw,55px);padding:20px 0;flex-wrap:wrap}
+.stat{display:flex;align-items:baseline;gap:10px}
+.key{color:var(--muted);font-size:12px;font-weight:550}
+.stat strong{font-size:17px;font-variant-numeric:tabular-nums}
+.order{display:flex;align-items:center;gap:7px;color:var(--navy)}
+.order span{display:grid;place-items:center;min-width:26px;height:25px;padding:0 4px;border:1px solid #c9d5de;border-radius:5px;background:#fafcfd;font:bold 14px/1 "IBM Plex Mono",monospace}
+.order i{font-style:normal;font-size:11px;color:#667e8c}
+.layout{display:grid;grid-template-columns:minmax(0,1.48fr) minmax(305px,.86fr);align-items:start;gap:17px;padding-bottom:24px}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px}
+h2{font-size:16px;letter-spacing:.02em}
+.switch{display:flex;padding:3px;background:#edf1f4;border:1px solid #dce4ea;border-radius:8px}
+.switch button{border:0;border-radius:5px;background:transparent;font-size:12px;padding:4px 9px;color:#506474}
+.switch button[aria-pressed="true"]{font-weight:bold;background:white;color:#174f7a;box-shadow:0 1px 3px #09233224}
+.canvas{position:relative;display:grid;place-items:center;background-color:#edf2f5;background-image:radial-gradient(#c7d2da .8px,transparent .8px);background-size:12px 12px;border-block:1px solid var(--line);padding:8px 10px}
+#field-svg{display:block;width:100%;height:clamp(415px,62vh,725px);overflow:visible}
+.legend{display:flex;gap:10px 17px;align-items:center;flex-wrap:wrap;padding:11px 16px;color:var(--muted);font-size:12px}
+.legend-item{display:flex;align-items:center;gap:6px}
+.line{display:inline-block;width:20px;height:0;border-top:3px solid var(--blue);border-radius:2px}
+.line.cargo{border-color:var(--orange)}.dot{width:10px;height:10px;border-radius:3px;background:var(--navy);display:inline-block}
+.dot.actual{border-radius:50%;background:white;border:3px solid var(--live)}
+.line.actual-leg{border-top:2px dashed var(--live)}
+.line.gap{border-top:2px solid #a12d25}.line.lens{border-top:2px dashed #177a73}
+.sidebar{display:grid;gap:13px;min-width:0}
+.playcard,.livecard{padding:16px 18px}
+.section-row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.stage-count,.step-metric,.coord strong,.axis-val,.scale-text,.live-coords{font-family:"IBM Plex Mono","Noto Sans Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums}
+.stage-count{font-size:12px;color:var(--muted)}
+.stage-title{margin-top:9px;font-size:clamp(18px,2vw,23px);font-weight:700;line-height:1.35}
+.movement{font-size:12px;margin:4px 0 12px;color:var(--muted);min-height:19px}
+.coords{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.coord{padding:8px 12px;background:#f3f6f8;border:1px solid #e4eaee;border-radius:8px}
+.coord div{font-size:11px;color:var(--muted)}
+.coord strong{font-size:21px;letter-spacing:-.04em}.unit{font-size:11px;color:#5e7282;margin-left:4px}
+.range-wrap{margin:13px 0 8px;display:flex;align-items:center;gap:9px}
+.range-wrap label{font-size:12px;color:var(--muted);white-space:nowrap}
+input[type=range]{width:100%;height:18px;accent-color:var(--blue);cursor:pointer}
+.percent{font-size:12px;color:var(--muted);min-width:4ch;text-align:right;font-variant-numeric:tabular-nums}
+.controls{display:flex;align-items:center;gap:7px}
+.controls button,.controls select{background:#fff;border:1px solid #cdd8df;border-radius:7px;height:35px}
+.controls button{display:flex;align-items:center;justify-content:center;padding:0 9px}
+.controls button:hover:enabled,.controls select:hover{background:#f0f5f8}
+.controls button:disabled{opacity:.35;cursor:default}
+.controls .primary{background:var(--navy);color:white;min-width:83px;gap:7px;border-color:var(--navy);font-size:13px}
+.controls .primary:hover:enabled{background:#225379}
+.controls select{margin-left:auto;color:var(--muted);font-size:12px;padding:0 6px}
+.stage-list{list-style:none;margin:0;padding:0 7px 7px;max-height:clamp(200px,34vh,410px);overflow:auto;scrollbar-width:thin;scrollbar-color:#b4c2cc transparent}
+.stage-list button{border:0;border-radius:6px;background:transparent;width:100%;display:grid;grid-template-columns:27px minmax(0,1fr) auto;gap:8px;align-items:center;text-align:left;padding:8px 9px;line-height:1.4}
+.stage-list button:hover{background:#f4f7f9}
+.stage-list button[aria-current=step]{background:#e4f0f8;color:#174d76}
+.ix{font:12px/1.2 "IBM Plex Mono",monospace;color:#697e8c}
+.step-name{font-size:13px;overflow-wrap:anywhere}
+.step-metric{font-size:11px;color:#657783;white-space:nowrap}
+.livecard{border-top:3px solid var(--live)}
+.live-status{color:var(--live);font-size:13px}
+.live-stage{font-weight:650;margin:6px 0 3px}
+.live-coords,.live-meta{color:var(--muted);font-size:12px;overflow-wrap:anywhere}
+.error{border-radius:8px;padding:14px;margin:16px 0;background:#fff1e7;color:#6a360f}
+svg text{font-family:"Inter","Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif}
+svg .measure-label{font:11px "IBM Plex Mono",ui-monospace,monospace;fill:#435665}
+@media(min-width:1300px){.shell{max-width:1250px}}
+@media(max-width:830px){.layout{grid-template-columns:minmax(0,1.15fr) minmax(270px,.85fr);gap:11px}.panel-head,.playcard,.livecard{padding:12px}.shell{padding:0 12px}.summary{gap:15px}.stat{gap:6px}}
+@media(max-width:670px){.mast{min-height:53px}.mark{width:30px;height:30px}.summary{padding:13px 0;gap:6px 15px}.stat strong{font-size:14px}.order{gap:4px}.order span{min-width:21px;height:21px;font-size:12px}.layout{grid-template-columns:1fr}.canvas{padding:4px}.legend{padding:8px 10px;gap:6px 12px}#field-svg{height:clamp(370px,58vh,535px)}.sidebar{gap:10px}.stage-list{max-height:290px}}
+@media print{header{background:white;color:#142c43}.mast-label,.switch,.controls,.range-wrap,.list-panel{display:none}.canvas{background:white}#field-svg{height:150mm}}
+</style>
+</head>
+<body>
+<header><div class="shell mast"><div class="brand"><span class="mark" aria-hidden="true"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18h7V8h8m-3-3 3 3-3 3"/><circle cx="4" cy="18" r="2" fill="#23415a"/></svg></span><h1>货架搬运导航</h1></div><span id="mode" class="mast-label">规划预览</span></div></header>
+<main class="shell">
+<p id="error" class="error" role="alert" hidden></p>
+<div id="dashboard">
+<div class="summary" aria-label="任务概要">
+<div class="stat"><span class="key">搬运顺序</span><span id="order" class="order"></span></div>
+<div class="stat"><span class="key">计划路程</span><strong id="distance">—</strong></div>
+<div class="stat"><span class="key">场地尺寸</span><strong id="dimensions">—</strong></div>
+</div>
+<div class="layout">
+<section class="panel"><div class="panel-head"><h2>场地路线</h2><div class="switch" role="group" aria-label="路线显示范围"><button id="all" type="button" aria-pressed="true">全程</button><button id="single" type="button" aria-pressed="false">当前阶段</button></div></div>
+<div class="canvas"><svg id="field-svg" aria-label="场地俯视图，蓝色起点中心为原点，向右为正 X，向上为正 Y" role="img"></svg></div>
+<div class="legend"><span class="legend-item"><i class="line"></i>空载路线</span><span class="legend-item"><i class="line cargo"></i>载货路线</span><span class="legend-item"><i class="dot"></i>规划车位</span><span class="legend-item" id="gap-legend" hidden><i class="line gap"></i>车头到货架近边</span><span class="legend-item" id="lens-legend" hidden><i class="line lens"></i>镜头到码心（俯视投影）</span><span class="legend-item" id="actual-legend" hidden><i class="dot actual"></i>实车反馈</span><span class="legend-item" id="actual-route" hidden><i class="line actual-leg"></i>当前导航航段</span></div>
+</section>
+<aside class="sidebar">
+<section id="live-card" class="panel livecard" hidden><div class="section-row"><h2>实车反馈</h2><span class="live-status" id="live-status" role="status">连接中</span></div><p class="live-stage" id="live-stage"></p><p class="live-coords" id="live-coords"></p><p class="live-meta" id="live-meta"></p></section>
+<section class="panel playcard"><div class="section-row"><h2>路线回放</h2><span id="stage-count" class="stage-count"></span></div>
+<p id="stage-title" class="stage-title"></p><p id="movement" class="movement"></p>
+<div class="coords"><div class="coord"><div>规划 X 坐标</div><strong id="x">—</strong><span class="unit">m</span></div><div class="coord"><div>规划 Y 坐标</div><strong id="y">—</strong><span class="unit">m</span></div></div>
+<div class="range-wrap"><label for="progress">回放进度</label><input id="progress" type="range" min="0" max="10000" value="0" step="1"><span class="percent" id="percent">0%</span></div>
+<div class="controls"><button id="prev" type="button" title="上个阶段" aria-label="上个阶段"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3 3h1.6v10H3zM12.5 3.2 5.6 8l6.9 4.8z"/></svg></button><button id="play" class="primary" type="button"><span id="play-icon" aria-hidden="true">▶</span><span id="play-label">播放</span></button><button id="next" type="button" title="下个阶段" aria-label="下个阶段"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M11.4 3H13v10h-1.6zM3.5 3.2 10.4 8l-6.9 4.8z"/></svg></button><select id="speed" aria-label="预览播放速度"><option value="1">1× 速度</option><option value="2">2× 速度</option><option value="4">4× 速度</option><option value=".5">0.5× 速度</option></select></div>
+</section>
+<section class="panel list-panel"><div class="panel-head"><h2>任务阶段</h2><span class="key" id="stage-total"></span></div><ol id="stages" class="stage-list"></ol></section>
+</aside>
+</div>
+</div>
+</main>
+<script type="application/json" id="route-data">{"bounds":[-1.0,-0.3,1.0,2.72],"start_zone":[-0.4,-0.3,0.4,0.3],"destination_zone":[-0.7,1.92,0.7,2.72],"robot_size":[0.23,0.23],"racks":[{"id":"A","center":[-0.465,1.595],"size":[0.37,0.15],"yaw_deg":0.0},{"id":"B","center":[0.375,0.895],"size":[0.37,0.15],"yaw_deg":0.0},{"id":"C","center":[0.685,1.395],"size":[0.37,0.15],"yaw_deg":0.0},{"id":"D","center":[-0.605,0.795],"size":[0.37,0.15],"yaw_deg":0.0}],"slots":[{"id":"1","center":[-0.19,2.45],"size":[0.37,0.15],"yaw_deg":0.0},{"id":"2","center":[0.28,2.45],"size":[0.37,0.15],"yaw_deg":0.0},{"id":"3","center":[-0.19,2.16],"size":[0.37,0.15],"yaw_deg":0.0},{"id":"4","center":[0.28,2.16],"size":[0.37,0.15],"yaw_deg":0.0}],"posts":[{"id":"START","center":[-0.34,0.22],"size":[0.13,0.13]},{"id":"END","center":[-0.64,1.96],"size":[0.13,0.13]}],"order":["A","B","C","D"],"live":false,"legs":[{"name":"起点原地左转 50°","rack":null,"carrying":false,"points":[[0.0,0.0]],"yaw_start_deg":0.0,"yaw_end_deg":50.0},{"name":"停车识别 START","rack":null,"carrying":false,"points":[[0.0,0.0]],"yaw_start_deg":50.0,"yaw_end_deg":50.0},{"name":"原地右转 50° 回正","rack":null,"carrying":false,"points":[[0.0,0.0]],"yaw_start_deg":50.0,"yaw_end_deg":0.0},{"name":"前往 A 架","rack":"A","carrying":false,"points":[[0.0,0.0],[-0.045,0.0],[-0.045,1.1058],[-0.465,1.1058]],"yaw_start_deg":0.0,"yaw_end_deg":0.0},{"name":"停车识别 A 架","rack":"A","carrying":false,"points":[[-0.465,1.1058]],"yaw_start_deg":0.0,"yaw_end_deg":0.0,"action":"scan","scan":{"front_gap_m":0.2992000000000001,"lens_range_m":0.31730527887194077,"gap_limits_m":[0.23,0.33],"image_x_fraction":0.460693825588797,"image_y_fraction":0.6103331211542541,"heading_error_m":0.0,"lens_xy":[-0.446,1.2058],"qr_xy":[-0.465,1.52],"bumper_xy":[-0.465,1.2208],"rack_edge_xy":[-0.465,1.52]}},{"name":"按码心横移至画面中央","rack":"A","carrying":false,"points":[[-0.465,1.1058],[-0.5,1.1058]],"yaw_start_deg":0.0,"yaw_end_deg":0.0},{"name":"车身右移 3.5 cm","rack":"A","carrying":false,"points":[[-0.5,1.1058],[-0.465,1.1058]],"yaw_start_deg":0.0,"yaw_end_deg":0.0},{"name":"A 架沿中心线进叉","rack":"A","carrying":false,"points":[[-0.465,1.1058],[-0.465,1.605]],"yaw_start_deg":0.0,"yaw_end_deg":0.0},{"name":"举升 A 架","rack":"A","carrying":false,"points":[[-0.465,1.605]],"yaw_start_deg":0.0,"yaw_end_deg":0.0,"action":"pickup"},{"name":"运送 A 架","rack":"A","carrying":true,"points":[[-0.465,1.605],[-0.19,1.605],[-0.19,2.19]],"yaw_start_deg":0.0,"yaw_end_deg":0.0},{"name":"进入卸货位 1","rack":"A","carrying":true,"points":[[-0.19,2.19],[-0.19,2.45]],"yaw_start_deg":0.0,"yaw_end_deg":0.0},{"name":"放下 A 架","rack":"A","carrying":false,"points":[[-0.19,2.45]],"yaw_start_deg":0.0,"yaw_end_deg":0.0,"action":"drop","slot":"1"},{"name":"A 架退叉","rack":"A","carrying":false,"points":[[-0.19,2.45],[-0.19,2.11]],"yaw_start_deg":0.0,"yaw_end_deg":0.0},{"name":"前往 B 架","rack":"B","carrying":false,"points":[[-0.19,2.11],[-0.045,2.11],[-0.045,0.4058],[0.375,0.4058]],"yaw_start_deg":0.0,"yaw_end_deg":0.0},{"name":"停车识别 B 架","rack":"B","carrying":false,"points":[[0.375,0.4058]],"yaw_start_deg":0.0,"yaw_end_deg":0.0,"action":"scan","scan":{"front_gap_m":0.2992000000000001,"lens_range_m":0.31730527887194077,"gap_limits_m":[0.23,0.33],"image_x_fraction":0.460693825588797,"image_y_fraction":0.6103331211542541,"heading_error_m":0.0,"lens_xy":[0.394,0.5058],"qr_xy":[0.375,0.82],"bumper_xy":[0.375,0.5208],"rack_edge_xy":[0.375,0.82]}},{"name":"按码心横移至画面中央","rack":"B","carrying":false,"points":[[0.375,0.4058],[0.34,0.4058]],"yaw_start_deg":0.0,"yaw_end_deg":0.0},{"name":"车身右移 3.5 cm","rack":"B","carrying":false,"points":[[0.34,0.4058],[0.375,0.4058]],"yaw_start_deg":0.0,"yaw_end_deg":0.0},{"name":"B 架沿中心线进叉","rack":"B","carrying":false,"points":[[0.375,0.4058],[0.375,0.905]],"yaw_start_deg":0.0,"yaw_end_deg":0.0},{"name":"举升 B 架","rack":"B","carrying":false,"points":[[0.375,0.905]],"yaw_start_deg":0.0,"yaw_end_deg":0.0,"action":"pickup"},{"name":"运送 B 架","rack":"B","carrying":true,"points":[[0.375,0.905],[0.2,0.905],[0.2,2.19],[0.28,2.19]],"yaw_start_deg":0.0,"yaw_end_deg":0.0},{"name":"进入卸货位 2","rack":"B","carrying":true,"points":[[0.28,2.19],[0.28,2.45]],"yaw_start_deg":0.0,"yaw_end_deg":0.0},{"name":"放下 B 架","rack":"B","carrying":false,"points":[[0.28,2.45]],"yaw_start_deg":0.0,"yaw_end_deg":0.0,"action":"drop","slot":"2"},{"name":"B 架退叉","rack":"B","carrying":false,"points":[[0.28,2.45],[0.28,2.11]],"yaw_start_deg":0.0,"yaw_end_deg":0.0},{"name":"前往 C 架","rack":"C","carrying":false,"points":[[0.28,2.11],[-0.045,2.11],[-0.045,0.9058],[0.685,0.9058]],"yaw_start_deg":0.0,"yaw_end_deg":0.0},{"name":"停车识别 C 架","rack":"C","carrying":false,"points":[[0.685,0.9058]],"yaw_start_deg":0.0,"yaw_end_deg":0.0,"action":"scan","scan":{"front_gap_m":0.2992000000000001,"lens_range_m":0.31730527887194077,"gap_limits_m":[0.23,0.33],"image_x_fraction":0.460693825588797,"image_y_fraction":0.6103331211542541,"heading_error_m":0.0,"lens_xy":[0.704,1.0058],"qr_xy":[0.685,1.32],"bumper_xy":[0.685,1.0208],"rack_edge_xy":[0.685,1.32]}},{"name":"按码心横移至画面中央","rack":"C","carrying":false,"points":[[0.685,0.9058],[0.65,0.9058]],"yaw_start_deg":0.0,"yaw_end_deg":0.0},{"name":"车身右移 3.5 cm","rack":"C","carrying":false,"points":[[0.65,0.9058],[0.685,0.9058]],"yaw_start_deg":0.0,"yaw_end_deg":0.0},{"name":"C 架沿中心线进叉","rack":"C","carrying":false,"points":[[0.685,0.9058],[0.685,1.405]],"yaw_start_deg":0.0,"yaw_end_deg":0.0},{"name":"举升 C 架","rack":"C","carrying":false,"points":[[0.685,1.405]],"yaw_start_deg":0.0,"yaw_end_deg":0.0,"action":"pickup"},{"name":"运送 C 架","rack":"C","carrying":true,"points":[[0.685,1.405],[0.28,1.405],[0.28,1.9]],"yaw_start_deg":0.0,"yaw_end_deg":0.0},{"name":"进入卸货位 4","rack":"C","carrying":true,"points":[[0.28,1.9],[0.28,2.16]],"yaw_start_deg":0.0,"yaw_end_deg":0.0},{"name":"放下 C 架","rack":"C","carrying":false,"points":[[0.28,2.16]],"yaw_start_deg":0.0,"yaw_end_deg":0.0,"action":"drop","slot":"4"},{"name":"C 架退叉","rack":"C","carrying":false,"points":[[0.28,2.16],[0.28,1.82]],"yaw_start_deg":0.0,"yaw_end_deg":0.0},{"name":"前往 D 架红点","rack":"D","carrying":false,"points":[[0.28,1.82],[-0.045,1.82],[-0.045,1.14],[-0.605,1.14]],"yaw_start_deg":0.0,"yaw_end_deg":0.0},{"name":"红点原地掉头 180°","rack":"D","carrying":false,"points":[[-0.605,1.14]],"yaw_start_deg":0.0,"yaw_end_deg":180.0,"action":"turnaround"},{"name":"倒至 D 架扫码位","rack":"D","carrying":false,"points":[[-0.605,1.14],[-0.605,1.2842]],"yaw_start_deg":180.0,"yaw_end_deg":180.0},{"name":"停车识别 D 架","rack":"D","carrying":false,"points":[[-0.605,1.2842]],"yaw_start_deg":180.0,"yaw_end_deg":180.0,"action":"scan","scan":{"front_gap_m":0.2992000000000001,"lens_range_m":0.31730527887194077,"gap_limits_m":[0.23,0.33],"image_x_fraction":0.4606938255887968,"image_y_fraction":0.6103331211542541,"heading_error_m":5.990972141428853e-17,"lens_xy":[-0.624,1.1842],"qr_xy":[-0.605,0.87],"bumper_xy":[-0.605,1.1692],"rack_edge_xy":[-0.605,0.87]}},{"name":"按码心横移至画面中央","rack":"D","carrying":false,"points":[[-0.605,1.2842],[-0.57,1.2842]],"yaw_start_deg":180.0,"yaw_end_deg":180.0},{"name":"车身右移 3.5 cm","rack":"D","carrying":false,"points":[[-0.57,1.2842],[-0.605,1.2842]],"yaw_start_deg":180.0,"yaw_end_deg":180.0},{"name":"D 架沿中心线进叉","rack":"D","carrying":false,"points":[[-0.605,1.2842],[-0.605,0.785]],"yaw_start_deg":180.0,"yaw_end_deg":180.0},{"name":"举升 D 架","rack":"D","carrying":false,"points":[[-0.605,0.785]],"yaw_start_deg":180.0,"yaw_end_deg":180.0,"action":"pickup"},{"name":"D 架沿进叉线倒回红点","rack":"D","carrying":true,"points":[[-0.605,0.785],[-0.605,1.14]],"yaw_start_deg":180.0,"yaw_end_deg":180.0},{"name":"倒车运送 D 架至卸货预备位","rack":"D","carrying":true,"points":[[-0.605,1.14],[-0.19,1.14],[-0.19,1.9]],"yaw_start_deg":180.0,"yaw_end_deg":180.0},{"name":"D 架在卸货预备位转向卸货方向","rack":"D","carrying":true,"points":[[-0.19,1.9]],"yaw_start_deg":180.0,"yaw_end_deg":0.0},{"name":"进入卸货位 3","rack":"D","carrying":true,"points":[[-0.19,1.9],[-0.19,2.16]],"yaw_start_deg":0.0,"yaw_end_deg":0.0},{"name":"放下 D 架","rack":"D","carrying":false,"points":[[-0.19,2.16]],"yaw_start_deg":0.0,"yaw_end_deg":0.0,"action":"drop","slot":"3"},{"name":"D 架退叉","rack":"D","carrying":false,"points":[[-0.19,2.16],[-0.19,1.82]],"yaw_start_deg":0.0,"yaw_end_deg":0.0},{"name":"后退至 END 横移起点","rack":"D","carrying":false,"points":[[-0.19,1.82],[-0.19,1.61]],"yaw_start_deg":0.0,"yaw_end_deg":0.0},{"name":"D 架退叉后横移 23.5 cm（左为正）","rack":"D","carrying":false,"points":[[-0.19,1.61],[-0.425,1.61]],"yaw_start_deg":0.0,"yaw_end_deg":0.0},{"name":"原地左转 45°","rack":null,"carrying":false,"points":[[-0.425,1.61]],"yaw_start_deg":0.0,"yaw_end_deg":45.0},{"name":"停车识别 END","rack":null,"carrying":false,"points":[[-0.425,1.61]],"yaw_start_deg":45.0,"yaw_end_deg":45.0}]}</script>
+<script>
+"use strict";
+(() => {
+const byId = id => document.getElementById(id);
+const ns = "http://www.w3.org/2000/svg";
+function svg(tag, attrs, owner, label) {
+  const el = document.createElementNS(ns, tag);
+  Object.entries(attrs).forEach(([k,v]) => el.setAttribute(k, String(v)));
+  if (label !== undefined) el.textContent = label;
+  owner.appendChild(el);
+  return el;
+}
+const finitePair = p => Array.isArray(p) && p.length >= 2 && p.slice(0,2).every(Number.isFinite);
+const fmt = (n, digits=2) => (Math.abs(n) < 0.5 * 10 ** (-digits) ? 0 : n).toFixed(digits);
+function boot(data) {
+  const {bounds, legs} = data;
+  if (!Array.isArray(bounds) || bounds.length !== 4 || !bounds.every(Number.isFinite) || !Array.isArray(legs) || !legs.length) throw Error("缺少场地或路线数据");
+  const [xmin,ymin,xmax,ymax] = bounds, width=xmax-xmin, height=ymax-ymin;
+  if (width <= 0 || height <= 0) throw Error("场地边界无效");
+  const emptyColor="#1769ac", cargoColor="#a75616";
+  const previewMetersPerSecond=0.3, previewDegreesPerSecond=35;
+  let total=0, timeUnits=0;
+  legs.forEach(leg => {
+    if (!Array.isArray(leg.points) || !leg.points.length || !leg.points.every(finitePair)) throw Error("阶段缺少有效航点");
+    leg.length=0; leg.segments=[];
+    for (let i=1;i<leg.points.length;i++) {
+      const a=leg.points[i-1], b=leg.points[i], dx=b[0]-a[0], dy=b[1]-a[1], length=Math.hypot(dx,dy);
+      if (Math.min(Math.abs(dx),Math.abs(dy))>1e-6) throw Error("规划数据中出现斜向路段");
+      if (length <= 1e-8) continue;
+      leg.segments.push({a,b,length,start:leg.length,axis:Math.abs(dx)>Math.abs(dy)?"X":"Y"});
+      leg.length+=length;
+    }
+    leg.hasHeading=Number.isFinite(leg.yaw_start_deg) || Number.isFinite(leg.yaw_end_deg);
+    leg.startHeading=Number.isFinite(leg.yaw_start_deg) ? leg.yaw_start_deg : Number.isFinite(leg.yaw_end_deg) ? leg.yaw_end_deg : 0;
+    const endHeading=Number.isFinite(leg.yaw_end_deg) ? leg.yaw_end_deg : leg.startHeading;
+    const turn=(endHeading-leg.startHeading)*Math.PI/180;
+    leg.turnDegrees=Math.atan2(Math.sin(turn),Math.cos(turn))*180/Math.PI;
+    const turnTime=Math.abs(leg.turnDegrees)/previewDegreesPerSecond*previewMetersPerSecond;
+    total+=leg.length;
+    leg.begin=timeUnits; timeUnits+=Math.max(leg.length || (leg.scan ? 0.60 : 0.12),turnTime); leg.end=timeUnits;
+  });
+  byId("distance").textContent=fmt(total)+" m";
+  byId("dimensions").textContent=fmt(width)+" × "+fmt(height)+" m";
+  (data.order || []).forEach((name,i) => {
+    if(i) {const arrow=document.createElement("i");arrow.textContent="→";byId("order").appendChild(arrow);}
+    const item=document.createElement("span"); item.textContent=name; byId("order").appendChild(item);
+  });
+  byId("stage-total").textContent=legs.length+" 个阶段";
+  const svgEl=byId("field-svg"), scale=160, left=43, top=23;
+  const bw=width*scale,bh=height*scale;
+  svgEl.setAttribute("viewBox",`0 0 ${left+bw+20} ${top+bh+45}`);
+  const X=x=>left+(x-xmin)*scale, Y=y=>top+(ymax-y)*scale;
+  const rect=(r,style,owner) => svg("rect",{x:X(r[0]),y:Y(r[3]),width:(r[2]-r[0])*scale,height:(r[3]-r[1])*scale,...style},owner);
+  const line=(x1,y1,x2,y2,attrs,owner) => svg("line",{x1,y1,x2,y2,...attrs},owner);
+  const label=(x,y,txt,attrs,owner) => svg("text",{x,y,"text-anchor":"middle",...attrs},owner,txt);
+  const layer=()=>svg("g",{},svgEl);
+  const ground=layer();
+  rect(bounds,{fill:"#fafcfc"},ground);
+  function zone(r,color,name,ink) {
+    rect(r,{fill:color},ground);
+    label(X((r[0]+r[2])/2),Y(r[3])+17,name,{fill:ink,"font-weight":650,"font-size":11},ground);
+  }
+  zone(data.start_zone,"#c6e4f6","起始区","#245578");
+  zone(data.destination_zone,"#d7eadb","目的区","#355b43");
+  for(let n=Math.ceil(xmin*10-1e-7);n<=Math.floor(xmax*10+1e-7);n++){
+    const x=n/10, major=n%5===0;
+    line(X(x),top,X(x),top+bh,{stroke:major?"#a8b9c5":"#d2dce2","stroke-opacity":major?.6:.45,"stroke-width":major?.8:.5},ground);
+    if(major){line(X(x),top+bh+1,X(x),top+bh+6,{stroke:"#586f80"},ground);label(X(x),top+bh+18,fmt(x,1),{class:"measure-label"},ground);}
+  }
+  for(let n=Math.ceil(ymin*10-1e-7);n<=Math.floor(ymax*10+1e-7);n++){
+    const y=n/10, major=n%5===0;
+    line(left,Y(y),left+bw,Y(y),{stroke:major?"#a8b9c5":"#d2dce2","stroke-opacity":major?.6:.45,"stroke-width":major?.8:.5},ground);
+    if(major){line(left-6,Y(y),left-1,Y(y),{stroke:"#586f80"},ground);label(left-9,Y(y)+3,fmt(y,1),{class:"measure-label","text-anchor":"end"},ground);}
+  }
+  rect(bounds,{fill:"none",stroke:"#6a6761","stroke-width":2.7},ground);
+  label(left-5,top-9,"↑ Y (m)",{class:"measure-label","text-anchor":"middle"},ground);
+  label(left+bw,top+bh+35,"X (m) →",{class:"measure-label","text-anchor":"end"},ground);
+  const fields=layer(), allPaths=layer(), racksLayer=layer(), pathLayer=layer(), robotLayer=layer(), liveLayer=layer();
+  function objectRect(o,center,attrs,owner){
+    const [w,h]=o.size, g=svg("g",{transform:`translate(${X(center[0])} ${Y(center[1])}) rotate(${-(o.yaw_deg || 0)})`},owner);
+    svg("rect",{x:-w*scale/2,y:-h*scale/2,width:w*scale,height:h*scale,...attrs},g);
+    return g;
+  }
+  (data.slots || []).forEach(slot=>{
+    objectRect(slot,slot.center,{fill:"none",stroke:"#6a9277","stroke-dasharray":"4 3","stroke-width":1,rx:1},fields);
+    label(X(slot.center[0]),Y(slot.center[1])+3,"位 "+slot.id,{fill:"#42694f","font-size":9},fields);
+  });
+  (data.posts || []).forEach(post=>{
+    const start=String(post.id).toUpperCase()==="START";
+    const g=objectRect(post,post.center,{fill:start?"#4689b6":"#df8543",stroke:start?"#286184":"#a95521","stroke-width":1.2,rx:1},fields);
+    svg("title",{},g,String(post.id)+" 木桩");
+    label(0,3,"桩",{"font-size":9,fill:"white","font-weight":"bold"},g);
+    const onRight=post.center[0] < (xmin+xmax)/2;
+    const offset=post.size[0]*scale/2+4;
+    label(X(post.center[0])+(onRight?offset:-offset),Y(post.center[1])+3,String(post.id),
+          {"font-size":9,"font-weight":700,fill:start?"#255777":"#874b20","text-anchor":onRight?"start":"end",
+           "paint-order":"stroke",stroke:"#f5f9fa","stroke-width":2},fields);
+  });
+  // The world origin remains visible when the vehicle leaves the blue zone.
+  line(X(0)-8,Y(0),X(0)+8,Y(0),{stroke:"#255777","stroke-width":1.3},fields);
+  line(X(0),Y(0)-8,X(0),Y(0)+8,{stroke:"#255777","stroke-width":1.3},fields);
+  label(X(0)+11,Y(0)+16,"(0, 0)",{class:"measure-label","text-anchor":"start"},fields);
+  const pointsAttr=ps=>ps.map(p=>X(p[0])+","+Y(p[1])).join(" ");
+  function route(leg,owner,attrs){
+    if(leg.length) svg("polyline",{points:pointsAttr(leg.points),fill:"none","stroke-linecap":"round","stroke-linejoin":"round",stroke:leg.carrying?cargoColor:emptyColor,...attrs},owner);
+  }
+  legs.forEach(l=>route(l,allPaths,{"stroke-width":1.6,"stroke-opacity":.29}));
+  const turnaround = legs.find(leg => leg.action === "turnaround");
+  if (turnaround) {
+    const [x,y] = turnaround.points[0];
+    svg("circle",{cx:X(x),cy:Y(y),r:4,fill:"#ca3c34",stroke:"white","stroke-width":1.4},fields);
+    label(X(x)-7,Y(y)-6,"掉头",{"text-anchor":"end","font-size":9,fill:"#96332d",
+          "paint-order":"stroke",stroke:"white","stroke-width":2},fields);
+  }
+  const buttons=legs.map((leg,i)=>{
+    const li=document.createElement("li"), b=document.createElement("button");b.type="button";
+    const ix=document.createElement("span"), tx=document.createElement("span"), km=document.createElement("span");
+    ix.className="ix";tx.className="step-name";km.className="step-metric";ix.textContent=String(i+1).padStart(2,"0");
+    tx.textContent=stageName(leg);km.textContent=leg.length?fmt(leg.length)+" m":"定点";
+    b.append(ix,tx,km);b.addEventListener("click",()=>jump(i));li.appendChild(b);byId("stages").appendChild(li);return b;
+  });
+  function stageName(leg){
+    const name=String(leg.name || "阶段");
+    if(!leg.rack || name.includes(String(leg.rack)))return name;
+    return name+" · "+leg.rack;
+  }
+  const loadedAtStage=leg=>leg.action==="pickup" || (leg.carrying && leg.action!=="drop");
+  let showAll=true, t=0, active=-1, playing=false, raf=0, lastTick=null;
+  let robotBody;
+  function drawStage(index){
+    active=index; const leg=legs[index];
+    buttons.forEach((b,i)=>{if(i===index)b.setAttribute("aria-current","step");else b.removeAttribute("aria-current");});
+    const list=byId("stages"), row=buttons[index], box=row.getBoundingClientRect(), viewport=list.getBoundingClientRect();
+    if(box.top<viewport.top)list.scrollTop-=viewport.top-box.top;
+    else if(box.bottom>viewport.bottom) list.scrollTop+=box.bottom-viewport.bottom;
+    byId("stage-title").textContent=stageName(leg);byId("stage-count").textContent=(index+1)+" / "+legs.length;
+    byId("prev").disabled=index===0;byId("next").disabled=index===legs.length-1;
+    racksLayer.replaceChildren();pathLayer.replaceChildren();robotLayer.replaceChildren();
+    const moved=new Map((data.racks || []).map(r=>[String(r.id),r]));
+    for(let i=0;i<=index;i++){
+      const l=legs[i], id=String(l.rack);
+      if(l.action==="pickup")moved.delete(id);
+      if(l.action==="drop"){
+        const slot=(data.slots || []).find(s=>String(s.id)===String(l.slot));
+        const rack=(data.racks || []).find(r=>String(r.id)===id);
+        if(rack)moved.set(id,{...rack,center:slot ? slot.center : l.points[l.points.length-1],
+                             yaw_deg:slot ? slot.yaw_deg || 0 : rack.yaw_deg});
+      }
+    }
+    moved.forEach(r=>{
+      if(loadedAtStage(leg) && String(r.id)===String(leg.rack)) return;
+      const g=objectRect(r,r.center,{fill:"#ffdd87",stroke:"#b18843","stroke-width":1,rx:1.8},racksLayer);
+      label(0,3.7,String(r.id),{fill:"#654717","font-weight":750,"font-size":12},g);
+    });
+    route(leg,pathLayer,{stroke:"white","stroke-width":5.5});
+    route(leg,pathLayer,{"stroke-width":3.1});
+    if(leg.length){
+      leg.points.slice(1,-1).forEach(p=>svg("circle",{cx:X(p[0]),cy:Y(p[1]),r:2.4,fill:"white",stroke:leg.carrying?cargoColor:emptyColor,"stroke-width":1.2},pathLayer));
+      const dest=leg.points[leg.points.length-1];
+      svg("circle",{cx:X(dest[0]),cy:Y(dest[1]),r:3.8,fill:"white",stroke:leg.carrying?cargoColor:emptyColor,"stroke-width":1.7},pathLayer);
+    }
+    const size=data.robot_size, w=size[0]*scale, h=size[1]*scale;
+    robotBody=svg("g",{},robotLayer);
+    if(loadedAtStage(leg)){
+      const rack=(data.racks || []).find(r=>r.id===leg.rack);
+      if(rack)svg("rect",{x:-rack.size[0]*scale/2,y:-rack.size[1]*scale/2,width:rack.size[0]*scale,height:rack.size[1]*scale,rx:2,fill:"#ffdd87","fill-opacity":.88,stroke:"#af742b","stroke-dasharray":"3 2"},robotBody);
+    }
+    svg("rect",{x:-w/2,y:-h/2,width:w,height:h,rx:4,fill:"#1c3e59","fill-opacity":.91,stroke:"white","stroke-width":1.7},robotBody);
+    svg("path",{d:`M -5 2 L 0 -5 L 5 2`,fill:"none",stroke:"white","stroke-width":2,"stroke-linecap":"round","stroke-linejoin":"round"},robotBody);
+    byId("gap-legend").hidden=byId("lens-legend").hidden=!leg.scan;
+    if(leg.scan){
+      const s=leg.scan, a=s.bumper_xy, b=s.rack_edge_xy;
+      const ax=X(a[0]), ay=Y(a[1]), bx=X(b[0]), by=Y(b[1]);
+      const length=Math.hypot(bx-ax,by-ay);
+      const nx=(ay-by)/length, ny=(bx-ax)/length;
+      const offset=12;
+      const [near,far]=s.gap_limits_m.map(m=>m/s.front_gap_m);
+      const px=bx+offset*nx, py=by+offset*ny;
+      line(px+near*(ax-bx),py+near*(ay-by),px+far*(ax-bx),py+far*(ay-by),
+           {stroke:"#8bce80","stroke-width":8,"stroke-opacity":.75},robotLayer);
+      line(ax+offset*nx,ay+offset*ny,bx+offset*nx,by+offset*ny,{stroke:"#a12d25","stroke-width":1.8},robotLayer);
+      for(const [x,y] of [[ax,ay],[bx,by]]){
+        line(x,y,x+offset*nx,y+offset*ny,{stroke:"#a12d25","stroke-width":.7},robotLayer);
+        line(x+(offset-3)*nx,y+(offset-3)*ny,x+(offset+3)*nx,y+(offset+3)*ny,{stroke:"#a12d25","stroke-width":1.8},robotLayer);
+      }
+      const lens=s.lens_xy, qr=s.qr_xy;
+      line(X(lens[0]),Y(lens[1]),X(qr[0]),Y(qr[1]),{stroke:"#177a73","stroke-width":1.4,"stroke-dasharray":"3 2"},robotLayer);
+      for(const p of [lens,qr])svg("circle",{cx:X(p[0]),cy:Y(p[1]),r:2,fill:"#177a73",stroke:"white","stroke-width":.5},robotLayer);
+    }
+  }
+  function render(){
+    let i=legs.findIndex(l=>t<l.end); if(i<0)i=legs.length-1;
+    if(i!==active)drawStage(i);
+    const leg=legs[i], progress=Math.max(0,Math.min(1,(t-leg.begin)/(leg.end-leg.begin)));
+    const walked=leg.length*progress, heading=leg.startHeading+leg.turnDegrees*progress;
+    const seg=leg.segments.find(s=>walked<s.start+s.length) || leg.segments[leg.segments.length-1];
+    let p=leg.points[leg.points.length-1];
+    if(seg){
+      const f=Math.max(0,Math.min(1,(walked-seg.start)/seg.length));
+      p=[seg.a[0]+(seg.b[0]-seg.a[0])*f,seg.a[1]+(seg.b[1]-seg.a[1])*f];
+    }
+    robotBody.setAttribute("transform",`translate(${X(p[0])} ${Y(p[1])}) rotate(${-heading})`);
+    byId("x").textContent=fmt(p[0],3);byId("y").textContent=fmt(p[1],3);
+    const state=loadedAtStage(leg) ? "载货":"空载";
+    let movement=seg ? seg.axis+" 轴平移 · 本段 "+fmt(walked)+" / "+fmt(leg.length)+" m" : "定点操作";
+    if(!seg && Math.abs(leg.turnDegrees)>1e-6)movement=leg.turnDegrees>0 ? "原地左转" : "原地右转";
+    if(leg.hasHeading)movement+=" · 航向 "+fmt(heading,0)+"°";
+    if(leg.scan)movement="扫码停车 · 车头到架近边 "+fmt(100*leg.scan.front_gap_m,1)+" cm（绿带 "+
+      leg.scan.gap_limits_m.map(v=>fmt(100*v,0)).join("–")+" cm） · 镜头到码心 "+fmt(100*leg.scan.lens_range_m,1)+" cm";
+    byId("movement").textContent=state+" · "+movement;
+    const fraction=t/timeUnits;byId("progress").value=Math.round(fraction*10000);byId("percent").textContent=Math.round(fraction*100)+"%";
+    byId("progress").setAttribute("aria-valuetext",Math.round(fraction*100)+"%，"+stageName(leg));
+  }
+  function playState(on){
+    playing=on;lastTick=null;cancelAnimationFrame(raf);
+    byId("play-icon").textContent=on?"Ⅱ":"▶";byId("play-label").textContent=on?"暂停":t>=timeUnits?"重播":"播放";
+    if(on)raf=requestAnimationFrame(tick);
+  }
+  function tick(now){
+    if(!playing)return;
+    if(lastTick!==null)t=Math.min(timeUnits,t+Math.min(0.15,(now-lastTick)/1000)*previewMetersPerSecond*Number(byId("speed").value));
+    lastTick=now;render();
+    if(t>=timeUnits)playState(false);else raf=requestAnimationFrame(tick);
+  }
+  function jump(i){if(i<0 || i>=legs.length)return;t=legs[i].begin;playState(false);render();}
+  byId("play").addEventListener("click",()=>{if(!playing && t>=timeUnits)t=0;playState(!playing);render();});
+  byId("prev").addEventListener("click",()=>jump(active-1));byId("next").addEventListener("click",()=>jump(active+1));
+  byId("progress").addEventListener("input",()=>{t=Number(byId("progress").value)/10000*timeUnits;playState(false);render();});
+  function setView(all){
+    showAll=all;allPaths.style.display=showAll?"":"none";
+    byId("all").setAttribute("aria-pressed",String(all));byId("single").setAttribute("aria-pressed",String(!all));
+  }
+  byId("all").addEventListener("click",()=>setView(true));byId("single").addEventListener("click",()=>setView(false));
+  render();
+  if(!data.live)return;
+  byId("live-card").hidden=false;
+  if(!/^https?:$/.test(location.protocol)){
+    byId("live-status").textContent="离线打开";byId("live-stage").textContent="通过 HTTP 打开本页可查看实车反馈";return;
+  }
+  byId("actual-legend").hidden=false;byId("mode").textContent="实车任务";
+  let lastStamp=null, lastUpdate=0;
+  async function poll(){
+    let timer;
+    try{
+      const abort=new AbortController();timer=setTimeout(()=>abort.abort(),3000);
+      const response=await fetch("navigation_state.json",{cache:"no-store",signal:abort.signal});
+      if(!response.ok)throw Error("HTTP "+response.status);
+      const s=await response.json(), now=performance.now(), stamp=s.updated_unix_s;
+      if(!Number.isFinite(stamp))throw Error("状态时间无效");
+      if(stamp!==lastStamp){lastStamp=stamp;lastUpdate=now;}
+      const serverNow=Date.parse(response.headers.get("date") || "");
+      const outdated=s.status==="running" && ((Number.isFinite(serverNow) && serverNow/1000-stamp>8) || now-lastUpdate>8000);
+      const status=s.status==="complete"?"已完成":s.status==="failed"?"已停止":outdated?"反馈过期":"运行中";
+      byId("live-status").textContent=status;byId("live-stage").textContent=[s.stage,s.rack].filter(Boolean).join(" · ");
+      const position=finitePair(s.xy);
+      byId("live-coords").textContent=position?(outdated?"最后位置  ":"实测  ")+"X "+fmt(s.xy[0],3)+" m   Y "+fmt(s.xy[1],3)+" m":"等待位置反馈";
+      byId("live-meta").textContent=[s.carrying?"载货":"空载",s.delivered?.length?"已送达 "+s.delivered.join("、"):"",s.reason || ""].filter(Boolean).join(" · ");
+      liveLayer.replaceChildren();
+      const currentPath=!outdated && s.status==="running" && Array.isArray(s.path)
+        && s.path.length>=2 && s.path.every(finitePair);
+      byId("actual-route").hidden=!currentPath;
+      if(currentPath){
+        svg("polyline",{points:pointsAttr(s.path),fill:"none",stroke:"#8b308b","stroke-width":2,
+                        "stroke-dasharray":"5 3","stroke-linejoin":"round"},liveLayer);
+      }
+      if(position){
+        const g=svg("g",{transform:`translate(${X(s.xy[0])} ${Y(s.xy[1])})`},liveLayer), color=outdated?"#76838c":"#8b308b";
+        svg("circle",{r:7.3,fill:"white",stroke:color,"stroke-width":2.7},g);
+        svg("circle",{r:2.8,fill:color},g);
+        if(Number.isFinite(s.yaw_deg)){
+          svg("path",{d:"M 0 -6 L 0 -12 M -2.5 -9.3 L 0 -12 L 2.5 -9.3",fill:"none",stroke:color,
+                      "stroke-width":1.8,"stroke-linecap":"round",transform:"rotate("+(-s.yaw_deg)+")"},g);
+        }
+        svg("title",{},g,outdated?"最后实测位置":"实车反馈位置");
+      }
+      if(s.status==="complete" || s.status==="failed")return;
+    } catch(err){
+      byId("live-status").textContent="未收到反馈";byId("live-stage").textContent="等待任务状态更新";
+      byId("live-coords").textContent="";byId("live-meta").textContent="";liveLayer.replaceChildren();
+      byId("actual-route").hidden=true;
+    } finally {clearTimeout(timer);}
+    setTimeout(poll,1000);
+  }
+  poll();
+}
+try{boot(JSON.parse(byId("route-data").textContent));}
+catch(err){byId("dashboard").hidden=true;byId("error").hidden=false;byId("error").textContent="无法读取导航路线。"+err.message;}
+})();
+</script>
+</body>
+</html>

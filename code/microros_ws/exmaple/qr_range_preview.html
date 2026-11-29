@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>尺距标定 · 相机预览</title>
+<style>
+:root{font:16px/1.5 Inter,"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;color:#193333;background:#f3f6f5}
+*{box-sizing:border-box}body{margin:0}main{max-width:1080px;margin:auto;padding:24px clamp(12px,4vw,36px) 32px}
+header,.panel-head,footer{display:flex;align-items:center;justify-content:space-between;gap:12px}
+h1,h2,p{margin:0}h1{font-size:clamp(22px,4vw,32px);letter-spacing:-.04em}
+header{margin-bottom:18px}.distance{color:#48605f;font-size:14px}.distance strong{margin-left:6px;font:600 23px/1 "IBM Plex Mono",monospace;color:#153d3b}
+article{background:white;border:1px solid #cbd8d5;border-radius:12px;overflow:hidden}
+.panel-head,footer{padding:12px 16px}.panel-head h2{font-size:16px}.status{font-size:13px;font-weight:600;display:flex;gap:7px;align-items:center}
+.status::before{content:"";width:9px;height:9px;border-radius:50%;background:#83928f}
+.status[data-state="live"]::before{background:#168163}.status[data-state="stale"]::before,.status[data-state="error"]::before,.status[data-state="lost"]::before{background:#d48729}
+.viewport{display:grid;place-items:center;background:#132529;overflow:hidden;min-height:210px}
+canvas{display:block;width:100%;height:auto;max-height:72vh;object-fit:contain}
+[hidden]{display:none!important}.waiting{padding:65px 12px;color:#d3e3e1;text-align:center}
+footer{align-items:baseline;flex-wrap:wrap}.observation{font-weight:600;font-size:15px}.observation[data-tone="warning"]{color:#9e4c10}
+.resolution{color:#4e6661;font:13px/1.5 "IBM Plex Mono",monospace}.ruler{display:flex;align-items:baseline;gap:8px 16px;flex-wrap:wrap;margin-top:16px}
+#stage{font-weight:600}.guidance{font-size:14px;color:#49635f}
+@media(max-width:480px){main{padding-top:14px}.panel-head,footer{padding:9px 12px}.distance strong{font-size:18px}.viewport{min-height:150px}}
+</style>
+</head>
+<body><main>
+<header><h1>尺距标定</h1><p class="distance">当前尺距<strong id="distance">—</strong></p></header>
+<article aria-label="相机取景">
+  <div class="panel-head"><h2>相机全画幅</h2><span id="status" class="status" data-state="waiting" role="status">等待预览</span></div>
+  <div class="viewport"><canvas id="frame" hidden aria-label="完整相机图像与同帧二维码轮廓"></canvas><p class="waiting" id="waiting">等待相机画面</p></div>
+  <footer><span class="observation" id="observation"></span><span class="resolution" id="resolution"></span></footer>
+</article>
+<div class="ruler"><p id="stage"></p><p class="guidance">摆到指定尺距，让黑色码区的四个外角都留在画面内。</p></div>
+</main>
+<script>
+"use strict";
+const byId = id => document.getElementById(id);
+const canvas = byId("frame"), ctx = canvas.getContext("2d");
+let currentImage = null, seq = null;
+function cameraStatus(state, label) {
+  const el = byId("status"); el.dataset.state = state; el.textContent = label;
+}
+function describe(text, warning = false) {
+  const el = byId("observation"); el.textContent = text; el.dataset.tone = warning ? "warning" : "";
+}
+function imageFromJpeg(jpeg) {
+  return new Promise((resolve, reject) => {
+    const image = new Image();
+    image.onload = () => resolve(image); image.onerror = reject;
+    image.src = "data:image/jpeg;base64," + jpeg;
+  });
+}
+function paint(s) {
+  if (!currentImage || s.seq !== seq) return;
+  const w = currentImage.naturalWidth, h = currentImage.naturalHeight;
+  if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
+  canvas.hidden = false; byId("waiting").hidden = true;
+  ctx.drawImage(currentImage, 0, 0);
+  ctx.lineWidth = Math.max(1, w/700); ctx.strokeStyle = "#bfcfcf";
+  ctx.strokeRect(.5, .5, w-1, h-1);
+  byId("resolution").textContent = w+" × "+h+" px";
+  if (!s.corners) { describe("当前帧未标出二维码"); return; }
+  const nearEdge = s.corners.some(([x,y]) => Math.min(x,w-1-x)<.025*w || Math.min(y,h-1-y)<.025*h);
+  const color = nearEdge ? "#ffc34d" : "#47e6aa";
+  ctx.beginPath();
+  s.corners.forEach(([x,y], i) => i ? ctx.lineTo(x,y) : ctx.moveTo(x,y));
+  ctx.closePath(); ctx.lineJoin = "round"; ctx.lineWidth = Math.max(2,w/320); ctx.strokeStyle = color; ctx.stroke();
+  ctx.fillStyle = color;
+  for (const [x,y] of s.corners) {
+    ctx.beginPath(); ctx.arc(x,y,Math.max(3,w/190),0,2*Math.PI); ctx.fill();
+  }
+  const what = s.text ? "已读到 "+s.text : "检测到二维码轮廓";
+  describe(nearEdge ? what+" · 靠近画面边缘" : what, nearEdge);
+}
+async function poll() {
+  const abort = new AbortController();
+  const timer = setTimeout(() => abort.abort(), 3000);
+  let delay = 140;
+  try {
+    const response = await fetch("/state.json"+(seq===null ? "" : "?since="+seq), {cache:"no-store",signal:abort.signal});
+    if (!response.ok) throw Error(String(response.status));
+    const s = await response.json();
+    if (s.jpeg) { currentImage = await imageFromJpeg(s.jpeg); seq = s.seq; }
+    byId("distance").textContent = s.distance_cm == null ? "—" : s.distance_cm+" cm";
+    byId("stage").textContent = s.message || "";
+    if (!s.seq) {
+      currentImage = null; seq = null; canvas.hidden = true; byId("waiting").hidden = false;
+      byId("resolution").textContent = ""; describe("");
+    } else { paint(s); }
+    if (s.status==="live") cameraStatus("live","实时");
+    else if (s.status==="waiting") cameraStatus("waiting","等待相机");
+    else if (s.status==="stale") {
+      cameraStatus("stale","画面已停更"); describe("保留最后一帧 · "+Math.floor(s.age_s)+" 秒未收到新图", true);
+    } else { cameraStatus("error","相机异常"); describe(s.detail || "等待相机恢复", true); }
+  } catch (e) {
+    seq = null; delay = 700;
+    cameraStatus("lost","网页与标定程序已断开");
+    describe(currentImage ? "当前显示断开前的最后一帧" : "正在重新连接", true);
+  } finally {
+    clearTimeout(timer); setTimeout(poll, delay);
+  }
+}
+poll();
+</script>
+</body></html>

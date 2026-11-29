@@ -18,7 +18,7 @@ set(HEAD_HASH)
 file(READ "/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/build/CMakeFiles/git-data/HEAD" HEAD_CONTENTS LIMIT 1024)
 
 string(STRIP "${HEAD_CONTENTS}" HEAD_CONTENTS)
-set(GIT_DIR "/home/v123456/esp/esp-idf-v5.5.5/.git")
+set(GIT_DIR "/home/v123456/DASE7503_group_project/.git")
 # handle git-worktree
 if(EXISTS "${GIT_DIR}/commondir")
 	file(READ "${GIT_DIR}/commondir" GIT_DIR_NEW LIMIT 1024)

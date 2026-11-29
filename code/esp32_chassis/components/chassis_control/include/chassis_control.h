@@ -11,10 +11,10 @@ extern "C" {
 
 /* Wheel indices are the confirmed physical board mapping. */
 typedef enum {
-    CHASSIS_WHEEL_FRONT_LEFT = 0,  /* M1 */
-    CHASSIS_WHEEL_REAR_LEFT,       /* M2 */
-    CHASSIS_WHEEL_FRONT_RIGHT,     /* M3 */
-    CHASSIS_WHEEL_REAR_RIGHT,      /* M4 */
+    CHASSIS_WHEEL_REAR_LEFT = 0,   /* M1 */
+    CHASSIS_WHEEL_REAR_RIGHT,      /* M2 */
+    CHASSIS_WHEEL_FRONT_LEFT,      /* M3 */
+    CHASSIS_WHEEL_FRONT_RIGHT,     /* M4 */
     CHASSIS_WHEEL_COUNT,
 } chassis_wheel_t;
 
@@ -47,7 +47,7 @@ typedef struct {
     float wz_rad_s;
 } chassis_odometry_t;
 
-/* Snapshot of the 200 Hz controller, ordered M1 FL, M2 RL, M3 FR, M4 RR.
+/* Snapshot of the 200 Hz controller in board port order (M1 through M4).
  * Measured speed uses a rolling four-sample encoder window (20 ms at the
  * default period). encoder_delta is the latest control-period raw count.
  * Speeds and duty use logical forward polarity; raw counts keep PCNT polarity. */
@@ -98,10 +98,26 @@ typedef struct {
 } chassis_control_config_t;
 
 /* Defaults: 65 mm wheels, Yahboom 310 nominal 1040 counts/rev with x4 PCNT,
- * and provisional 164x159 mm wheel-center spacing from the previous cohort
- * URDF. Confirm the motor variant and measure wheel geometry on this chassis. */
+ * and CAD wheel-center distances of 174 mm front-to-rear and 196 mm left-to-right.
+ * Confirm the motor variant on the assembled chassis. */
 void chassis_control_get_default_config(chassis_control_config_t *config);
 esp_err_t chassis_control_init(const chassis_control_config_t *config);
+
+/* Relative IMU heading for position actions (including moving turns) and
+ * straight velocity commands. Enable while idle; ESP_ERR_NOT_FOUND means
+ * the gyro is not ready. Loss of the gyro reference stops its motion.
+ * Disabling takes effect immediately. */
+esp_err_t chassis_set_imu_correction(bool enabled);
+
+typedef struct {
+    bool enabled;           /* User preference for this boot. */
+    bool active;            /* Current motion has a valid gyro reference. */
+    float deviation_rad;    /* Actual yaw minus segment start; positive is CCW. */
+    float correction_rad_s; /* Slew-limited body yaw command during gyro feedback. */
+    uint32_t loss_count;    /* Motions interrupted by loss of heading. */
+} chassis_heading_status_t;
+
+void chassis_get_heading_status(chassis_heading_status_t *status);
 
 /* Velocity commands are leased: refresh by calling periodically, otherwise the
  * chassis ramps to zero after velocity_command_timeout_ms. Positive X is
@@ -124,6 +140,8 @@ esp_err_t chassis_strafe_left_cm(float distance_cm, float speed_cm_s, uint32_t t
 esp_err_t chassis_strafe_right_cm(float distance_cm, float speed_cm_s, uint32_t timeout_ms);
 esp_err_t chassis_rotate_deg(float angle_deg, float speed_deg_s, uint32_t timeout_ms);
 
+/* Translation always comes from the encoders. During gyro feedback, yaw and
+ * yaw rate use the gyro, referenced to the odometry frame at command start. */
 esp_err_t chassis_get_odometry(chassis_odometry_t *odometry);
 esp_err_t chassis_get_wheel_states(chassis_wheel_state_t states[CHASSIS_WHEEL_COUNT]);
 esp_err_t chassis_get_action_status(chassis_action_status_t *status);

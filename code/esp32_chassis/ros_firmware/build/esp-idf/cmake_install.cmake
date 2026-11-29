@@ -584,6 +584,11 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
+  include("/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/build/esp-idf/imu/cmake_install.cmake")
+endif()
+
+if(NOT CMAKE_INSTALL_LOCAL_ONLY)
+  # Include the install script for the subdirectory.
   include("/home/v123456/DASE7503_group_project/code/esp32_chassis/ros_firmware/build/esp-idf/chassis_control/cmake_install.cmake")
 endif()
 

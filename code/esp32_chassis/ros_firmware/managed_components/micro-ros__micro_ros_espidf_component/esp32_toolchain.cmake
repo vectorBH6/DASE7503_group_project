@@ -3,7 +3,7 @@ include(CMakeForceCompiler)
 set(CMAKE_SYSTEM_NAME Generic)
 
 set(idf_target "esp32s3")
-set(idf_path "/tmp/codex-esp-idf-v5.5.5")
+set(idf_path "/home/v123456/esp/esp-idf-v5.5.5")
 
 set(RISCV_TARGETS "esp32c3" "esp32c6" "esp32p4")
 set(RISCV_HARD_FLOAT_TARGETS "esp32p4")
@@ -38,8 +38,8 @@ set(CMAKE_FIND_ROOT_PATH_MODE_PROGRAM NEVER)
 set(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY ONLY)
 set(CMAKE_FIND_ROOT_PATH_MODE_INCLUDE ONLY)
 
-set(CMAKE_C_COMPILER /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/xtensa-esp32s3-elf-gcc)
-set(CMAKE_CXX_COMPILER /tmp/codex-espressif-tools/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/xtensa-esp32s3-elf-g++)
+set(CMAKE_C_COMPILER /home/v123456/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/xtensa-esp32s3-elf-gcc)
+set(CMAKE_CXX_COMPILER /home/v123456/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/xtensa-esp32s3-elf-g++)
 
 if(NOT MICROROS_TOOLCHAIN_FLAGS_APPLIED)
     set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} ${FLAGS} ${IDF_INCLUDES}" CACHE STRING "" FORCE)

@@ -24,7 +24,8 @@ This table is transcribed from the assignment material. The C definitions in
 | Boot key | input | 0 |
 | Expansion | GPIO | 35 / 36 |
 
-Signal polarity, physical wheel order, encoder counts per revolution and battery
-divider ratio still require V2.0 hardware verification. Verify the IMU identity
+The chassis wiring is M1 rear left, M2 rear right, M3 front left and M4 front right.
+Signal polarity, encoder counts per revolution and battery divider ratio still
+require V2.0 hardware verification. Verify the IMU identity
 at runtime using WHO_AM_I (`0x67`) before treating it as confirmed on this unit.
 

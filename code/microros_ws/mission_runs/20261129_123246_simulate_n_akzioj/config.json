@@ -1,0 +1,236 @@
+{
+  "field": {
+    "size_m": [
+      3.02,
+      2.0
+    ],
+    "start_zone_m": [
+      0,
+      0.6,
+      0.6,
+      1.4
+    ],
+    "destination_zone_m": [
+      2.22,
+      3.02,
+      0.3,
+      1.7
+    ],
+    "start_pose": [
+      0.3,
+      1.0,
+      0.0
+    ],
+    "rack_centers_m": {
+      "A": [
+        1.895,
+        1.465
+      ],
+      "B": [
+        1.195,
+        0.625
+      ],
+      "C": [
+        1.695,
+        0.315
+      ],
+      "D": [
+        1.095,
+        1.605
+      ]
+    },
+    "center_aisle_y_m": 1.045,
+    "b_pass_c_left_offset_m": 0.08,
+    "fixed_posts_m": {
+      "START": [
+        0.52,
+        1.34,
+        0.065,
+        0.065
+      ],
+      "END": [
+        2.26,
+        1.64,
+        0.065,
+        0.065
+      ]
+    },
+    "post_uncertainty_m": 0.025,
+    "start_post_extra_clearance_m": 0.03,
+    "rack_staging_m": {
+      "A": null,
+      "B": null,
+      "C": null,
+      "D": null
+    },
+    "drop_staging_m": 0.26,
+    "drop_withdrawal_extra_m": 0.08,
+    "rack_depth_m": 0.15,
+    "rack_width_m": 0.37,
+    "rack_yaw_rad": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0
+    },
+    "entry_yaw_rad": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 3.141592653589793
+    },
+    "lift_center_offset_m": [
+      0.0,
+      0.0
+    ],
+    "staging_distance_m": 0.3,
+    "robot_radius_m": 0.163,
+    "loaded_radius_m": 0.218,
+    "tracking_margin_m": 0.03,
+    "corner_margin_m": 0.02,
+    "drop_centers_m": [
+      [
+        2.75,
+        1.19
+      ],
+      [
+        2.75,
+        0.72
+      ],
+      [
+        2.46,
+        1.19
+      ],
+      [
+        2.46,
+        0.72
+      ]
+    ],
+    "drop_yaw_rad": 0.0
+  },
+  "robot": {
+    "imu_heading": true,
+    "imu_max_disagreement_deg": 20.0,
+    "laser_topic": "/scan",
+    "laser_x_m": 0.0,
+    "laser_y_m": 0.0,
+    "laser_yaw_deg": 0.0,
+    "laser_timeout_s": 0.5,
+    "status_timeout_s": 1.0,
+    "laser_max_gap_deg": 30.0,
+    "half_length_m": 0.115,
+    "half_width_m": 0.115,
+    "loaded_half_length_m": 0.115,
+    "loaded_half_width_m": 0.185,
+    "loaded_echo_boxes_m": [],
+    "clearance_m": 0.025,
+    "linear_mps": 0.28,
+    "angular_deg_s": 35.0,
+    "turnaround_deg_s": 55.0,
+    "precision_mps": 0.1,
+    "dock_mps": 0.09,
+    "dock_max_m": 0.45,
+    "translation_scale_x": 1.05,
+    "translation_scale_y": 1.1,
+    "dock_half_width_m": 0.065,
+    "dock_tolerance_m": 0.025,
+    "servo_id": 2,
+    "up_angle_deg": 0,
+    "down_angle_deg": 145,
+    "servo_deg_s": 50.0,
+    "servo_raise_speed_scale": 1.4,
+    "servo_settle_s": 0.45
+  },
+  "wall_fix": {
+    "enabled": false,
+    "search_m": 0.12,
+    "max_correction_m": 0.08,
+    "inlier_m": 0.015,
+    "opposite_tolerance_m": 0.025,
+    "min_span_m": 0.5,
+    "min_points": 8,
+    "self_exclusion_m": 0.28
+  },
+  "stations": {
+    "START": {
+      "observe_pose": null,
+      "standoff_m": 0.34,
+      "tag_offset_m": null,
+      "range_min_m": 0.26,
+      "range_max_m": 0.8,
+      "tag_height_bounds_m": [
+        0.0,
+        1.0
+      ],
+      "map_tolerance_m": 0.07,
+      "height_tolerance_m": 0.05,
+      "view_tolerance_m": 0.06,
+      "view_yaw_tolerance_deg": 8.0
+    },
+    "END": {
+      "observe_pose": null,
+      "standoff_m": 0.51,
+      "alternative_poses": [
+        [
+          1.61,
+          1.71,
+          0.0
+        ]
+      ],
+      "tag_offset_m": null,
+      "range_min_m": 0.26,
+      "range_max_m": 0.8,
+      "tag_height_bounds_m": [
+        0.0,
+        1.0
+      ],
+      "map_tolerance_m": 0.07,
+      "height_tolerance_m": 0.05,
+      "view_tolerance_m": 0.06,
+      "view_yaw_tolerance_deg": 8.0
+    }
+  },
+  "vision": {
+    "image_topic": "/camera/image_raw",
+    "info_topic": "/camera/camera_info",
+    "qr_side_m": 0.04,
+    "qr_side_overrides_m": {},
+    "qr_scan_distance_m": 0.28,
+    "qr_scan_tolerance_m": 0.05,
+    "rack_front_gap_min_m": 0.23,
+    "rack_front_gap_max_m": 0.33,
+    "rack_target_x_fraction": 0.45,
+    "rack_target_x_tolerance": 0.025,
+    "intrinsics": null,
+    "mount": {
+      "forward_m": null,
+      "left_m": null,
+      "height_m": null,
+      "yaw_left_deg": null,
+      "pitch_down_deg": null,
+      "roll_deg": null
+    },
+    "stable_frames": 3,
+    "max_age_s": 0.75,
+    "min_span_px": 16.0,
+    "max_reprojection_px": 1.5,
+    "stability_m": 0.015
+  },
+  "task": {
+    "qr_timeout_s": 4.0,
+    "tag_at_pickup_m": null,
+    "rack_tag_at_pickup_m": {},
+    "pixel_dock": {
+      "gap_m": 0.2808,
+      "remaining_m": 0.49,
+      "right_m": 0.035
+    },
+    "fork_extra_m": 0.01,
+    "dock_tolerance_m": 0.012,
+    "max_visual_step_m": 0.1,
+    "max_map_correction_m": 0.16,
+    "max_iterations": 8,
+    "axis_deadband_deg": 1.8,
+    "axis_max_realign_deg": 6.0
+  }
+}

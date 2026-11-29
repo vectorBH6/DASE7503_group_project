@@ -1,0 +1,226 @@
+{
+  "source": "four_photos",
+  "text": "RACKD_VI32",
+  "text_source": "capture_sidecars_and_outline",
+  "plain_text": false,
+  "qr_side_m": 0.04,
+  "width": 1280,
+  "height": 720,
+  "frame_id": "camera",
+  "frame_id_source": "Default of the camera_ros node launched by vision.sh; not stored in the PNGs.",
+  "header_removed_px": 48,
+  "reference": "车头固定标记至二维码平面的纵向间距",
+  "points": [
+    {
+      "distance_cm": 23,
+      "image": "20261128_150715_853826_RACKD_VI32_4106d6d2.png",
+      "sha256": "df15f58f0ec1d2cd40758bb369cac74f093c6c132a7fdb346b729cd091fb8b79",
+      "corners": [
+        [
+          527,
+          40
+        ],
+        [
+          753,
+          38
+        ],
+        [
+          759,
+          248
+        ],
+        [
+          533,
+          250
+        ]
+      ],
+      "corner_source": "recorded_decoder_outline",
+      "decoded_text": "RACKD_VI32",
+      "width_px": 226.00884938426637,
+      "height_px": 210.08569680013915,
+      "size_px": 217.88070130234115,
+      "pixel_widths": [
+        226.00884938426637
+      ],
+      "pixel_heights": [
+        210.08569680013915
+      ],
+      "pixel_sizes": [
+        217.88070130234115
+      ]
+    },
+    {
+      "distance_cm": 26,
+      "image": "20261128_150747_731538_RACKD_VI32_2f3b8a7c.png",
+      "sha256": "cabe7709480c6c8cdfc89c5b60c2b0b8fc85d309330c381b985aa3bdda1474c1",
+      "corners": [
+        [
+          545,
+          117
+        ],
+        [
+          747,
+          113
+        ],
+        [
+          753,
+          302
+        ],
+        [
+          551,
+          306
+        ]
+      ],
+      "corner_source": "recorded_decoder_outline",
+      "decoded_text": "RACKD_VI32",
+      "width_px": 202.03960007879644,
+      "height_px": 189.0952141118331,
+      "size_px": 195.45331923505418,
+      "pixel_widths": [
+        202.03960007879644
+      ],
+      "pixel_heights": [
+        189.0952141118331
+      ],
+      "pixel_sizes": [
+        195.45331923505418
+      ]
+    },
+    {
+      "distance_cm": 30,
+      "image": "20261128_150821_363741_RACKD_VI32_62caf0e4.png",
+      "sha256": "d8b56d2926d7c40361c30c6f5c734ab972dc2187138862da3276346400a8c25e",
+      "corners": [
+        [
+          561,
+          198
+        ],
+        [
+          735,
+          196
+        ],
+        [
+          740,
+          363
+        ],
+        [
+          566,
+          366
+        ]
+      ],
+      "corner_source": "recorded_decoder_outline",
+      "decoded_text": "RACKD_VI32",
+      "width_px": 174.0186770102639,
+      "height_px": 167.57461091278242,
+      "size_px": 170.75567340501456,
+      "pixel_widths": [
+        174.0186770102639
+      ],
+      "pixel_heights": [
+        167.57461091278242
+      ],
+      "pixel_sizes": [
+        170.75567340501456
+      ]
+    },
+    {
+      "distance_cm": 33,
+      "image": "20261128_152105_996715_RACKD_VI32_c3bd92e9.png",
+      "sha256": "da0f12942579230323ca4f1d01bff41b64f62d90b75eb7afc9572d8558b0d85f",
+      "corners": [
+        [
+          584,
+          247
+        ],
+        [
+          743,
+          245
+        ],
+        [
+          747,
+          397
+        ],
+        [
+          588,
+          399
+        ]
+      ],
+      "corner_source": "recorded_decoder_outline",
+      "decoded_text": "RACKD_VI32",
+      "width_px": 159.0125781188394,
+      "height_px": 152.0526224699857,
+      "size_px": 155.48633380461447,
+      "pixel_widths": [
+        159.0125781188394
+      ],
+      "pixel_heights": [
+        152.0526224699857
+      ],
+      "pixel_sizes": [
+        155.48633380461447
+      ]
+    }
+  ],
+  "tolerance_cm": 0.5,
+  "anchors": [
+    [
+      23,
+      217.88070130234115
+    ],
+    [
+      33,
+      155.48633380461447
+    ]
+  ],
+  "checks": [
+    {
+      "distance_cm": 26,
+      "from_width_cm": 25.815780383248317,
+      "from_height_cm": 25.908440777813937,
+      "estimate_cm": 25.862110580531127,
+      "error_cm": -0.13788941946887334
+    },
+    {
+      "distance_cm": 30,
+      "from_width_cm": 30.090979688998424,
+      "from_height_cm": 29.64679547622865,
+      "estimate_cm": 29.86888758261354,
+      "error_cm": -0.1311124173864613
+    }
+  ],
+  "width_anchors": [
+    [
+      23,
+      226.00884938426637
+    ],
+    [
+      26,
+      202.03960007879644
+    ],
+    [
+      30,
+      174.0186770102639
+    ],
+    [
+      33,
+      159.0125781188394
+    ]
+  ],
+  "height_anchors": [
+    [
+      23,
+      210.08569680013915
+    ],
+    [
+      26,
+      189.0952141118331
+    ],
+    [
+      30,
+      167.57461091278242
+    ],
+    [
+      33,
+      152.0526224699857
+    ]
+  ]
+}

@@ -1,19 +1,30 @@
 #!/usr/bin/env python3
 """ROS 2 camera preview and Q-to-scan interface, served on localhost."""
+import argparse
 import json
 import math
+import os
 import secrets
+import signal
+import subprocess
 import threading
 import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
 
 import cv2
 from cv_bridge import CvBridge
 import rclpy
+from rclpy.executors import ExternalShutdownException
 from rclpy.node import Node
-from rclpy.qos import qos_profile_sensor_data
+from rclpy.qos import QoSProfile, ReliabilityPolicy
+from rclpy.utilities import remove_ros_args
 from sensor_msgs.msg import Image
 from std_msgs.msg import Empty, String
+
+
+IMAGE_TOPIC = '/camera/image_raw'
+PREVIEW_WIDTH = 800
 
 
 PAGE = r'''<!doctype html>
@@ -27,7 +38,7 @@ main{max-width:1100px;margin:auto;padding:20px}h1{font-size:22px;margin:0 0 8px}
 .info{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:15px}.card{background:#1c2938;border-radius:8px;padding:12px;overflow-wrap:anywhere}.label{color:#a9bdcf;font-size:14px;margin-bottom:5px}.value{font-size:18px}.wide{grid-column:1/-1}.notice{min-height:1.5em;color:#ffd88a;margin-top:12px}
 @media(max-width:650px){.info{grid-template-columns:1fr}.wide{grid-column:auto}}
 </style></head><body><main>
-<h1>二维码视觉界面</h1><p class="hint">点击页面后按 Q，开始一次扫码。请先让小车停稳。</p>
+<h1 id="heading">二维码视觉界面</h1><p class="hint" id="hint">点击页面后按 Q，开始一次扫码。请先让小车停稳。</p>
 <div class="view"><img id="video" alt=""><div class="overlay" id="overlay">等待相机画面</div></div>
 <div class="info">
 <div class="card"><div class="label">相机状态</div><div id="camera" class="value">等待画面</div></div>
@@ -38,6 +49,11 @@ main{max-width:1100px;margin:auto;padding:20px}h1{font-size:22px;margin:0 0 8px}
 </div><div id="notice" class="notice"></div></main><script>
 const token = '__TOKEN__';
 const byId = id => document.getElementById(id);
+const teleop = new URLSearchParams(location.search).has('teleop');
+if (teleop) {
+  document.title = byId('heading').textContent = 'Lift Scan 相机预览';
+  byId('hint').textContent = '切回遥控终端驾驶，停车后按 N 扫码。';
+}
 let previousUrl = null, busy = false;
 async function updateImage(){
   try {
@@ -63,14 +79,16 @@ async function updateStatus(){
     byId('path').textContent = s.path || '—';
     byId('overlay').textContent = s.camera;
     byId('overlay').hidden = s.camera_ok;
+    if (teleop) byId('video').style.visibility = s.camera_ok ? 'visible' : 'hidden';
   } catch (_) {
     byId('camera').textContent = '界面服务连接中断';
     byId('overlay').textContent = '界面服务连接中断';
     byId('overlay').hidden = false;
+    if (teleop) byId('video').style.visibility = 'hidden';
   }
   setTimeout(updateStatus, 500);
 }
-document.addEventListener('keydown', async e => {
+if (!teleop) document.addEventListener('keydown', async e => {
   if (e.key.toLowerCase() !== 'q' || e.repeat || e.ctrlKey || e.altKey || e.metaKey || busy) return;
   e.preventDefault(); busy = true;
   try {
@@ -85,8 +103,11 @@ updateImage(); updateStatus();
 
 
 class VisionView(Node):
-    def __init__(self):
+    def __init__(self, lift_scan=False):
         super().__init__('vision_view')
+        self.lift_scan = lift_scan
+        self.frame_timeout = 1.0 if lift_scan else 3.0
+        self.camera_process = None
         self.lock = threading.Lock()
         self.bridge = CvBridge()
         self.jpeg = None
@@ -99,17 +120,61 @@ class VisionView(Node):
         self.pending_at = 0.0
         self.scan_publisher = self.create_publisher(Empty, '/vision/scan', 10)
         self.offset_publisher = self.create_publisher(String, '/vision/qr_offset', 10)
-        self.create_subscription(Image, '/camera/image_raw', self.on_image, qos_profile_sensor_data)
+        image_qos = QoSProfile(depth=1, reliability=ReliabilityPolicy.BEST_EFFORT)
+        self.create_subscription(Image, IMAGE_TOPIC, self.on_image, image_qos)
         self.create_subscription(String, '/vision/status', self.on_status, 10)
         self.create_subscription(String, '/vision/qr_text', self.on_text, 10)
+        if lift_scan:
+            # Let DDS discover a camera that is already running before starting one.
+            self.camera_timer = self.create_timer(2.0, self.check_camera)
+
+    def check_camera(self):
+        if self.camera_process is not None:
+            code = self.camera_process.poll()
+            if code is None:
+                return
+            self.get_logger().warning(f'相机启动程序已退出（{code}），可手动运行 bash vision.sh camera')
+            self.camera_timer.cancel()
+            self.stop_camera()
+        elif self.count_publishers(IMAGE_TOPIC):
+            self.camera_timer.cancel()
+        else:
+            try:
+                self.camera_process = subprocess.Popen(
+                    ['bash', str(Path(__file__).with_name('vision.sh')), 'camera'],
+                    stdin=subprocess.DEVNULL, start_new_session=True)
+            except OSError as exc:
+                self.camera_timer.cancel()
+                self.get_logger().warning(f'启动相机失败：{exc}')
+
+    def stop_camera(self):
+        process = self.camera_process
+        if process is None:
+            return
+        try:
+            os.killpg(process.pid, signal.SIGTERM)
+            try:
+                process.wait(timeout=2.0)
+            except subprocess.TimeoutExpired:
+                pass
+            # ros2 run can exit before its camera_node child.
+            os.killpg(process.pid, signal.SIGKILL)
+        except ProcessLookupError:
+            pass
+        process.wait()
+        self.camera_process = None
 
     def on_image(self, msg):
         now = time.monotonic()
-        if now - self.last_encode < 0.15:
+        if now - self.last_encode < (0.1 if self.lift_scan else 0.15):
             return
         self.last_encode = now
         try:
             frame = self.bridge.imgmsg_to_cv2(msg, desired_encoding='bgr8')
+            height, width = frame.shape[:2]
+            if self.lift_scan and width > PREVIEW_WIDTH:
+                size = (PREVIEW_WIDTH, max(1, round(height * PREVIEW_WIDTH / width)))
+                frame = cv2.resize(frame, size, interpolation=cv2.INTER_AREA)
             ok, jpeg = cv2.imencode('.jpg', frame, [cv2.IMWRITE_JPEG_QUALITY, 75])
             if ok:
                 with self.lock:
@@ -184,7 +249,7 @@ class VisionView(Node):
     def snapshot(self):
         with self.lock:
             age = time.monotonic() - self.frame_time if self.frame_time else None
-            camera_ok = age is not None and age < 3.0
+            camera_ok = age is not None and age < self.frame_timeout
             camera = '正在接收画面' if camera_ok else ('画面已中断' if age is not None else '等待相机画面')
             if self.pending_at and time.monotonic() - self.pending_at > 15:
                 self.pending_at = 0.0
@@ -194,7 +259,9 @@ class VisionView(Node):
 
     def frame(self):
         with self.lock:
-            return self.jpeg
+            if time.monotonic() - self.frame_time < self.frame_timeout:
+                return self.jpeg
+            return None
 
 
 def make_handler(node, token):
@@ -238,8 +305,11 @@ def make_handler(node, token):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--lift-scan', action='store_true', help='使用遥控预览尺寸，并按需启动相机')
+    args = parser.parse_args(remove_ros_args()[1:])
     rclpy.init()
-    node = VisionView()
+    node = VisionView(lift_scan=args.lift_scan)
     try:
         server = ThreadingHTTPServer(('127.0.0.1', 8765), make_handler(node, secrets.token_urlsafe(24)))
     except OSError as exc:
@@ -248,12 +318,16 @@ def main():
         raise SystemExit(f'无法启动界面服务：{exc}')
     thread = threading.Thread(target=server.serve_forever, daemon=True)
     thread.start()
-    print('界面已启动：请在电脑建立 SSH 端口转发后打开 http://127.0.0.1:8765', flush=True)
+    if args.lift_scan:
+        print('Lift Scan 相机预览已启动，等待画面。', flush=True)
+    else:
+        print('界面已启动：请在电脑建立 SSH 端口转发后打开 http://127.0.0.1:8765', flush=True)
     try:
         rclpy.spin(node)
-    except KeyboardInterrupt:
+    except (KeyboardInterrupt, ExternalShutdownException):
         pass
     finally:
+        node.stop_camera()
         server.shutdown()
         server.server_close()
         thread.join()

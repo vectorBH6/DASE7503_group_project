@@ -14,7 +14,7 @@ void app_main(void)
         ESP_LOGE(TAG, "Chassis control initialization failed: %s", esp_err_to_name(err));
         return;
     }
-    ESP_LOGI(TAG, "Chassis control ready (M1 FL, M2 RL, M3 FR, M4 RR).");
+    ESP_LOGI(TAG, "Chassis control ready (M1 RL, M2 RR, M3 FL, M4 FR).");
     ESP_LOGW(TAG, "Wheel-center spacing and encoder/motor polarity must be calibrated before motion tests.");
 }
 
