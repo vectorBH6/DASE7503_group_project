@@ -76,6 +76,7 @@
       "C": 0,
       "D": 3.141592653589793
     },
+    "d_pickup_turn_trim_deg": 3.0,
     "lift_center_offset_m": [
       0.0,
       0.0

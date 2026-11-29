@@ -80,6 +80,7 @@ DEFAULT_FIELD = {
     "rack_width_m": 0.37,
     "rack_yaw_rad": {"A": 0, "B": 0, "C": 0, "D": 0},
     "entry_yaw_rad": {"A": 0, "B": 0, "C": 0, "D": math.pi},
+    "d_pickup_turn_trim_deg": 3.0,
     # Centre of engaged rack relative to robot centre in body axes [forward, left].
     "lift_center_offset_m": [0.0, 0.0],
     "staging_distance_m": 0.30,  # additional travel from staging to engagement
@@ -131,6 +132,10 @@ class Field:
         entry_yaws = {**DEFAULT_FIELD["entry_yaw_rad"], **data["entry_yaw_rad"]}
         self.rack_yaws = {key: float(rack_yaws[key]) for key in self.racks}
         self.entry_yaws = {key: float(entry_yaws[key]) for key in self.racks}
+        trim = data["d_pickup_turn_trim_deg"]
+        if type(trim) not in (int, float) or not 0 <= trim < 90:
+            raise ValueError("field.d_pickup_turn_trim_deg 须为 0 到 90 度之间的小角度（不含 90 度）")
+        self.d_pickup_trim = math.radians(trim)
         self.drop_yaw = float(data["drop_yaw_rad"])
         self.lift_offset = _field_vector(data["lift_center_offset_m"], 2, "lift_center_offset_m")
         self.staging = float(data["staging_distance_m"])
@@ -221,10 +226,23 @@ class Field:
     def pickup(self, letter):
         return self._engaged_pose(self.racks[letter], self.entry_yaws[letter])
 
+    def has_pickup_turn(self, letter):
+        return letter == "D" and abs(abs(wrap(self.entry_yaws[letter]-self.start[2]))-math.pi) <= 1e-7
+
+    def pickup_yaw(self, letter):
+        """IMU fork heading; surveyed rack and tag coordinates stay on their map axis."""
+        entry = self.entry_yaws[letter]
+        if self.d_pickup_trim and self.has_pickup_turn(letter):
+            return wrap(entry + self.d_pickup_trim)
+        return entry
+
+    def fork_pose(self, letter):
+        return (*self.pickup(letter)[:2], self.pickup_yaw(letter))
+
     def approach(self, letter):
         if letter in self.scan_poses:
             return self.scan_poses[letter]
-        return _field_shift(self.pickup(letter), -self.rack_staging.get(letter, self.staging))
+        return _field_shift(self.fork_pose(letter), -self.rack_staging.get(letter, self.staging))
 
     def drop(self, index):
         return self._engaged_pose(self.drop_slots[index], self.drop_yaw)
@@ -1811,7 +1829,7 @@ def reverse_delivery_exit(field, key, pickup_pose):
     marker = d_turnaround_pose(field, key)
     if marker is None:
         return None
-    heading = field.entry_yaws[key]
+    heading = field.pickup_yaw(key)
     forward, _ = rotated(marker[0]-pickup_pose[0], marker[1]-pickup_pose[1], -heading)
     return _field_shift((*pickup_pose[:2], heading), min(forward, 0.))
 
@@ -1939,7 +1957,7 @@ def rack_scan_geometry(cfg, field, key, pose):
 
 def rack_scan_transfer(field, key, scan, distance, lateral, obstacles, max_insert):
     """Move forward clear of a nearby obstacle, then strafe onto the fork axis."""
-    pick = field.pickup(key)
+    pick = field.fork_pose(key)
     axis = pick[2]
     if not field.turn_clear(scan, axis, obstacles):
         return None
@@ -1960,7 +1978,7 @@ def rack_scan_transfer(field, key, scan, distance, lateral, obstacles, max_inser
 
 def pixel_transfer_path(field, key, scan, transfer, right):
     pick = field.pickup(key)
-    axis = pick[2]
+    axis = field.pickup_yaw(key)
     forward, left = rotated(pick[0]-scan[0], pick[1]-scan[1], -axis)
     dx, dy = rotated(0., left+right, axis)
     cursor = (scan[0]+dx, scan[1]+dy, axis)
@@ -1978,7 +1996,7 @@ def pixel_transfer_path(field, key, scan, transfer, right):
 
 def d_turnaround_pose(field, key):
     """Mark the loaded reverse exit on D's fork line for its opposite-facing entry."""
-    if key != "D" or abs(abs(wrap(field.entry_yaws[key]-field.start[2]))-math.pi) > 1e-7:
+    if not field.has_pickup_turn(key):
         return None
     x, y, _ = _field_shift(field.pickup(key), -0.345)
     return x, y, field.start[2]
@@ -2024,8 +2042,11 @@ def select_rack_scan_pose(cfg, field, key, obstacles, start=None):
     settings = cfg["vision"]
     mount = planning_camera_mount(cfg)
     offset = planning_rack_tag(cfg, key)
+    pick = field.pickup(key)
+    axis = field.pickup_yaw(key)
+    tag_forward, tag_left = rotated(*offset[:2], pick[2]-axis)
     height = offset[2] if len(offset) == 3 else mount["height_m"]
-    perpendicular = math.hypot(height-mount["height_m"], offset[1]-mount["left_m"])
+    perpendicular = math.hypot(height-mount["height_m"], tag_left-mount["left_m"])
     target, tolerance = settings["qr_scan_distance_m"], settings["qr_scan_tolerance_m"]
     min_gap, max_gap = settings["rack_front_gap_min_m"], settings["rack_front_gap_max_m"]
     # Leave the field's tracking allowance on the near side: the odometric
@@ -2033,7 +2054,6 @@ def select_rack_scan_pose(cfg, field, key, obstacles, start=None):
     guard = min(field.tracking_margin, (max_gap-min_gap)/2, tolerance)
     dock = pixel_dock_for(cfg, key)
     max_insert = cfg["robot"]["dock_max_m"] if dock is None else math.inf
-    pick = field.pickup(key)
     distances = []
     configured = cfg["field"]["rack_staging_m"].get(key)
     if configured is not None:
@@ -2045,7 +2065,7 @@ def select_rack_scan_pose(cfg, field, key, obstacles, start=None):
     for i in range(9):
         for r in ((target,) if i == 0 else (target-tolerance*i/8, target+tolerance*i/8)):
             if r > perpendicular:
-                distances.append(math.sqrt(r*r-perpendicular**2) + mount["forward_m"] - offset[0])
+                distances.append(math.sqrt(r*r-perpendicular**2) + mount["forward_m"] - tag_forward)
     # Try the fork axis first. Close to a post, the view can move to one side
     # while still aiming at the same printed face. The fork itself stays square.
     spacing = field.corner_margin
@@ -2058,10 +2078,12 @@ def select_rack_scan_pose(cfg, field, key, obstacles, start=None):
         for distance in distances:
             if distance <= 0:
                 continue
-            dx, dy = rotated(-distance, lateral, pick[2])
-            nominal_bearing = math.atan2(offset[1], distance+offset[0])
-            bearing = math.atan2(offset[1]-lateral, distance+offset[0])
-            yaw = pick[2]+wrap(bearing-nominal_bearing)
+            # Place the view back along the commanded fork line through the
+            # surveyed lift centre. The printed tag stays fixed on the rack.
+            dx, dy = rotated(-distance, lateral, axis)
+            nominal_bearing = math.atan2(tag_left, distance+tag_forward)
+            bearing = math.atan2(tag_left-lateral, distance+tag_forward)
+            yaw = axis+wrap(bearing-nominal_bearing)
             pose = (pick[0]+dx, pick[1]+dy, yaw)
             if not field.segment_clear(pose, pose, obstacles, yaw=yaw, extra_m=spacing):
                 continue
@@ -2090,8 +2112,8 @@ def select_rack_scan_pose(cfg, field, key, obstacles, start=None):
                 except ValueError:
                     continue
                 path = [pose] + [point for _, point in steps]
-                if (any(not field.segment_clear(a, b, obstacles, yaw=pick[2]) for a, b in zip(path, path[1:]))
-                        or not field.insertion_clear(path[-1], pick, obstacles, key, yaw=pick[2])):
+                if (any(not field.segment_clear(a, b, obstacles, yaw=axis) for a, b in zip(path, path[1:]))
+                        or not field.insertion_clear(path[-1], pick, obstacles, key, yaw=axis)):
                     continue
             if start is not None:
                 try:
@@ -2243,7 +2265,7 @@ def delivery_plan(field, order, end_views, *, start_view, cfg, legs=None):
         index = drop_index(field, key, order)
         pre = next_scan or select_rack_scan_pose(cfg, field, key, obstacles, pos)
         next_scan = None
-        pick = field.pickup(key)
+        pick = field.fork_pose(key)
         drop_pre, drop = field.drop_approach(index), field.drop(index)
         turn = d_turnaround_pose(field, key)
         if turn is not None:
@@ -2684,7 +2706,7 @@ class Mission:
     def transfer_after_scan(self, key, pinned):
         """Use the stopped QR fix to reach the prechecked, straight insertion line."""
         pick = self.field.pickup(key)
-        axis = pick[2]
+        axis = self.field.pickup_yaw(key)
         self.stage_at("扫码后回正并对准进叉线", rack=key, text=pinned)
         self.face(axis)
         for waypoint in self.field.scan_transfers[key]:
@@ -2798,7 +2820,7 @@ class Mission:
         warnings = []
         if pixel_dock_for(self.cfg, key) is None:
             tolerance = self.task["dock_tolerance_m"] if self.field.scan_transfers.get(key) else 0.055
-            target = _field_shift(self.field.pickup(key), extra)
+            target = _field_shift(self.field.fork_pose(key), extra)
             if forward > self.cfg["robot"]["dock_max_m"] or math.dist(end, target[:2]) > tolerance:
                 warnings.append("预测的举升中心或进叉距离超出标定范围")
         if not self.field.insertion_clear((x,y), end, self.obstacles, key, yaw=current_yaw):

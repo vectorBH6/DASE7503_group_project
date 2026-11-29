@@ -1095,18 +1095,21 @@ class DefaultRackMissionTest(unittest.TestCase):
         # Simulate the same lateral stopping error at every rack. At C/D also
         # check which heading (and which position) the next fork command uses.
         cases = [("A", -2., 0.), ("B", -2., 0.), ("C", -2., 2.), ("C", -1.7, 0.),
-                 ("D", 0., 0.), ("D", 2., -2.)]
+                 ("D", 0., 0.), ("D", 2., -2.), ("D", -3.5, 3.5)]
         for key, slip_deg, correction_deg in cases:
             with self.subTest(rack=key, yaw_after_strafe_deg=slip_deg):
                 cfg = rack_mission.load_config(WORKSPACE / "field.json", no_lidar=True)
                 field = rack_mission.Field(cfg["field"], cfg["robot"])
                 waiting = {k: field.racks[k] for k in "ABCD"["ABCD".index(key):]}
                 rack_mission.select_rack_scan_pose(cfg, field, key, waiting)
-                rack_x, rack_y, yaw = field.pickup(key)
+                rack_x, rack_y, rack_yaw = field.pickup(key)
+                yaw = field.pickup_yaw(key)
                 reference = cfg["task"]["pixel_dock"]
                 right = reference["right_m"]
                 # Park 49.3 cm before the lift, with the tag 7.5 mm right of the camera axis.
-                dx, dy = rack_mission.rotated(-0.493, right + 0.0075, yaw)
+                tag_from_lift = field.empty_half[0] + reference["gap_m"] - reference["remaining_m"]
+                tag_left = tag_from_lift * math.sin(rack_yaw - yaw)
+                dx, dy = rack_mission.rotated(-0.493, tag_left + right + 0.0075, yaw)
                 cfg["field"]["start_pose"] = (rack_x + dx, rack_y + dy, yaw)
                 log = Mock()
                 robot = rack_mission.SimRobot(cfg, log)
@@ -1138,7 +1141,7 @@ class DefaultRackMissionTest(unittest.TestCase):
                     receipt = move(dx, dy, turn, **options)
                     if right_shift:
                         self.assertEqual(bool(options.get("verify_heading")), key in "CD")
-                        # D can report a negative equivalent of its +180° entry axis.
+                        # The -3.5° D case crosses the signed IMU boundary to +179.5°.
                         robot.actual[2] = math.remainder(yaw + math.radians(slip_deg), math.tau)
                         positions["after_strafe"] = robot.pose()
                     return receipt
@@ -1214,6 +1217,7 @@ class DefaultRackMissionTest(unittest.TestCase):
             empty, loaded = (trace[i] for i in turns)
             self.assertFalse(empty["carrying"])
             self.assertTrue(loaded["carrying"])
+            self.assertAlmostEqual(math.degrees(empty["dyaw_rad"]), -177., delta=1.8)
             self.assertGreater(math.hypot(empty["target_forward_m"], empty["target_left_m"]), 0.1)
             self.assertAlmostEqual(empty["max_angular_rad_s"], math.radians(rack_mission.DEFAULT_ROBOT["turnaround_deg_s"]))
             self.assertLess(loaded["target_forward_m"], -.3)
@@ -1228,14 +1232,18 @@ class DefaultRackMissionTest(unittest.TestCase):
             empty_moves = [e for e in trace[turns[0]+1:scan_start] if e["event"] == "move_sent"]
             self.assertFalse(empty_moves, empty_moves)
             heading, = [e for e in trace[turns[0]:scan] if e["event"] == "turnaround_heading"]
-            self.assertAlmostEqual(abs(heading["target_deg"]), 180.)
+            self.assertAlmostEqual(math.remainder(heading["target_deg"], 360.), -177.)
             self.assertLess(abs(heading["residual_deg"]), self.cfg["task"]["axis_deadband_deg"])
             lift = next(i for i in range(scan, turns[1]) if trace[i].get("stage") == "举升")
+            if trace is self.events:
+                check, = [e for e in trace[scan:lift] if e["event"] == "pre_fork_heading"]
+                self.assertAlmostEqual(math.remainder(check["target_deg"], 360.), -177.)
             first_loaded = next(e for e in trace[lift:] if e["event"] == "move_sent")
             self.assertIs(first_loaded, loaded)
             placed = next(i for i in range(turns[1], len(trace)) if trace[i]["event"] == "delivered")
             approach = trace[turns[1]+1:placed]
             heading, = [e for e in approach if e["event"] == "turnaround_heading" and e["carrying"]]
+            self.assertAlmostEqual(heading["target_deg"], 0.)
             self.assertLess(abs(heading["residual_deg"]), self.cfg["task"]["axis_deadband_deg"])
             entry, = [e for e in approach if e["event"] == "move_sent" and e["target_forward_m"] > .02]
             self.assertLess(approach.index(heading), approach.index(entry))
@@ -1247,10 +1255,11 @@ class DefaultRackMissionTest(unittest.TestCase):
             turn, loaded = [leg for leg in route["legs"] if leg.get("action") == "turnaround"]
             self.assertGreater(math.dist(*turn["points"]), 0.1)
             self.assertEqual(turn["points"][-1], scan["points"][0])
-            self.assertAlmostEqual(turn["yaw_end_deg"]-turn["yaw_start_deg"], 180.)
-            self.assertAlmostEqual(abs(scan["yaw_end_deg"]), 180.)
+            self.assertAlmostEqual(math.remainder(turn["yaw_end_deg"]-turn["yaw_start_deg"], 360.), -177.)
+            self.assertAlmostEqual(math.remainder(scan["yaw_end_deg"], 360.), -177.)
             self.assertTrue(loaded["carrying"])
-            self.assertAlmostEqual(abs(loaded["yaw_end_deg"] - loaded["yaw_start_deg"]), 180.)
+            self.assertAlmostEqual(math.remainder(loaded["yaw_start_deg"], 360.), -177.)
+            self.assertAlmostEqual(loaded["yaw_end_deg"], 0.)
             lift, = [leg for leg in route["legs"] if leg.get("rack") == "D" and leg.get("action") == "pickup"]
             self.assertEqual(loaded["points"][0], lift["points"][-1])
             self.assertTrue(all(abs(a-b) > .3 for a,b in zip(*loaded["points"])))
@@ -1266,7 +1275,7 @@ class DefaultRackMissionTest(unittest.TestCase):
     def test_d_rechecks_diagonal_after_reversing_and_can_use_old_unload_lane(self):
         cfg = rack_mission.load_config(WORKSPACE / "field.json", no_lidar=True)
         field = rack_mission.Field(cfg["field"], cfg["robot"])
-        initial = field.pickup("D")
+        initial = (*field.pickup("D")[:2], field.pickup_yaw("D"))
         exit_x = rack_mission.reverse_delivery_exit(field, "D", initial)[0]
         plan_turn = rack_mission.loaded_diagonal_turn
         for exit_clear in (True, False):

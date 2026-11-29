@@ -17,8 +17,20 @@ class LoadedTurnGeometryTest(unittest.TestCase):
                        for key, slot in (("A", 0), ("B", 1), ("C", 3))}
         self.drop = self.field.drop(2)
 
+    def test_pickup_trim_only_changes_the_d_chassis_heading(self):
+        self.assertEqual(self.cfg["field"]["d_pickup_turn_trim_deg"], 3.)
+        for trim in (0., 1., 3.):
+            with self.subTest(trim=trim):
+                field = rm.Field({**self.cfg["field"], "d_pickup_turn_trim_deg": trim}, self.cfg["robot"])
+                for rack in "ABC":
+                    self.assertEqual(field.pickup_yaw(rack), 0.)
+                self.assertAlmostEqual(rm.wrap(field.pickup_yaw("D") - math.radians(-180. + trim)), 0.)
+                self.assertEqual(field.pickup("D"), self.field.pickup("D"))
+                self.assertAlmostEqual(field.pickup("D")[2], math.pi)
+                self.assertEqual(field.drop(2)[2], 0.)
+
     def test_turn_from_lift_and_reverse_exit_ends_on_slot_three_line(self):
-        for x, y, heading in ((1.085, 1.605, 180), (1.065, 1.620, -179),
+        for x, y, heading in ((1.085, 1.605, -177), (1.085, 1.605, 180), (1.065, 1.620, -179),
                               (1.105, 1.585, 178.2), (1.44, 1.605, 180)):
             start = (x, y, math.radians(heading))
             with self.subTest(start=start):

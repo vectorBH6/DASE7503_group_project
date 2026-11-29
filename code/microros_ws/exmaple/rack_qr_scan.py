@@ -216,7 +216,7 @@ def _pixel_handoff(mission, key, forward, right):
         check_heading = bool(dy) and key in POST_STRAFE_HEADING_RACKS
         mission.translate(dx, dy, precision=True, verify_heading=check_heading)
         if check_heading:
-            axis = field.pickup(key)[2]
+            axis = field.pickup_yaw(key)
             before = mission.pose()
             mission.stage_at("进叉前复核 IMU 航向", rack=key, pose=before)
             mission.face(axis, correction=True, max_residual_deg=mission.task["axis_deadband_deg"])
@@ -239,7 +239,7 @@ def _scan_pixel_dock(mission, key, dock, scan_only):
 
     settings, task = mission.cfg["vision"], mission.task
     pick = mission.field.pickup(key)
-    axis = pick[2]
+    axis = mission.field.pickup_yaw(key)
     pinned = "RACK" + key
     max_moves = min(5, task["max_iterations"])
     for moves in range(max_moves+1):
@@ -275,7 +275,7 @@ def _scan_pixel_dock(mission, key, dock, scan_only):
         # At camera centre the chassis is still right_m to the left of the fork line.
         left = center_left - dock["right_m"]
         pose = mission.pose()
-        _fix_rack_pose(mission, key, text, pick, pose, rotated(forward, left, pose[2]-axis))
+        _fix_rack_pose(mission, key, text, pick, pose, rotated(forward, left, pose[2]-pick[2]))
         alignment = dict(vehicle_gap_cm=gap_cm, extrapolated=extrapolated, image_x_fraction=image_x, target_x_fraction=0.5,
                          scan_lateral_error_m=center_left, remaining_m=forward,
                          right_compensation_m=dock["right_m"], scan_yaw_rad=pose[2])
@@ -322,7 +322,8 @@ def scan_and_approach(mission, key, *, scan_only=False):
     pick = mission.field.pickup(key)
     axis = pick[2]
     transfer = bool(mission.field.scan_transfers.get(key))
-    scan_yaw, nominal_left = axis, 0.
+    pickup_yaw = mission.field.pickup_yaw(key)
+    scan_yaw, nominal_left = pickup_yaw, 0.
     if transfer:
         scan_x, scan_y, scan_yaw = mission.field.approach(key)
         # At the oblique observation pose the nose points toward the front tag.
@@ -356,7 +357,7 @@ def scan_and_approach(mission, key, *, scan_only=False):
         lateral_correction = left - nominal_left
         gap = rack_front_gap(mission.field, key, error[0], pose[2])
         measured = {}
-        frontal = abs(math.remainder(pose[2]-axis, math.tau)) <= math.radians(task["axis_deadband_deg"])
+        frontal = abs(math.remainder(pose[2]-pickup_yaw, math.tau)) <= math.radians(task["axis_deadband_deg"])
         if not side_view and frontal and "corners" in sample and getattr(mission.vision, "range_model", None) is not None:
             from qr_distance import estimate_sample, rack_far_margin_cm
             model = mission.vision.range_model
