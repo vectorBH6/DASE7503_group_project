@@ -18,9 +18,10 @@ POST_STRAFE_HEADING_RACKS = ("C", "D")
 class VisionTimeout(RuntimeError):
     """The camera did not return a stable matching observation in time."""
 
-    def __init__(self, message, *, can_search=True):
+    def __init__(self, message, *, can_search=True, has_fresh_frames=False):
         super().__init__(message)
         self.can_search = can_search
+        self.has_fresh_frames = has_fresh_frames
 
 
 def rotated(x, y, yaw):
@@ -30,10 +31,17 @@ def rotated(x, y, yaw):
 
 def observe_target(mission, expected, *, metric):
     """Read the expected code at the current stop; a retry never repeats a move."""
+    timeout = mission.cfg["task"]["qr_timeout_s"]
+    retries = 0
     while True:
         try:
-            sample = mission.vision.observe(expected, timeout=mission.cfg["task"]["qr_timeout_s"], metric=metric)
+            sample = mission.vision.observe(expected, timeout=timeout, metric=metric)
         except VisionTimeout as exc:
+            if exc.has_fresh_frames and expected.startswith("RACK") and not mission.prompt_offset and retries < 2:
+                retries += 1
+                timeout = min(2., timeout)
+                mission.log("qr_stationary_retry", expected=expected, retry=retries, timeout_s=timeout)
+                continue
             reason = str(exc)
         else:
             if Vision._matches(expected, sample["text"]):
@@ -612,11 +620,17 @@ class Vision:
         labels = self._labels(gray)
         if not any(self._matches(expected, text) for text, _ in labels):
             labels.extend(self._labels(self.contrast.apply(gray)))
-        if self.project_reader is None and not any(self._matches(expected, text) for text, _ in labels):
-            # A 4 cm tag near 30 cm can cover only ~55 pixels at 640×480.
-            # Retry with OpenCV on a second grid, then map corners to sensor pixels for PnP.
-            enlarged = self.cv.resize(gray, None, fx=2, fy=2, interpolation=self.cv.INTER_CUBIC)
-            labels.extend((text, (corners + 0.5) / 2 - 0.5) for text, corners in self._labels(enlarged))
+        if not any(self._matches(expected, text) for text, _ in labels):
+            if self.project_reader is not None:
+                # A softly focused rack label can still decode after local thresholding.
+                # Keep its four corners on the original pixel grid for monocular range.
+                binary = self.cv.adaptiveThreshold(gray, 255, self.cv.ADAPTIVE_THRESH_GAUSSIAN_C,
+                                                   self.cv.THRESH_BINARY, 15, 3)
+                labels.extend(self._labels(binary))
+            else:
+                # A 4 cm tag near 30 cm can cover only ~55 pixels at 640×480.
+                enlarged = self.cv.resize(gray, None, fx=2, fy=2, interpolation=self.cv.INTER_CUBIC)
+                labels.extend((text, (corners + 0.5) / 2 - 0.5) for text, corners in self._labels(enlarged))
         return labels
 
     @staticmethod
@@ -849,6 +863,8 @@ class Vision:
                 self.log("vision_observation", expected=expected, frames=frames, **sample)
                 sample["_image"] = frame.copy()
                 return sample
+        has_fresh_frames = (last_decoded_ns is not None and
+                            (self.node.get_clock().now().nanoseconds - last_decoded_ns) * 1e-9 <= self.config["max_age_s"])
         reason = f"{expected}：{reason}；新图 {frames} 帧，唯一匹配 {matches_seen} 帧，已见 {', '.join(sorted(seen)) or '无'}"
         if frame is not None:
             path = self.run_dir / "diagnostics" / f"{expected}_{time.time_ns()}.png"
@@ -860,12 +876,11 @@ class Vision:
         self.log("vision_timeout", expected=expected, frames=frames, seen=sorted(seen), reason=reason)
         if calibration_error is not None:
             raise VisionCalibrationError(reason)
-        if (last_decoded_ns is None or
-                (self.node.get_clock().now().nanoseconds - last_decoded_ns) * 1e-9 > self.config["max_age_s"]):
+        if not has_fresh_frames:
             raise VisionTimeout(f"相机没有可用的新画面。{reason}", can_search=False)
         if any(self._matches(expected, label) for label in seen):
-            raise VisionTimeout(f"目标已出现，但未取得稳定观测。{reason}", can_search=False)
-        raise VisionTimeout(reason)
+            raise VisionTimeout(f"目标已出现，但未取得稳定观测。{reason}", can_search=False, has_fresh_frames=True)
+        raise VisionTimeout(reason, has_fresh_frames=True)
 
     def evidence(self, sample):
         """Save paired competition evidence, plus numeric diagnostics for its exact source frame."""

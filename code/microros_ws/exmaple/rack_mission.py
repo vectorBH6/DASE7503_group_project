@@ -3200,6 +3200,9 @@ class RunLog:
             message = f"{values['stage']} 停止：{values['reason']}"
         elif event == "cancel_unconfirmed":
             message = "未确认底盘已取消动作，请检查现场"
+        elif event == "qr_stationary_retry":
+            message = (f"{values['expected']} 原地补扫 {values['retry']}/2，"
+                       f"本轮最多 {values['timeout_s']:g} 秒")
         elif event == "qr_view_blocked":
             message = f"{values['rack']} 架净空不足，跳过 {values['relative_deg']:+d}°"
         elif event == "qr_search_view" and values["relative_deg"]:
